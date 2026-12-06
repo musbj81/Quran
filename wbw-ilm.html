@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WBW Qur'anic Root Study: ع ل م (ʿ-L-M)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg: #fbf8f1;
+    --surface: #ffffff;
+    --surface-alt: #f4efe4;
+    --text: #1f2421;
+    --text-muted: #5c635e;
+    --border: #e2dac8;
+    --accent: #1b6b50;
+    --accent-soft: #e6f2ed;
+    --verb-bg: #eef2fa;
+    --verb-text: #2a4b8d;
+    --highlight: #b45309;
+    --highlight-bg: #fef3c7;
+    --ar-size: 32px;
+}
+[data-theme="dark"] {
+    --bg: #12151a;
+    --surface: #1b2028;
+    --surface-alt: #232933;
+    --text: #eef1f5;
+    --text-muted: #9aa4b2;
+    --border: #2e3642;
+    --accent: #34d399;
+    --accent-soft: rgba(52, 211, 153, 0.14);
+    --verb-bg: rgba(96, 165, 250, 0.15);
+    --verb-text: #93c5fd;
+    --highlight: #fbbf24;
+    --highlight-bg: rgba(251, 191, 36, 0.18);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.2s, color 0.2s;
+}
+.ar {
+    font-family: 'Scheherazade New', serif;
+    line-height: 2.25;
+}
+.highlight {
+    color: var(--highlight);
+    background: var(--highlight-bg);
+    padding: 0 6px;
+    border-radius: 6px;
+    font-weight: 700;
+}
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+button.btn {
+    background: var(--surface-alt);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+button.btn.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+[data-theme="dark"] button.btn.active {
+    color: #0b1913;
+}
+.container {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+}
+.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.hero-root {
+    font-size: calc(var(--ar-size) * 1.45);
+    color: var(--accent);
+    font-weight: 700;
+}
+.hero-word {
+    font-size: calc(var(--ar-size) * 1.15);
+    margin-top: -8px;
+}
+.hero-meta {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 14px;
+}
+.stat-pill {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.92rem;
+}
+.chips-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 14px;
+    cursor: pointer;
+    color: var(--text);
+    transition: transform 0.12s, border-color 0.12s;
+}
+.chip:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+.chip .ar {
+    font-size: calc(var(--ar-size) * 0.8);
+    line-height: 1.8;
+}
+.chip .badge {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+.table-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow-x: auto;
+    margin-bottom: 32px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+th, td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+}
+th {
+    background: var(--surface-alt);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+}
+tbody tr {
+    cursor: pointer;
+    transition: background 0.15s;
+}
+tbody tr:hover {
+    background: var(--surface-alt);
+}
+.form-cell {
+    font-size: calc(var(--ar-size) * 0.95);
+    font-weight: 700;
+}
+.count-cell {
+    text-align: right;
+}
+tfoot td {
+    background: var(--surface-alt);
+    font-weight: 700;
+    border-bottom: none;
+}
+.cat-pill {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 6px;
+}
+.cat-pill.noun {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+.cat-pill.verb {
+    background: var(--verb-bg);
+    color: var(--verb-text);
+}
+.form-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 20px;
+    scroll-margin-top: 84px;
+}
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 16px;
+}
+.card-title-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.card-ar {
+    font-size: calc(var(--ar-size) * 1.15);
+    font-weight: 700;
+    color: var(--accent);
+}
+.occ-badge {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+.verses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.verse-box {
+    background: var(--surface-alt);
+    border-radius: 12px;
+    padding: 16px 18px;
+}
+.verse-text {
+    font-size: var(--ar-size);
+    text-align: right;
+    margin-bottom: 8px;
+}
+.verse-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.surah-ref {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+.verse-en {
+    font-size: 0.94rem;
+    color: var(--text-muted);
+}
+.hidden { display: none !important; }
+@media print {
+    .topbar, .chips-wrap { display: none; }
+    body { background: #fff; color: #000; }
+    .form-card, .table-card, .hero { border: 1px solid #ccc; break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+    <div class="nav-links">
+        <a href="index.html">← All 10 Qur'anic Roots</a>
+    </div>
+    <div class="controls">
+        <div class="control-group">
+            <span>Filter:</span>
+            <button class="btn filter-btn active" onclick="filterForms('all', this)">All (12)</button>
+            <button class="btn filter-btn" onclick="filterForms('noun', this)">Nouns & Participles (9)</button>
+            <button class="btn filter-btn" onclick="filterForms('verb', this)">Verbs (3)</button>
+        </div>
+        <div class="control-group">
+            <label for="fontSlider">Arabic Size:</label>
+            <input type="range" id="fontSlider" min="22" max="48" value="32" oninput="updateFontSize(this.value)">
+            <span id="fontVal">32px</span>
+        </div>
+        <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+        <button class="btn" onclick="window.print()">🖨️ Print</button>
+    </div>
+</div>
+
+<div class="container">
+    <header class="hero">
+        <div class="ar hero-root" dir="rtl">ع ل م</div>
+        <div class="ar hero-word" dir="rtl">عَلِمَ / عِلْمٌ</div>
+        <div class="hero-meta">
+            <div class="stat-pill"><strong>Transliteration:</strong> ʿ-L-M</div>
+            <div class="stat-pill"><strong>Core Meaning:</strong> To know, knowledge, sign, world</div>
+            <div class="stat-pill"><strong>Total Qur'anic Occurrences:</strong> 854</div>
+        </div>
+    </header>
+
+    <div class="chips-wrap" id="chipsContainer">
+        <button class="chip" data-group="noun" onclick="scrollToForm('form-1')"><span class="ar">عِلْمٌ</span> <span class="badge">105</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-2')"><span class="ar">عَلِيمٌ</span> <span class="badge">162</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-3')"><span class="ar">عَالَمِينَ</span> <span class="badge">73</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-4')"><span class="ar">عَالِمٌ</span> <span class="badge">13</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-5')"><span class="ar">عُلَمَاءُ / عَالِمُونَ</span> <span class="badge">7</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-6')"><span class="ar">أَعْلَمُ</span> <span class="badge">49</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-7')"><span class="ar">عَلَّامٌ</span> <span class="badge">4</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-8')"><span class="ar">مَعْلُومٌ / مَعْلُومَاتٌ</span> <span class="badge">13</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-9')"><span class="ar">عَلَامَاتٌ / أَعْلَامٌ</span> <span class="badge">3</span></button>
+<button class="chip" data-group="verb" onclick="scrollToForm('form-10')"><span class="ar">عَلِمَ / يَعْلَمُ</span> <span class="badge">382</span></button>
+<button class="chip" data-group="verb" onclick="scrollToForm('form-11')"><span class="ar">عَلَّمَ / يُعَلِّمُ</span> <span class="badge">42</span></button>
+<button class="chip" data-group="verb" onclick="scrollToForm('form-12')"><span class="ar">تَعَلَّمَ / يَتَعَلَّمُ</span> <span class="badge">2</span></button>
+
+    </div>
+
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Arabic Form</th>
+                    <th>Transliteration</th>
+                    <th>Morphology</th>
+                    <th>Meaning / Gloss</th>
+                    <th style="text-align:right;">Occurrences</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr data-group="noun" onclick="scrollToForm('form-1')">
+            <td class="ar form-cell">عِلْمٌ</td>
+            <td>ʿIlm</td>
+            <td><span class="cat-pill noun">Verbal Noun / Masdar</span></td>
+            <td>Knowledge, certainty</td>
+            <td class="count-cell"><strong>105</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-2')">
+            <td class="ar form-cell">عَلِيمٌ</td>
+            <td>ʿAlīm</td>
+            <td><span class="cat-pill noun">Intensive Adjective (Faʿīl)</span></td>
+            <td>All-Knowing, Omniscient</td>
+            <td class="count-cell"><strong>162</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-3')">
+            <td class="ar form-cell">عَالَمِينَ</td>
+            <td>ʿĀlamīn</td>
+            <td><span class="cat-pill noun">Noun (Sound Masculine Plural)</span></td>
+            <td>Worlds, all creation</td>
+            <td class="count-cell"><strong>73</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-4')">
+            <td class="ar form-cell">عَالِمٌ</td>
+            <td>ʿĀlim</td>
+            <td><span class="cat-pill noun">Active Participle (Singular)</span></td>
+            <td>Knower</td>
+            <td class="count-cell"><strong>13</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-5')">
+            <td class="ar form-cell">عُلَمَاءُ / عَالِمُونَ</td>
+            <td>ʿUlamāʾ / ʿĀlimūn</td>
+            <td><span class="cat-pill noun">Noun / Participle (Plural)</span></td>
+            <td>Scholars, those who know</td>
+            <td class="count-cell"><strong>7</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-6')">
+            <td class="ar form-cell">أَعْلَمُ</td>
+            <td>Aʿlam</td>
+            <td><span class="cat-pill noun">Elative / Comparative (Afʿal)</span></td>
+            <td>Most Knowing, knows best</td>
+            <td class="count-cell"><strong>49</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-7')">
+            <td class="ar form-cell">عَلَّامٌ</td>
+            <td>ʿAllām</td>
+            <td><span class="cat-pill noun">Hyperbolic Participle (Faʿʿāl)</span></td>
+            <td>Supreme Knower</td>
+            <td class="count-cell"><strong>4</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-8')">
+            <td class="ar form-cell">مَعْلُومٌ / مَعْلُومَاتٌ</td>
+            <td>Maʿlūm / Maʿlūmāt</td>
+            <td><span class="cat-pill noun">Passive Participle</span></td>
+            <td>Known, appointed, specified</td>
+            <td class="count-cell"><strong>13</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-9')">
+            <td class="ar form-cell">عَلَامَاتٌ / أَعْلَامٌ</td>
+            <td>ʿAlāmāt / Aʿlām</td>
+            <td><span class="cat-pill noun">Noun (Plural)</span></td>
+            <td>Landmarks, signs / towering mountains</td>
+            <td class="count-cell"><strong>3</strong></td>
+        </tr>
+        <tr data-group="verb" onclick="scrollToForm('form-10')">
+            <td class="ar form-cell">عَلِمَ / يَعْلَمُ</td>
+            <td>ʿAlima / Yaʿlamu</td>
+            <td><span class="cat-pill verb">Form I Verb</span></td>
+            <td>To know, learn, realize</td>
+            <td class="count-cell"><strong>382</strong></td>
+        </tr>
+        <tr data-group="verb" onclick="scrollToForm('form-11')">
+            <td class="ar form-cell">عَلَّمَ / يُعَلِّمُ</td>
+            <td>ʿAllama / Yuʿallimu</td>
+            <td><span class="cat-pill verb">Form II Verb</span></td>
+            <td>To teach, instruct</td>
+            <td class="count-cell"><strong>42</strong></td>
+        </tr>
+        <tr data-group="verb" onclick="scrollToForm('form-12')">
+            <td class="ar form-cell">تَعَلَّمَ / يَتَعَلَّمُ</td>
+            <td>Taʿallama / Yataʿallamu</td>
+            <td><span class="cat-pill verb">Form V Verb</span></td>
+            <td>To learn</td>
+            <td class="count-cell"><strong>2</strong></td>
+        </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total Verified Qur'anic Occurrences</td>
+                    <td class="count-cell">854</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+    <main id="cardsContainer">
+        
+        <section class="form-card" id="form-1" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عِلْمٌ</span>
+                    <div>
+                        <h3>ʿIlm — Knowledge, certainty</h3>
+                        <span class="cat-pill noun">Verbal Noun / Masdar</span>
+                    </div>
+                </div>
+                <div class="occ-badge">105 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَقُل رَّبِّ زِدْنِي <span class='highlight'>عِلْمًا</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Ta-Ha 20:114</span>
+                    <span class="verse-en">And say, 'My Lord, increase me in knowledge.'</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَمَا أُوتِيتُم مِّنَ <span class='highlight'>الْعِلْمِ</span> إِلَّا قَلِيلًا</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Isra 17:85</span>
+                    <span class="verse-en">And mankind has not been given of knowledge except a little.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-2" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عَلِيمٌ</span>
+                    <div>
+                        <h3>ʿAlīm — All-Knowing, Omniscient</h3>
+                        <span class="cat-pill noun">Intensive Adjective (Faʿīl)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">162 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِنَّ اللَّهَ بِكُلِّ شَيْءٍ <span class='highlight'>عَلِيمٌ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:29</span>
+                    <span class="verse-en">Indeed, Allah is Knowing of all things.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَاللَّهُ سَمِيعٌ <span class='highlight'>عَلِيمٌ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:224</span>
+                    <span class="verse-en">And Allah is Hearing and Knowing.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-3" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عَالَمِينَ</span>
+                    <div>
+                        <h3>ʿĀlamīn — Worlds, all creation</h3>
+                        <span class="cat-pill noun">Noun (Sound Masculine Plural)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">73 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">الْحَمْدُ لِلَّهِ رَبِّ <span class='highlight'>الْعَالَمِينَ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Fatihah 1:2</span>
+                    <span class="verse-en">[All] praise is [due] to Allah, Lord of the worlds.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً <span class='highlight'>لِّلْعَالَمِينَ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Anbiya 21:107</span>
+                    <span class="verse-en">And We have not sent you, [O Muhammad], except as a mercy to the worlds.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-4" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عَالِمٌ</span>
+                    <div>
+                        <h3>ʿĀlim — Knower</h3>
+                        <span class="cat-pill noun">Active Participle (Singular)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">13 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl"><span class='highlight'>عَالِمُ</span> الْغَيْبِ وَالشَّهَادَةِ الْكَبِيرُ الْمُتَعَالِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Ar-Ra'd 13:9</span>
+                    <span class="verse-en">[He is] Knower of the unseen and the witnessed, the Grand, the Exalted.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-5" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عُلَمَاءُ / عَالِمُونَ</span>
+                    <div>
+                        <h3>ʿUlamāʾ / ʿĀlimūn — Scholars, those who know</h3>
+                        <span class="cat-pill noun">Noun / Participle (Plural)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">7 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ <span class='highlight'>الْعُلَمَاءُ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Fatir 35:28</span>
+                    <span class="verse-en">Only those fear Allah, from among His servants, who have knowledge.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَمَا يَعْقِلُهَا إِلَّا <span class='highlight'>الْعَالِمُونَ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-'Ankabut 29:43</span>
+                    <span class="verse-en">And none will grasp them except those of knowledge.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-6" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">أَعْلَمُ</span>
+                    <div>
+                        <h3>Aʿlam — Most Knowing, knows best</h3>
+                        <span class="cat-pill noun">Elative / Comparative (Afʿal)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">49 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَاللَّهُ <span class='highlight'>أَعْلَمُ</span> بِمَا يُوعُونَ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Inshiqaq 84:23</span>
+                    <span class="verse-en">And Allah is most knowing of what they keep within themselves.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-7" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عَلَّامٌ</span>
+                    <div>
+                        <h3>ʿAllām — Supreme Knower</h3>
+                        <span class="cat-pill noun">Hyperbolic Participle (Faʿʿāl)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">4 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِنَّكَ أَنتَ <span class='highlight'>عَلَّامُ</span> الْغُيُوبِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Ma'idah 5:109</span>
+                    <span class="verse-en">Indeed, it is You who is Knower of the unseen.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-8" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">مَعْلُومٌ / مَعْلُومَاتٌ</span>
+                    <div>
+                        <h3>Maʿlūm / Maʿlūmāt — Known, appointed, specified</h3>
+                        <span class="cat-pill noun">Passive Participle</span>
+                    </div>
+                </div>
+                <div class="occ-badge">13 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">الْحَجُّ أَشْهُرٌ <span class='highlight'>مَّعْلُومَاتٌ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:197</span>
+                    <span class="verse-en">Hajj is [during] well-known months.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-9" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عَلَامَاتٌ / أَعْلَامٌ</span>
+                    <div>
+                        <h3>ʿAlāmāt / Aʿlām — Landmarks, signs / towering mountains</h3>
+                        <span class="cat-pill noun">Noun (Plural)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">3 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl"><span class='highlight'>وَعَلَامَاتٍ</span> ۚ وَبِالنَّجْمِ هُمْ يَهْتَدُونَ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">An-Nahl 16:16</span>
+                    <span class="verse-en">And landmarks. And by the stars they are [also] guided.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-10" data-group="verb">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عَلِمَ / يَعْلَمُ</span>
+                    <div>
+                        <h3>ʿAlima / Yaʿlamu — To know, learn, realize</h3>
+                        <span class="cat-pill verb">Form I Verb</span>
+                    </div>
+                </div>
+                <div class="occ-badge">382 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَاللَّهُ <span class='highlight'>يَعْلَمُ</span> وَأَنتُمْ لَا <span class='highlight'>تَعْلَمُونَ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:216</span>
+                    <span class="verse-en">And Allah knows, while you know not.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">قَالَ إِنِّي <span class='highlight'>أَعْلَمُ</span> مَا لَا <span class='highlight'>تَعْلَمُونَ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:30</span>
+                    <span class="verse-en">He said, 'Indeed, I know that which you do not know.'</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-11" data-group="verb">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">عَلَّمَ / يُعَلِّمُ</span>
+                    <div>
+                        <h3>ʿAllama / Yuʿallimu — To teach, instruct</h3>
+                        <span class="cat-pill verb">Form II Verb</span>
+                    </div>
+                </div>
+                <div class="occ-badge">42 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl"><span class='highlight'>عَلَّمَ</span> الْإِنسَانَ مَا لَمْ يَعْلَمْ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-'Alaq 96:5</span>
+                    <span class="verse-en">Taught man that which he knew not.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">الرَّحْمَٰنُ ۝ <span class='highlight'>عَلَّمَ</span> الْقُرْآنَ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Ar-Rahman 55:1-2</span>
+                    <span class="verse-en">The Most Merciful taught the Qur'an.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-12" data-group="verb">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">تَعَلَّمَ / يَتَعَلَّمُ</span>
+                    <div>
+                        <h3>Taʿallama / Yataʿallamu — To learn</h3>
+                        <span class="cat-pill verb">Form V Verb</span>
+                    </div>
+                </div>
+                <div class="occ-badge">2 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl"><span class='highlight'>فَيَتَعَلَّمُونَ</span> مِنْهُمَا مَا يُفَرِّقُونَ بِهِ بَيْنَ الْمَرْءِ وَزَوْجِهِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:102</span>
+                    <span class="verse-en">And they learn from them that by which they cause separation between a man and his wife.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script>
+function updateFontSize(val) {
+    document.documentElement.style.setProperty('--ar-size', val + 'px');
+    document.getElementById('fontVal').textContent = val + 'px';
+}
+function toggleTheme() {
+    const html = document.documentElement;
+    const isDark = html.getAttribute('data-theme') === 'dark';
+    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    document.getElementById('themeBtn').textContent = isDark ? '🌙 Dark' : '☀️ Light';
+}
+function filterForms(group, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('[data-group]').forEach(el => {
+        if (group === 'all' || el.getAttribute('data-group') === group) {
+            el.classList.remove('hidden');
+        } else {
+            el.classList.add('hidden');
+        }
+    });
+}
+function scrollToForm(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+</body>
+</html>

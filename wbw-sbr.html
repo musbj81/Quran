@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WBW Qur'anic Root Study: ص ب ر (Ṣ-B-R)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg: #fbf8f1;
+    --surface: #ffffff;
+    --surface-alt: #f4efe4;
+    --text: #1f2421;
+    --text-muted: #5c635e;
+    --border: #e2dac8;
+    --accent: #1b6b50;
+    --accent-soft: #e6f2ed;
+    --verb-bg: #eef2fa;
+    --verb-text: #2a4b8d;
+    --highlight: #b45309;
+    --highlight-bg: #fef3c7;
+    --ar-size: 32px;
+}
+[data-theme="dark"] {
+    --bg: #12151a;
+    --surface: #1b2028;
+    --surface-alt: #232933;
+    --text: #eef1f5;
+    --text-muted: #9aa4b2;
+    --border: #2e3642;
+    --accent: #34d399;
+    --accent-soft: rgba(52, 211, 153, 0.14);
+    --verb-bg: rgba(96, 165, 250, 0.15);
+    --verb-text: #93c5fd;
+    --highlight: #fbbf24;
+    --highlight-bg: rgba(251, 191, 36, 0.18);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.2s, color 0.2s;
+}
+.ar {
+    font-family: 'Scheherazade New', serif;
+    line-height: 2.25;
+}
+.highlight {
+    color: var(--highlight);
+    background: var(--highlight-bg);
+    padding: 0 6px;
+    border-radius: 6px;
+    font-weight: 700;
+}
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+button.btn {
+    background: var(--surface-alt);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+button.btn.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+[data-theme="dark"] button.btn.active {
+    color: #0b1913;
+}
+.container {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+}
+.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.hero-root {
+    font-size: calc(var(--ar-size) * 1.45);
+    color: var(--accent);
+    font-weight: 700;
+}
+.hero-word {
+    font-size: calc(var(--ar-size) * 1.15);
+    margin-top: -8px;
+}
+.hero-meta {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 14px;
+}
+.stat-pill {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.92rem;
+}
+.chips-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 14px;
+    cursor: pointer;
+    color: var(--text);
+    transition: transform 0.12s, border-color 0.12s;
+}
+.chip:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+.chip .ar {
+    font-size: calc(var(--ar-size) * 0.8);
+    line-height: 1.8;
+}
+.chip .badge {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+.table-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow-x: auto;
+    margin-bottom: 32px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+th, td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+}
+th {
+    background: var(--surface-alt);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+}
+tbody tr {
+    cursor: pointer;
+    transition: background 0.15s;
+}
+tbody tr:hover {
+    background: var(--surface-alt);
+}
+.form-cell {
+    font-size: calc(var(--ar-size) * 0.95);
+    font-weight: 700;
+}
+.count-cell {
+    text-align: right;
+}
+tfoot td {
+    background: var(--surface-alt);
+    font-weight: 700;
+    border-bottom: none;
+}
+.cat-pill {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 6px;
+}
+.cat-pill.noun {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+.cat-pill.verb {
+    background: var(--verb-bg);
+    color: var(--verb-text);
+}
+.form-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 20px;
+    scroll-margin-top: 84px;
+}
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 16px;
+}
+.card-title-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.card-ar {
+    font-size: calc(var(--ar-size) * 1.15);
+    font-weight: 700;
+    color: var(--accent);
+}
+.occ-badge {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+.verses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.verse-box {
+    background: var(--surface-alt);
+    border-radius: 12px;
+    padding: 16px 18px;
+}
+.verse-text {
+    font-size: var(--ar-size);
+    text-align: right;
+    margin-bottom: 8px;
+}
+.verse-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.surah-ref {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+.verse-en {
+    font-size: 0.94rem;
+    color: var(--text-muted);
+}
+.hidden { display: none !important; }
+@media print {
+    .topbar, .chips-wrap { display: none; }
+    body { background: #fff; color: #000; }
+    .form-card, .table-card, .hero { border: 1px solid #ccc; break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+    <div class="nav-links">
+        <a href="index.html">← All 10 Qur'anic Roots</a>
+    </div>
+    <div class="controls">
+        <div class="control-group">
+            <span>Filter:</span>
+            <button class="btn filter-btn active" onclick="filterForms('all', this)">All (8)</button>
+            <button class="btn filter-btn" onclick="filterForms('noun', this)">Nouns & Participles (5)</button>
+            <button class="btn filter-btn" onclick="filterForms('verb', this)">Verbs (3)</button>
+        </div>
+        <div class="control-group">
+            <label for="fontSlider">Arabic Size:</label>
+            <input type="range" id="fontSlider" min="22" max="48" value="32" oninput="updateFontSize(this.value)">
+            <span id="fontVal">32px</span>
+        </div>
+        <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+        <button class="btn" onclick="window.print()">🖨️ Print</button>
+    </div>
+</div>
+
+<div class="container">
+    <header class="hero">
+        <div class="ar hero-root" dir="rtl">ص ب ر</div>
+        <div class="ar hero-word" dir="rtl">صَبَرَ / صَبْرٌ</div>
+        <div class="hero-meta">
+            <div class="stat-pill"><strong>Transliteration:</strong> Ṣ-B-R</div>
+            <div class="stat-pill"><strong>Core Meaning:</strong> Patience, steadfastness, perseverance, endurance</div>
+            <div class="stat-pill"><strong>Total Qur'anic Occurrences:</strong> 103</div>
+        </div>
+    </header>
+
+    <div class="chips-wrap" id="chipsContainer">
+        <button class="chip" data-group="noun" onclick="scrollToForm('form-1')"><span class="ar">صَبْرٌ</span> <span class="badge">15</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-2')"><span class="ar">صَابِرُونَ / صَابِرِينَ</span> <span class="badge">19</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-3')"><span class="ar">صَابِرٌ</span> <span class="badge">2</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-4')"><span class="ar">صَابِرَاتٌ</span> <span class="badge">1</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-5')"><span class="ar">صَبَّارٌ</span> <span class="badge">4</span></button>
+<button class="chip" data-group="verb" onclick="scrollToForm('form-6')"><span class="ar">صَبَرَ / يَصْبِرُ</span> <span class="badge">58</span></button>
+<button class="chip" data-group="verb" onclick="scrollToForm('form-7')"><span class="ar">اصْطَبِرْ</span> <span class="badge">3</span></button>
+<button class="chip" data-group="verb" onclick="scrollToForm('form-8')"><span class="ar">صَابِرُوا</span> <span class="badge">1</span></button>
+
+    </div>
+
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Arabic Form</th>
+                    <th>Transliteration</th>
+                    <th>Morphology</th>
+                    <th>Meaning / Gloss</th>
+                    <th style="text-align:right;">Occurrences</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr data-group="noun" onclick="scrollToForm('form-1')">
+            <td class="ar form-cell">صَبْرٌ</td>
+            <td>Ṣabr</td>
+            <td><span class="cat-pill noun">Verbal Noun / Masdar</span></td>
+            <td>Patience, steadfastness</td>
+            <td class="count-cell"><strong>15</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-2')">
+            <td class="ar form-cell">صَابِرُونَ / صَابِرِينَ</td>
+            <td>Ṣābirūn / Ṣābirīn</td>
+            <td><span class="cat-pill noun">Active Participle (Plural)</span></td>
+            <td>The patient, the steadfast</td>
+            <td class="count-cell"><strong>19</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-3')">
+            <td class="ar form-cell">صَابِرٌ</td>
+            <td>Ṣābir</td>
+            <td><span class="cat-pill noun">Active Participle (Singular)</span></td>
+            <td>Patient, steadfast (individual)</td>
+            <td class="count-cell"><strong>2</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-4')">
+            <td class="ar form-cell">صَابِرَاتٌ</td>
+            <td>Ṣābirāt</td>
+            <td><span class="cat-pill noun">Active Participle (Feminine Plural)</span></td>
+            <td>Patient women</td>
+            <td class="count-cell"><strong>1</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-5')">
+            <td class="ar form-cell">صَبَّارٌ</td>
+            <td>Ṣabbār</td>
+            <td><span class="cat-pill noun">Hyperbolic Adjective (Faʿʿāl)</span></td>
+            <td>Most patient, exceedingly steadfast</td>
+            <td class="count-cell"><strong>4</strong></td>
+        </tr>
+        <tr data-group="verb" onclick="scrollToForm('form-6')">
+            <td class="ar form-cell">صَبَرَ / يَصْبِرُ</td>
+            <td>Ṣabara / Yaṣbiru</td>
+            <td><span class="cat-pill verb">Form I Verb</span></td>
+            <td>To be patient, endure, persevere</td>
+            <td class="count-cell"><strong>58</strong></td>
+        </tr>
+        <tr data-group="verb" onclick="scrollToForm('form-7')">
+            <td class="ar form-cell">اصْطَبِرْ</td>
+            <td>Iṣṭabir</td>
+            <td><span class="cat-pill verb">Form VIII Verb (Imperative)</span></td>
+            <td>Be steadfastly patient, persevere</td>
+            <td class="count-cell"><strong>3</strong></td>
+        </tr>
+        <tr data-group="verb" onclick="scrollToForm('form-8')">
+            <td class="ar form-cell">صَابِرُوا</td>
+            <td>Ṣābirū</td>
+            <td><span class="cat-pill verb">Form III Verb (Imperative)</span></td>
+            <td>Outdo in patience, persevere together</td>
+            <td class="count-cell"><strong>1</strong></td>
+        </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total Verified Qur'anic Occurrences</td>
+                    <td class="count-cell">103</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+    <main id="cardsContainer">
+        
+        <section class="form-card" id="form-1" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">صَبْرٌ</span>
+                    <div>
+                        <h3>Ṣabr — Patience, steadfastness</h3>
+                        <span class="cat-pill noun">Verbal Noun / Masdar</span>
+                    </div>
+                </div>
+                <div class="occ-badge">15 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَاسْتَعِينُوا بِ<span class='highlight'>الصَّبْرِ</span> وَالصَّلَاةِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:45</span>
+                    <span class="verse-en">And seek help through patience and prayer.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">فَ<span class='highlight'>صَبْرٌ</span> جَمِيلٌ ۖ وَاللَّهُ الْمُسْتَعَانُ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Yusuf 12:18</span>
+                    <span class="verse-en">So patience is most fitting. And Allah is the one sought for help.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-2" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">صَابِرُونَ / صَابِرِينَ</span>
+                    <div>
+                        <h3>Ṣābirūn / Ṣābirīn — The patient, the steadfast</h3>
+                        <span class="cat-pill noun">Active Participle (Plural)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">19 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَبَشِّرِ <span class='highlight'>الصَّابِرِينَ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:155</span>
+                    <span class="verse-en">And give good tidings to the patient.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِنَّمَا يُوَفَّى <span class='highlight'>الصَّابِرُونَ</span> أَجْرَهُم بِغَيْرِ حِسَابٍ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Az-Zumar 39:10</span>
+                    <span class="verse-en">Indeed, the patient will be given their reward without account.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-3" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">صَابِرٌ</span>
+                    <div>
+                        <h3>Ṣābir — Patient, steadfast (individual)</h3>
+                        <span class="cat-pill noun">Active Participle (Singular)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">2 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِنَّا وَجَدْنَاهُ <span class='highlight'>صَابِرًا</span> ۚ نِّعْمَ الْعَبْدُ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Sad 38:44</span>
+                    <span class="verse-en">Indeed, We found him patient, an excellent servant.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-4" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">صَابِرَاتٌ</span>
+                    <div>
+                        <h3>Ṣābirāt — Patient women</h3>
+                        <span class="cat-pill noun">Active Participle (Feminine Plural)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">1 occurrence</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَ<span class='highlight'>الصَّابِرِينَ</span> وَ<span class='highlight'>الصَّابِرَاتِ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Ahzab 33:35</span>
+                    <span class="verse-en">And the patient men and the patient women.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-5" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">صَبَّارٌ</span>
+                    <div>
+                        <h3>Ṣabbār — Most patient, exceedingly steadfast</h3>
+                        <span class="cat-pill noun">Hyperbolic Adjective (Faʿʿāl)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">4 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّكُلِّ <span class='highlight'>صَبَّارٍ</span> شَكُورٍ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Ibrahim 14:5</span>
+                    <span class="verse-en">Indeed in that are signs for everyone patient and grateful.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-6" data-group="verb">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">صَبَرَ / يَصْبِرُ</span>
+                    <div>
+                        <h3>Ṣabara / Yaṣbiru — To be patient, endure, persevere</h3>
+                        <span class="cat-pill verb">Form I Verb</span>
+                    </div>
+                </div>
+                <div class="occ-badge">58 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">و<span class='highlight'>اصْبِرْ</span> وَمَا صَبْرُكَ إِلَّا بِاللَّهِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">An-Nahl 16:127</span>
+                    <span class="verse-en">And be patient, [O Muhammad], and your patience is not but through Allah.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِنَّهُ مَن يَتَّقِ وَ<span class='highlight'>يَصْبِرْ</span> فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Yusuf 12:90</span>
+                    <span class="verse-en">Indeed, he who fears Allah and is patient, then indeed, Allah does not allow to be lost the reward of those who do good.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-7" data-group="verb">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">اصْطَبِرْ</span>
+                    <div>
+                        <h3>Iṣṭabir — Be steadfastly patient, persevere</h3>
+                        <span class="cat-pill verb">Form VIII Verb (Imperative)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">3 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">فَاعْبُدْهُ وَ<span class='highlight'>اصْطَبِرْ</span> لِعِبَادَتِهِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Maryam 19:65</span>
+                    <span class="verse-en">So worship Him and have patience for His worship.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-8" data-group="verb">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">صَابِرُوا</span>
+                    <div>
+                        <h3>Ṣābirū — Outdo in patience, persevere together</h3>
+                        <span class="cat-pill verb">Form III Verb (Imperative)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">1 occurrence</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُوا اصْبِرُوا وَ<span class='highlight'>صَابِرُوا</span> وَرَابِطُوا</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Ali 'Imran 3:200</span>
+                    <span class="verse-en">O you who have believed, persevere and endure and remain stationed.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script>
+function updateFontSize(val) {
+    document.documentElement.style.setProperty('--ar-size', val + 'px');
+    document.getElementById('fontVal').textContent = val + 'px';
+}
+function toggleTheme() {
+    const html = document.documentElement;
+    const isDark = html.getAttribute('data-theme') === 'dark';
+    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    document.getElementById('themeBtn').textContent = isDark ? '🌙 Dark' : '☀️ Light';
+}
+function filterForms(group, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('[data-group]').forEach(el => {
+        if (group === 'all' || el.getAttribute('data-group') === group) {
+            el.classList.remove('hidden');
+        } else {
+            el.classList.add('hidden');
+        }
+    });
+}
+function scrollToForm(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+</body>
+</html>

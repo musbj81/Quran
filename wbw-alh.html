@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WBW Qur'anic Root Study: ا ل ه (ʾ-L-H)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg: #fbf8f1;
+    --surface: #ffffff;
+    --surface-alt: #f4efe4;
+    --text: #1f2421;
+    --text-muted: #5c635e;
+    --border: #e2dac8;
+    --accent: #1b6b50;
+    --accent-soft: #e6f2ed;
+    --verb-bg: #eef2fa;
+    --verb-text: #2a4b8d;
+    --highlight: #b45309;
+    --highlight-bg: #fef3c7;
+    --ar-size: 32px;
+}
+[data-theme="dark"] {
+    --bg: #12151a;
+    --surface: #1b2028;
+    --surface-alt: #232933;
+    --text: #eef1f5;
+    --text-muted: #9aa4b2;
+    --border: #2e3642;
+    --accent: #34d399;
+    --accent-soft: rgba(52, 211, 153, 0.14);
+    --verb-bg: rgba(96, 165, 250, 0.15);
+    --verb-text: #93c5fd;
+    --highlight: #fbbf24;
+    --highlight-bg: rgba(251, 191, 36, 0.18);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.2s, color 0.2s;
+}
+.ar {
+    font-family: 'Scheherazade New', serif;
+    line-height: 2.25;
+}
+.highlight {
+    color: var(--highlight);
+    background: var(--highlight-bg);
+    padding: 0 6px;
+    border-radius: 6px;
+    font-weight: 700;
+}
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+button.btn {
+    background: var(--surface-alt);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+button.btn.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+[data-theme="dark"] button.btn.active {
+    color: #0b1913;
+}
+.container {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+}
+.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.hero-root {
+    font-size: calc(var(--ar-size) * 1.45);
+    color: var(--accent);
+    font-weight: 700;
+}
+.hero-word {
+    font-size: calc(var(--ar-size) * 1.15);
+    margin-top: -8px;
+}
+.hero-meta {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 14px;
+}
+.stat-pill {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.92rem;
+}
+.chips-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 14px;
+    cursor: pointer;
+    color: var(--text);
+    transition: transform 0.12s, border-color 0.12s;
+}
+.chip:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+.chip .ar {
+    font-size: calc(var(--ar-size) * 0.8);
+    line-height: 1.8;
+}
+.chip .badge {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+.table-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow-x: auto;
+    margin-bottom: 32px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+th, td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+}
+th {
+    background: var(--surface-alt);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+}
+tbody tr {
+    cursor: pointer;
+    transition: background 0.15s;
+}
+tbody tr:hover {
+    background: var(--surface-alt);
+}
+.form-cell {
+    font-size: calc(var(--ar-size) * 0.95);
+    font-weight: 700;
+}
+.count-cell {
+    text-align: right;
+}
+tfoot td {
+    background: var(--surface-alt);
+    font-weight: 700;
+    border-bottom: none;
+}
+.cat-pill {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 6px;
+}
+.cat-pill.noun {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+.cat-pill.verb {
+    background: var(--verb-bg);
+    color: var(--verb-text);
+}
+.form-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 20px;
+    scroll-margin-top: 84px;
+}
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 16px;
+}
+.card-title-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.card-ar {
+    font-size: calc(var(--ar-size) * 1.15);
+    font-weight: 700;
+    color: var(--accent);
+}
+.occ-badge {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+.verses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.verse-box {
+    background: var(--surface-alt);
+    border-radius: 12px;
+    padding: 16px 18px;
+}
+.verse-text {
+    font-size: var(--ar-size);
+    text-align: right;
+    margin-bottom: 8px;
+}
+.verse-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.surah-ref {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+.verse-en {
+    font-size: 0.94rem;
+    color: var(--text-muted);
+}
+.hidden { display: none !important; }
+@media print {
+    .topbar, .chips-wrap { display: none; }
+    body { background: #fff; color: #000; }
+    .form-card, .table-card, .hero { border: 1px solid #ccc; break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+    <div class="nav-links">
+        <a href="index.html">← All 10 Qur'anic Roots</a>
+    </div>
+    <div class="controls">
+        <div class="control-group">
+            <span>Filter:</span>
+            <button class="btn filter-btn active" onclick="filterForms('all', this)">All (5)</button>
+            <button class="btn filter-btn" onclick="filterForms('noun', this)">Nouns & Participles (5)</button>
+            <button class="btn filter-btn" onclick="filterForms('verb', this)">Verbs (0)</button>
+        </div>
+        <div class="control-group">
+            <label for="fontSlider">Arabic Size:</label>
+            <input type="range" id="fontSlider" min="22" max="48" value="32" oninput="updateFontSize(this.value)">
+            <span id="fontVal">32px</span>
+        </div>
+        <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+        <button class="btn" onclick="window.print()">🖨️ Print</button>
+    </div>
+</div>
+
+<div class="container">
+    <header class="hero">
+        <div class="ar hero-root" dir="rtl">ا ل ه</div>
+        <div class="ar hero-word" dir="rtl">اللَّهُ / إِلَٰهٌ</div>
+        <div class="hero-meta">
+            <div class="stat-pill"><strong>Transliteration:</strong> ʾ-L-H</div>
+            <div class="stat-pill"><strong>Core Meaning:</strong> Deity, God, Object of Worship</div>
+            <div class="stat-pill"><strong>Total Qur'anic Occurrences:</strong> 2,851</div>
+        </div>
+    </header>
+
+    <div class="chips-wrap" id="chipsContainer">
+        <button class="chip" data-group="noun" onclick="scrollToForm('form-1')"><span class="ar">اللَّهُ</span> <span class="badge">2699</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-2')"><span class="ar">إِلَٰهٌ</span> <span class="badge">111</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-3')"><span class="ar">آلِهَةٌ</span> <span class="badge">34</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-4')"><span class="ar">اللَّهُمَّ</span> <span class="badge">5</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-5')"><span class="ar">إِلَٰهَيْنِ</span> <span class="badge">2</span></button>
+
+    </div>
+
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Arabic Form</th>
+                    <th>Transliteration</th>
+                    <th>Morphology</th>
+                    <th>Meaning / Gloss</th>
+                    <th style="text-align:right;">Occurrences</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr data-group="noun" onclick="scrollToForm('form-1')">
+            <td class="ar form-cell">اللَّهُ</td>
+            <td>Allāh</td>
+            <td><span class="cat-pill noun">Proper Noun (Divine Name)</span></td>
+            <td>Allah, the One True God</td>
+            <td class="count-cell"><strong>2699</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-2')">
+            <td class="ar form-cell">إِلَٰهٌ</td>
+            <td>Ilāh</td>
+            <td><span class="cat-pill noun">Noun (Singular)</span></td>
+            <td>A deity, god, object of worship</td>
+            <td class="count-cell"><strong>111</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-3')">
+            <td class="ar form-cell">آلِهَةٌ</td>
+            <td>Ālihah</td>
+            <td><span class="cat-pill noun">Noun (Broken Plural)</span></td>
+            <td>Deities, gods</td>
+            <td class="count-cell"><strong>34</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-4')">
+            <td class="ar form-cell">اللَّهُمَّ</td>
+            <td>Allāhumma</td>
+            <td><span class="cat-pill noun">Vocative Proper Noun</span></td>
+            <td>O Allah!</td>
+            <td class="count-cell"><strong>5</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-5')">
+            <td class="ar form-cell">إِلَٰهَيْنِ</td>
+            <td>Ilāhayni</td>
+            <td><span class="cat-pill noun">Noun (Dual)</span></td>
+            <td>Two deities / two gods</td>
+            <td class="count-cell"><strong>2</strong></td>
+        </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total Verified Qur'anic Occurrences</td>
+                    <td class="count-cell">2,851</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+    <main id="cardsContainer">
+        
+        <section class="form-card" id="form-1" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">اللَّهُ</span>
+                    <div>
+                        <h3>Allāh — Allah, the One True God</h3>
+                        <span class="cat-pill noun">Proper Noun (Divine Name)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">2699 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">بِسْمِ <span class='highlight'>اللَّهِ</span> الرَّحْمَٰنِ الرَّحِيمِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Fatihah 1:1</span>
+                    <span class="verse-en">In the name of Allah, the Entirely Merciful, the Especially Merciful.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">قُلْ هُوَ <span class='highlight'>اللَّهُ</span> أَحَدٌ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Ikhlas 112:1</span>
+                    <span class="verse-en">Say, 'He is Allah, [who is] One.'</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-2" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">إِلَٰهٌ</span>
+                    <div>
+                        <h3>Ilāh — A deity, god, object of worship</h3>
+                        <span class="cat-pill noun">Noun (Singular)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">111 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَإِلَٰهُكُمْ <span class='highlight'>إِلَٰهٌ</span> وَاحِدٌ ۖ لَّا <span class='highlight'>إِلَٰهَ</span> إِلَّا هُوَ الرَّحْمَٰنُ الرَّحِيمُ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:163</span>
+                    <span class="verse-en">And your god is one God. There is no deity [worthy of worship] except Him, the Entirely Merciful, the Especially Merciful.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">فَاعْلَمْ أَنَّهُ لَا <span class='highlight'>إِلَٰهَ</span> إِلَّا اللَّهُ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Muhammad 47:19</span>
+                    <span class="verse-en">So know that there is no deity except Allah.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-3" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">آلِهَةٌ</span>
+                    <div>
+                        <h3>Ālihah — Deities, gods</h3>
+                        <span class="cat-pill noun">Noun (Broken Plural)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">34 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">أَجَعَلَ <span class='highlight'>الْآلِهَةَ</span> إِلَٰهًا وَاحِدًا ۖ إِنَّ هَٰذَا لَشَيْءٌ عُجَابٌ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Sad 38:5</span>
+                    <span class="verse-en">Has he made the gods [only] one God? Indeed, this is a curious thing.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">لَوْ كَانَ فِيهِمَا <span class='highlight'>آلِهَةٌ</span> إِلَّا اللَّهُ لَفَسَدَتَا</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Anbiya 21:22</span>
+                    <span class="verse-en">Had there been within the heavens and earth gods besides Allah, they both would have been ruined.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-4" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">اللَّهُمَّ</span>
+                    <div>
+                        <h3>Allāhumma — O Allah!</h3>
+                        <span class="cat-pill noun">Vocative Proper Noun</span>
+                    </div>
+                </div>
+                <div class="occ-badge">5 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">قُلِ <span class='highlight'>اللَّهُمَّ</span> مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Ali 'Imran 3:26</span>
+                    <span class="verse-en">Say, 'O Allah, Owner of Sovereignty, You give sovereignty to whom You will.'</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">رَبَّنَا <span class='highlight'>اللَّهُمَّ</span> أَنزِلْ عَلَيْنَا مَائِدَةً مِّنَ السَّمَاءِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Ma'idah 5:114</span>
+                    <span class="verse-en">O Allah, our Lord, send down to us a table [spread with food] from the heaven.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-5" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">إِلَٰهَيْنِ</span>
+                    <div>
+                        <h3>Ilāhayni — Two deities / two gods</h3>
+                        <span class="cat-pill noun">Noun (Dual)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">2 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَقَالَ اللَّهُ لَا تَتَّخِذُوا <span class='highlight'>إِلَٰهَيْنِ</span> اثْنَيْنِ ۖ إِنَّمَا هُوَ إِلَٰهٌ وَاحِدٌ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">An-Nahl 16:51</span>
+                    <span class="verse-en">And Allah has said, 'Do not take for yourselves two deities. He is but one God.'</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">أَأَنتَ قُلْتَ لِلنَّاسِ اتَّخِذُونِي وَأُمِّيَ <span class='highlight'>إِلَٰهَيْنِ</span> مِن دُونِ اللَّهِ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Ma'idah 5:116</span>
+                    <span class="verse-en">Did you say to the people, 'Take me and my mother as deities besides Allah?'</span>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script>
+function updateFontSize(val) {
+    document.documentElement.style.setProperty('--ar-size', val + 'px');
+    document.getElementById('fontVal').textContent = val + 'px';
+}
+function toggleTheme() {
+    const html = document.documentElement;
+    const isDark = html.getAttribute('data-theme') === 'dark';
+    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    document.getElementById('themeBtn').textContent = isDark ? '🌙 Dark' : '☀️ Light';
+}
+function filterForms(group, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('[data-group]').forEach(el => {
+        if (group === 'all' || el.getAttribute('data-group') === group) {
+            el.classList.remove('hidden');
+        } else {
+            el.classList.add('hidden');
+        }
+    });
+}
+function scrollToForm(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+</body>
+</html>

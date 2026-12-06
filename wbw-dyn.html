@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WBW Qur'anic Root Study: د ي ن (D-Y-N)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg: #fbf8f1;
+    --surface: #ffffff;
+    --surface-alt: #f4efe4;
+    --text: #1f2421;
+    --text-muted: #5c635e;
+    --border: #e2dac8;
+    --accent: #1b6b50;
+    --accent-soft: #e6f2ed;
+    --verb-bg: #eef2fa;
+    --verb-text: #2a4b8d;
+    --highlight: #b45309;
+    --highlight-bg: #fef3c7;
+    --ar-size: 32px;
+}
+[data-theme="dark"] {
+    --bg: #12151a;
+    --surface: #1b2028;
+    --surface-alt: #232933;
+    --text: #eef1f5;
+    --text-muted: #9aa4b2;
+    --border: #2e3642;
+    --accent: #34d399;
+    --accent-soft: rgba(52, 211, 153, 0.14);
+    --verb-bg: rgba(96, 165, 250, 0.15);
+    --verb-text: #93c5fd;
+    --highlight: #fbbf24;
+    --highlight-bg: rgba(251, 191, 36, 0.18);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.2s, color 0.2s;
+}
+.ar {
+    font-family: 'Scheherazade New', serif;
+    line-height: 2.25;
+}
+.highlight {
+    color: var(--highlight);
+    background: var(--highlight-bg);
+    padding: 0 6px;
+    border-radius: 6px;
+    font-weight: 700;
+}
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+button.btn {
+    background: var(--surface-alt);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+button.btn.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+[data-theme="dark"] button.btn.active {
+    color: #0b1913;
+}
+.container {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+}
+.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.hero-root {
+    font-size: calc(var(--ar-size) * 1.45);
+    color: var(--accent);
+    font-weight: 700;
+}
+.hero-word {
+    font-size: calc(var(--ar-size) * 1.15);
+    margin-top: -8px;
+}
+.hero-meta {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 14px;
+}
+.stat-pill {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.92rem;
+}
+.chips-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 14px;
+    cursor: pointer;
+    color: var(--text);
+    transition: transform 0.12s, border-color 0.12s;
+}
+.chip:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+.chip .ar {
+    font-size: calc(var(--ar-size) * 0.8);
+    line-height: 1.8;
+}
+.chip .badge {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+.table-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow-x: auto;
+    margin-bottom: 32px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+th, td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+}
+th {
+    background: var(--surface-alt);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+}
+tbody tr {
+    cursor: pointer;
+    transition: background 0.15s;
+}
+tbody tr:hover {
+    background: var(--surface-alt);
+}
+.form-cell {
+    font-size: calc(var(--ar-size) * 0.95);
+    font-weight: 700;
+}
+.count-cell {
+    text-align: right;
+}
+tfoot td {
+    background: var(--surface-alt);
+    font-weight: 700;
+    border-bottom: none;
+}
+.cat-pill {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 6px;
+}
+.cat-pill.noun {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+.cat-pill.verb {
+    background: var(--verb-bg);
+    color: var(--verb-text);
+}
+.form-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 20px;
+    scroll-margin-top: 84px;
+}
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 16px;
+}
+.card-title-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.card-ar {
+    font-size: calc(var(--ar-size) * 1.15);
+    font-weight: 700;
+    color: var(--accent);
+}
+.occ-badge {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+.verses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.verse-box {
+    background: var(--surface-alt);
+    border-radius: 12px;
+    padding: 16px 18px;
+}
+.verse-text {
+    font-size: var(--ar-size);
+    text-align: right;
+    margin-bottom: 8px;
+}
+.verse-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.surah-ref {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+.verse-en {
+    font-size: 0.94rem;
+    color: var(--text-muted);
+}
+.hidden { display: none !important; }
+@media print {
+    .topbar, .chips-wrap { display: none; }
+    body { background: #fff; color: #000; }
+    .form-card, .table-card, .hero { border: 1px solid #ccc; break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+    <div class="nav-links">
+        <a href="index.html">← All 10 Qur'anic Roots</a>
+    </div>
+    <div class="controls">
+        <div class="control-group">
+            <span>Filter:</span>
+            <button class="btn filter-btn active" onclick="filterForms('all', this)">All (5)</button>
+            <button class="btn filter-btn" onclick="filterForms('noun', this)">Nouns & Participles (3)</button>
+            <button class="btn filter-btn" onclick="filterForms('verb', this)">Verbs (2)</button>
+        </div>
+        <div class="control-group">
+            <label for="fontSlider">Arabic Size:</label>
+            <input type="range" id="fontSlider" min="22" max="48" value="32" oninput="updateFontSize(this.value)">
+            <span id="fontVal">32px</span>
+        </div>
+        <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+        <button class="btn" onclick="window.print()">🖨️ Print</button>
+    </div>
+</div>
+
+<div class="container">
+    <header class="hero">
+        <div class="ar hero-root" dir="rtl">د ي ن</div>
+        <div class="ar hero-word" dir="rtl">دِينٌ / دَيْنٌ</div>
+        <div class="hero-meta">
+            <div class="stat-pill"><strong>Transliteration:</strong> D-Y-N</div>
+            <div class="stat-pill"><strong>Core Meaning:</strong> Religion, way of life, judgment, recompense, debt</div>
+            <div class="stat-pill"><strong>Total Qur'anic Occurrences:</strong> 101</div>
+        </div>
+    </header>
+
+    <div class="chips-wrap" id="chipsContainer">
+        <button class="chip" data-group="noun" onclick="scrollToForm('form-1')"><span class="ar">دِينٌ</span> <span class="badge">92</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-2')"><span class="ar">دَيْنٌ</span> <span class="badge">5</span></button>
+<button class="chip" data-group="noun" onclick="scrollToForm('form-3')"><span class="ar">مَدِينِينَ</span> <span class="badge">2</span></button>
+<button class="chip" data-group="verb" onclick="scrollToForm('form-4')"><span class="ar">دَانَ / يَدِينُ</span> <span class="badge">1</span></button>
+<button class="chip" data-group="verb" onclick="scrollToForm('form-5')"><span class="ar">تَدَايَنَ / تَدَايَنتُم</span> <span class="badge">1</span></button>
+
+    </div>
+
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Arabic Form</th>
+                    <th>Transliteration</th>
+                    <th>Morphology</th>
+                    <th>Meaning / Gloss</th>
+                    <th style="text-align:right;">Occurrences</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr data-group="noun" onclick="scrollToForm('form-1')">
+            <td class="ar form-cell">دِينٌ</td>
+            <td>Dīn</td>
+            <td><span class="cat-pill noun">Noun (Singular)</span></td>
+            <td>Religion, creed, Judgment, recompense</td>
+            <td class="count-cell"><strong>92</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-2')">
+            <td class="ar form-cell">دَيْنٌ</td>
+            <td>Dayn</td>
+            <td><span class="cat-pill noun">Noun (Singular)</span></td>
+            <td>Debt, financial obligation</td>
+            <td class="count-cell"><strong>5</strong></td>
+        </tr>
+        <tr data-group="noun" onclick="scrollToForm('form-3')">
+            <td class="ar form-cell">مَدِينِينَ</td>
+            <td>Madīnīn</td>
+            <td><span class="cat-pill noun">Passive Participle (Plural)</span></td>
+            <td>Brought to judgment / indebted / recompensed</td>
+            <td class="count-cell"><strong>2</strong></td>
+        </tr>
+        <tr data-group="verb" onclick="scrollToForm('form-4')">
+            <td class="ar form-cell">دَانَ / يَدِينُ</td>
+            <td>Dāna / Yadīnu</td>
+            <td><span class="cat-pill verb">Form I Verb</span></td>
+            <td>To acknowledge religion / follow truth</td>
+            <td class="count-cell"><strong>1</strong></td>
+        </tr>
+        <tr data-group="verb" onclick="scrollToForm('form-5')">
+            <td class="ar form-cell">تَدَايَنَ / تَدَايَنتُم</td>
+            <td>Tadāyana / Tadāyantum</td>
+            <td><span class="cat-pill verb">Form VI Verb</span></td>
+            <td>To contract a mutual debt</td>
+            <td class="count-cell"><strong>1</strong></td>
+        </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total Verified Qur'anic Occurrences</td>
+                    <td class="count-cell">101</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+    <main id="cardsContainer">
+        
+        <section class="form-card" id="form-1" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">دِينٌ</span>
+                    <div>
+                        <h3>Dīn — Religion, creed, Judgment, recompense</h3>
+                        <span class="cat-pill noun">Noun (Singular)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">92 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">مَالِكِ يَوْمِ <span class='highlight'>الدِّينِ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Fatihah 1:4</span>
+                    <span class="verse-en">Sovereign of the Day of Recompense.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِنَّ <span class='highlight'>الدِّينَ</span> عِندَ اللَّهِ الْإِسْلَامُ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Ali 'Imran 3:19</span>
+                    <span class="verse-en">Indeed, the religion in the sight of Allah is Islam.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">لَكُمْ <span class='highlight'>دِينُكُمْ</span> وَلِيَ <span class='highlight'>دِينِ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Kafirun 109:6</span>
+                    <span class="verse-en">For you is your religion, and for me is my religion.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-2" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">دَيْنٌ</span>
+                    <div>
+                        <h3>Dayn — Debt, financial obligation</h3>
+                        <span class="cat-pill noun">Noun (Singular)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">5 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنتُم بِ<span class='highlight'>دَيْنٍ</span> إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:282</span>
+                    <span class="verse-en">O you who have believed, when you contract a debt for a specified term, write it down.</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">مِن بَعْدِ وَصِيَّةٍ يُوصِي بِهَا أَوْ <span class='highlight'>دَيْنٍ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">An-Nisa 4:11</span>
+                    <span class="verse-en">[Distribution is] after any bequest he [may have] made or debt.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-3" data-group="noun">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">مَدِينِينَ</span>
+                    <div>
+                        <h3>Madīnīn — Brought to judgment / indebted / recompensed</h3>
+                        <span class="cat-pill noun">Passive Participle (Plural)</span>
+                    </div>
+                </div>
+                <div class="occ-badge">2 occurrences</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">فَلَوْلَا إِن كُنتُمْ غَيْرَ <span class='highlight'>مَدِينِينَ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Waqi'ah 56:86</span>
+                    <span class="verse-en">Then why do you not, if you are not to be recompensed,</span>
+                </div>
+            </div>
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">أَإِنَّا <span class='highlight'>لَمَدِينُونَ</span></div>
+                <div class="verse-meta">
+                    <span class="surah-ref">As-Saffat 37:53</span>
+                    <span class="verse-en">Will we indeed be recompensed [for our deeds]?</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-4" data-group="verb">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">دَانَ / يَدِينُ</span>
+                    <div>
+                        <h3>Dāna / Yadīnu — To acknowledge religion / follow truth</h3>
+                        <span class="cat-pill verb">Form I Verb</span>
+                    </div>
+                </div>
+                <div class="occ-badge">1 occurrence</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">وَلَا <span class='highlight'>يَدِينُونَ</span> دِينَ الْحَقِّ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">At-Tawbah 9:29</span>
+                    <span class="verse-en">And do not adopt the religion of truth from those who were given the Scripture.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="form-card" id="form-5" data-group="verb">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <span class="ar card-ar">تَدَايَنَ / تَدَايَنتُم</span>
+                    <div>
+                        <h3>Tadāyana / Tadāyantum — To contract a mutual debt</h3>
+                        <span class="cat-pill verb">Form VI Verb</span>
+                    </div>
+                </div>
+                <div class="occ-badge">1 occurrence</div>
+            </div>
+            <div class="verses-list">
+                
+            <div class="verse-box">
+                <div class="ar verse-text" dir="rtl">إِذَا <span class='highlight'>تَدَايَنتُم</span> بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ</div>
+                <div class="verse-meta">
+                    <span class="surah-ref">Al-Baqarah 2:282</span>
+                    <span class="verse-en">When you contract a debt with one another for a specified term, write it down.</span>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script>
+function updateFontSize(val) {
+    document.documentElement.style.setProperty('--ar-size', val + 'px');
+    document.getElementById('fontVal').textContent = val + 'px';
+}
+function toggleTheme() {
+    const html = document.documentElement;
+    const isDark = html.getAttribute('data-theme') === 'dark';
+    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    document.getElementById('themeBtn').textContent = isDark ? '🌙 Dark' : '☀️ Light';
+}
+function filterForms(group, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('[data-group]').forEach(el => {
+        if (group === 'all' || el.getAttribute('data-group') === group) {
+            el.classList.remove('hidden');
+        } else {
+            el.classList.add('hidden');
+        }
+    });
+}
+function scrollToForm(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
