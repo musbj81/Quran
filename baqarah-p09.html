@@ -3,65 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Surah Al-Baqarah — Mushaf Page 9 (Ayat 2:58–2:61)</title>
+<title>Al-Baqarah — Page 9 (Ayat 2:58–2:61)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #fdfaf3; --surface: #ffffff; --surface-alt: #f5efe2; --border: #e2d8c5;
-    --text: #1f2421; --text-muted: #5c635e; --accent: #1b5e43; --accent-soft: #e6f2ec;
-    --gold: #a67c2e; --shadow: 0 2px 12px rgba(31, 36, 33, 0.06);
-  }
-  body.dark {
-    --bg: #121514; --surface: #1b201e; --surface-alt: #232a27; --border: #2f3834;
-    --text: #eceee9; --text-muted: #9ea6a1; --accent: #4cc392; --accent-soft: #1a3329;
-    --gold: #e0b458; --shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; transition: background 0.25s, color 0.25s; padding-bottom: 4rem; }
-  .ar { font-family: 'Scheherazade New', serif; direction: rtl; line-height: 2.05; }
-  .container { max-width: 1140px; margin: 0 auto; padding: 0 1.25rem; }
-  header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 2rem 0 1.5rem; box-shadow: var(--shadow); }
-  .header-flex { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.25rem; }
-  .title-block h1 { font-size: 1.55rem; font-weight: 700; margin-bottom: 0.25rem; }
-  .title-block p { color: var(--text-muted); font-size: 0.94rem; }
-  .nav-actions { display: flex; flex-wrap: wrap; gap: 0.55rem; align-items: center; }
-  .btn { display: inline-flex; align-items: center; gap: 0.4rem; border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); padding: 0.48rem 0.9rem; border-radius: 10px; font-size: 0.85rem; font-weight: 600; text-decoration: none; cursor: pointer; transition: all 0.15s; }
-  .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
-  .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
-  body.dark .btn-primary { color: #0e1612; }
-  .surah-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 1.5rem; margin: 1.5rem 0; box-shadow: var(--shadow); }
-  .surah-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding-bottom: 0.9rem; margin-bottom: 1.15rem; border-bottom: 1px solid var(--border); }
-  .surah-panel-head h2 { font-size: 1.15rem; font-weight: 700; }
-  .surah-panel-head span { font-size: 0.84rem; color: var(--text-muted); }
-  .ayah-list { display: flex; flex-direction: column; gap: 1rem; }
-  .ayah-row { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 14px; padding: 1.05rem 1.25rem; display: flex; flex-direction: column; gap: 0.65rem; }
-  .ayah-meta-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
-  .ayah-badge { font-size: 0.78rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--border); padding: 0.2rem 0.65rem; border-radius: 999px; }
-  .ayah-en { font-size: 0.88rem; color: var(--text-muted); }
-  .ayah-words { display: flex; flex-wrap: wrap; direction: rtl; gap: 0.55rem; align-items: center; padding: 0.25rem 0; }
-  .w-link { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-radius: 11px; padding: 0.25rem 0.85rem 0.35rem; color: var(--text); transition: transform 0.13s, border-color 0.15s, background 0.15s; }
-  .w-link:hover { transform: translateY(-2px); border-color: var(--accent); background: var(--accent-soft); }
-  .w-link .w-ar { font-size: 2.15rem; font-weight: 700; color: var(--accent); line-height: 1.65; }
-  .w-link .w-sub { font-family: 'Inter', sans-serif; direction: ltr; font-size: 0.72rem; font-weight: 600; color: var(--text-muted); }
-  .w-particle { display: inline-flex; flex-direction: column; align-items: center; background: transparent; border: 1px dashed var(--border); border-radius: 11px; padding: 0.25rem 0.75rem 0.35rem; color: var(--text-muted); }
-  .w-particle .w-ar { font-size: 2.05rem; font-weight: 700; line-height: 1.65; }
-  .w-particle .w-sub { font-family: 'Inter', sans-serif; direction: ltr; font-size: 0.7rem; font-weight: 500; }
-  .ayah-end { font-size: 1.65rem; color: var(--gold); padding: 0 0.25rem; }
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header>
   <div class="container header-flex">
     <div class="title-block">
-      <h1>Surah Al-Baqarah <span class="ar" style="font-size:1.85rem; color:var(--accent);">سُورَةُ الْبَقَرَةِ</span> &middot; Page 9</h1>
+      <h1>Al-Baqarah <span class="ar" style="font-size:1.85rem; color:var(--accent);">سُورَةُ الْبَقَرَةِ</span> &middot; Page 9</h1>
       <p>Ayat <strong>2:58–2:61</strong> &middot; Entering the Sacred Town, Twelve Springs & Ingratitude for Food</p>
     </div>
     <div class="nav-actions">
       <a href="index.html" class="btn">Home</a>
-      <a href="surah-baqarah.html" class="btn">All Pages (2–49)</a>
+      <a href="baqarah-pages.html" class="btn">All Baqarah Pages</a>
       <a href="baqarah-p08.html" class="btn">&larr; Page 8</a>
       <a href="baqarah-p10.html" class="btn btn-primary">Page 10 &rarr;</a>
       <button type="button" class="btn" id="themeToggle">Dark Mode</button>
@@ -69,33 +26,18 @@
   </div>
 </header>
 <main class="container">
-
   <section class="surah-panel">
     <div class="surah-panel-head">
       <h2>Mushaf Page 9 &middot; Ayat 2:58–2:61 (Hizb 4)</h2>
-      <span>Section Theme: <strong>Entering the Sacred Town, Twelve Springs & Ingratitude for Food</strong></span>
+      <span>Theme: <strong>Entering the Sacred Town, Twelve Springs & Ingratitude for Food</strong></span>
     </div>
-    <div class="ayah-row">
-      <div class="ayah-meta-top">
-        <span class="ayah-badge">Surah Al-Baqarah 2:58–2:61 &middot; Mushaf Page 9</span>
-        <span class="ayah-en">Ready for WBW Root Expansion</span>
-      </div>
-      <p style="color:var(--text-muted); font-size:0.94rem; margin-top:0.25rem;">
-        This Mushaf page covers <strong>Ayat 2:58–2:61</strong> (<em>Entering the Sacred Town, Twelve Springs & Ingratitude for Food</em>). As you generate new WBW root study pages (using <code>wbw &lt;root&gt;</code>), we can populate the word-by-word interactive cards on this page and link every root directly.
-      </p>
-      <div style="margin-top:0.65rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-        <a href="surah-baqarah.html" class="btn">View All 48 Mushaf Pages</a>
-        <a href="vocab-directory.html" class="btn">Browse Current 20 Roots</a>
-      </div>
-    </div>
+    <div class="ayah-list" id="ayahList"></div>
   </section>
-
 </main>
 <script>
-document.getElementById("themeToggle").addEventListener("click", function() {
-  document.body.classList.toggle("dark");
-  this.textContent = document.body.classList.contains("dark") ? "Light Mode" : "Dark Mode";
-});
+const pageAyat = [{"num": "2:58–2:61", "en": "Entering the Sacred Town, Twelve Springs & Ingratitude for Food", "words": [{"ar": "سُورَةُ الْبَقَرَةِ", "sub": "Page 9", "en": "Mushaf Page 9", "my": "Halaman Mushaf 9"}, {"ar": "2:58–2:61", "sub": "Hizb 4", "en": "Ayat 2:58–2:61", "my": "Ayat 2:58–2:61"}]}];
+window.renderAyatList(pageAyat, document.getElementById("ayahList"));
 </script>
+<script src="app.js"></script>
 </body>
 </html>
