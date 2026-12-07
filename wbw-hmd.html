@@ -1,633 +1,227 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WBW Qur'anic Root Study: ح م د (Ḥ-M-D)</title>
+<title>WBW Qur'anic Root Study: ح م د (ḥ-m-d)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root {
-    --bg: #fbf8f1;
-    --surface: #ffffff;
-    --surface-alt: #f4efe4;
-    --text: #1f2421;
-    --text-muted: #5c635e;
-    --border: #e2dac8;
-    --accent: #1b6b50;
-    --accent-soft: #e6f2ed;
-    --verb-bg: #eef2fa;
-    --verb-text: #2a4b8d;
-    --highlight: #b45309;
-    --highlight-bg: #fef3c7;
-    --ar-size: 32px;
-}
-[data-theme="dark"] {
-    --bg: #12151a;
-    --surface: #1b2028;
-    --surface-alt: #232933;
-    --text: #eef1f5;
-    --text-muted: #9aa4b2;
-    --border: #2e3642;
-    --accent: #34d399;
-    --accent-soft: rgba(52, 211, 153, 0.14);
-    --verb-bg: rgba(96, 165, 250, 0.15);
-    --verb-text: #93c5fd;
-    --highlight: #fbbf24;
-    --highlight-bg: rgba(251, 191, 36, 0.18);
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    transition: background 0.2s, color 0.2s;
-}
-.ar {
-    font-family: 'Scheherazade New', serif;
-    line-height: 2.25;
-}
-.highlight {
-    color: var(--highlight);
-    background: var(--highlight-bg);
-    padding: 0 6px;
-    border-radius: 6px;
-    font-weight: 700;
-}
-.topbar {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    padding: 12px 20px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    align-items: center;
-    justify-content: space-between;
-}
-.nav-links a {
-    text-decoration: none;
-    color: var(--accent);
-    font-weight: 600;
-    font-size: 0.92rem;
-}
-.controls {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-    align-items: center;
-}
-.control-group {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 0.85rem;
-    color: var(--text-muted);
-}
-button.btn {
-    background: var(--surface-alt);
-    color: var(--text);
-    border: 1px solid var(--border);
-    padding: 6px 12px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 0.85rem;
-    font-weight: 500;
-}
-button.btn.active {
-    background: var(--accent);
-    color: #fff;
-    border-color: var(--accent);
-}
-[data-theme="dark"] button.btn.active {
-    color: #0b1913;
-}
-.container {
-    max-width: 1020px;
-    margin: 0 auto;
-    padding: 28px 20px 60px;
-}
-.hero {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px;
-    text-align: center;
-    margin-bottom: 24px;
-}
-.hero-root {
-    font-size: calc(var(--ar-size) * 1.45);
-    color: var(--accent);
-    font-weight: 700;
-}
-.hero-word {
-    font-size: calc(var(--ar-size) * 1.15);
-    margin-top: -8px;
-}
-.hero-meta {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin-top: 14px;
-}
-.stat-pill {
-    background: var(--surface-alt);
-    border: 1px solid var(--border);
-    padding: 8px 16px;
-    border-radius: 999px;
-    font-size: 0.92rem;
-}
-.chips-wrap {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 24px;
-}
-.chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 4px 14px;
-    cursor: pointer;
-    color: var(--text);
-    transition: transform 0.12s, border-color 0.12s;
-}
-.chip:hover {
-    border-color: var(--accent);
-    transform: translateY(-1px);
-}
-.chip .ar {
-    font-size: calc(var(--ar-size) * 0.8);
-    line-height: 1.8;
-}
-.chip .badge {
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-size: 0.78rem;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 999px;
-}
-.table-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    overflow-x: auto;
-    margin-bottom: 32px;
-}
-table {
-    width: 100%;
-    border-collapse: collapse;
-    text-align: left;
-}
-th, td {
-    padding: 12px 16px;
-    border-bottom: 1px solid var(--border);
-}
-th {
-    background: var(--surface-alt);
-    font-size: 0.82rem;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--text-muted);
-}
-tbody tr {
-    cursor: pointer;
-    transition: background 0.15s;
-}
-tbody tr:hover {
-    background: var(--surface-alt);
-}
-.form-cell {
-    font-size: calc(var(--ar-size) * 0.95);
-    font-weight: 700;
-}
-.count-cell {
-    text-align: right;
-}
-tfoot td {
-    background: var(--surface-alt);
-    font-weight: 700;
-    border-bottom: none;
-}
-.cat-pill {
-    display: inline-block;
-    font-size: 0.76rem;
-    font-weight: 600;
-    padding: 3px 9px;
-    border-radius: 6px;
-}
-.cat-pill.noun {
-    background: var(--accent-soft);
-    color: var(--accent);
-}
-.cat-pill.verb {
-    background: var(--verb-bg);
-    color: var(--verb-text);
-}
-.form-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 22px;
-    margin-bottom: 20px;
-    scroll-margin-top: 84px;
-}
-.card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 16px;
-}
-.card-title-group {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-}
-.card-ar {
-    font-size: calc(var(--ar-size) * 1.15);
-    font-weight: 700;
-    color: var(--accent);
-}
-.occ-badge {
-    background: var(--surface-alt);
-    border: 1px solid var(--border);
-    padding: 6px 14px;
-    border-radius: 999px;
-    font-weight: 600;
-    font-size: 0.88rem;
-}
-.verses-list {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-}
-.verse-box {
-    background: var(--surface-alt);
-    border-radius: 12px;
-    padding: 16px 18px;
-}
-.verse-text {
-    font-size: var(--ar-size);
-    text-align: right;
-    margin-bottom: 8px;
-}
-.verse-meta {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-.surah-ref {
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: var(--accent);
-}
-.verse-en {
-    font-size: 0.94rem;
-    color: var(--text-muted);
-}
-.hidden { display: none !important; }
-@media print {
-    .topbar, .chips-wrap { display: none; }
-    body { background: #fff; color: #000; }
-    .form-card, .table-card, .hero { border: 1px solid #ccc; break-inside: avoid; }
-}
+  :root {
+    --bg: #fdfaf3; --surface: #ffffff; --surface-alt: #f5efe2; --border: #e2d8c5;
+    --text: #1f2421; --text-muted: #5c635e; --accent: #1b5e43; --accent-soft: #e6f2ec;
+    --gold: #a67c2e; --badge-noun: #1b5e43; --badge-noun-bg: #e6f2ec;
+    --badge-verb: #7c3f1d; --badge-verb-bg: #f9ebe3; --arabic-size: 36px;
+    --shadow: 0 2px 10px rgba(31, 36, 33, 0.06);
+  }
+  body.dark {
+    --bg: #121514; --surface: #1b201e; --surface-alt: #232a27; --border: #2f3834;
+    --text: #eceee9; --text-muted: #9ea6a1; --accent: #4cc392; --accent-soft: #1a3329;
+    --gold: #e0b458; --badge-noun: #6ee0b0; --badge-noun-bg: #1a3329;
+    --badge-verb: #f2a374; --badge-verb-bg: #362218;
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; transition: background 0.25s, color 0.25s; padding-bottom: 4rem; }
+  .ar { font-family: 'Scheherazade New', serif; direction: rtl; line-height: 2.05; }
+  header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 2rem 1.25rem 1.5rem; box-shadow: var(--shadow); }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+  .header-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.25rem; }
+  .root-title-box { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+  .root-letters { font-size: 3.1rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 0.2rem 1.25rem; border-radius: 14px; border: 1px solid var(--border); line-height: 1.7; }
+  .root-meta h1 { font-size: 1.45rem; font-weight: 700; margin-bottom: 0.25rem; }
+  .root-meta p { color: var(--text-muted); font-size: 0.95rem; }
+  .nav-pills { display: flex; gap: 0.5rem; margin-top: 0.65rem; flex-wrap: wrap; }
+  .nav-link { font-size: 0.8rem; font-weight: 600; color: var(--accent); text-decoration: none; background: var(--accent-soft); padding: 0.25rem 0.65rem; border-radius: 7px; border: 1px solid var(--border); }
+  .stat-pill { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 14px; padding: 0.85rem 1.35rem; text-align: center; }
+  .stat-pill .num { display: block; font-size: 1.9rem; font-weight: 700; color: var(--gold); line-height: 1.2; }
+  .stat-pill .lbl { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); font-weight: 600; }
+  .controls-bar { position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.75rem 0; box-shadow: var(--shadow); }
+  .controls-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.9rem; }
+  .filter-group { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+  .btn { border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); padding: 0.45rem 0.9rem; border-radius: 8px; font-size: 0.86rem; font-weight: 600; cursor: pointer; transition: all 0.15s; }
+  .btn:hover { border-color: var(--accent); }
+  .btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+  body.dark .btn.active { color: #0e1612; }
+  .slider-group { display: flex; align-items: center; gap: 0.65rem; font-size: 0.85rem; font-weight: 500; color: var(--text-muted); }
+  input[type="range"] { accent-color: var(--accent); cursor: pointer; }
+  .chips-wrap { margin: 1.5rem 0 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .chips-label { font-size: 0.82rem; font-weight: 600; color: var(--text-muted); margin-right: 0.35rem; }
+  .chip { display: inline-flex; align-items: center; gap: 0.45rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 0.2rem 0.85rem; text-decoration: none; color: var(--text); transition: transform 0.12s, border-color 0.15s; }
+  .chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .chip .ar { font-size: 1.45rem; font-weight: 700; line-height: 1.6; }
+  .chip .cnt { font-size: 0.75rem; font-weight: 700; background: var(--surface-alt); padding: 0.1rem 0.45rem; border-radius: 999px; color: var(--text-muted); }
+  .section-title { font-size: 1.15rem; font-weight: 700; margin: 1.75rem 0 0.85rem; }
+  .table-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow-x: auto; box-shadow: var(--shadow); }
+  table { width: 100%; border-collapse: collapse; text-align: left; }
+  th { background: var(--surface-alt); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); padding: 0.85rem 1rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  td { padding: 0.7rem 1rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  tbody tr { cursor: pointer; transition: background 0.12s; }
+  tbody tr:hover { background: var(--surface-alt); }
+  td.ar-cell { font-size: 1.95rem; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .badge { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
+  .badge-noun { background: var(--badge-noun-bg); color: var(--badge-noun); }
+  .badge-verb { background: var(--badge-verb-bg); color: var(--badge-verb); }
+  .freq-cell { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  tfoot td { background: var(--surface-alt); font-weight: 700; border-bottom: none; padding: 0.9rem 1rem; }
+  .form-cards { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.25rem; }
+  .form-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.35rem 1.5rem; box-shadow: var(--shadow); scroll-margin-top: 4.5rem; }
+  .form-card-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding-bottom: 0.9rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); }
+  .form-card-title { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .form-card-title .ar { font-size: 2.35rem; font-weight: 700; color: var(--accent); line-height: 1.6; }
+  .form-card-meta { display: flex; flex-direction: column; gap: 0.2rem; }
+  .form-card-meta .translit { font-weight: 700; font-size: 1rem; }
+  .form-card-meta .gloss { font-size: 0.88rem; color: var(--text-muted); }
+  .count-pill { font-weight: 700; font-size: 0.85rem; background: var(--surface-alt); border: 1px solid var(--border); padding: 0.35rem 0.8rem; border-radius: 999px; color: var(--gold); }
+  .examples-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; }
+  .example-box { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.15rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.65rem; }
+  .example-ar { font-size: var(--arabic-size); text-align: right; color: var(--text); padding: 0.25rem 0; }
+  .example-ref { font-size: 0.78rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; }
+  .example-en { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; }
 </style>
 </head>
 <body>
-<div class="topbar">
-    <div class="nav-links">
-        <a href="index.html">← All 10 Qur'anic Roots</a>
-    </div>
-    <div class="controls">
-        <div class="control-group">
-            <span>Filter:</span>
-            <button class="btn filter-btn active" onclick="filterForms('all', this)">All (7)</button>
-            <button class="btn filter-btn" onclick="filterForms('noun', this)">Nouns & Participles (6)</button>
-            <button class="btn filter-btn" onclick="filterForms('verb', this)">Verbs (1)</button>
+<header>
+  <div class="container">
+    <div class="header-top">
+      <div class="root-title-box">
+        <div class="root-letters ar">ح م د</div>
+        <div class="root-meta">
+          <h1>Qur'anic Root Analysis: <span class="ar" style="font-size:1.85rem; color:var(--accent);">الْحَمْدُ / حَمِيدٌ / مُحَمَّدٌ</span> (<em>ḥ-m-d</em>)</h1>
+          <p>Core Meaning: <strong>Praise, gratitude, commendation, admirable quality</strong></p>
+          <div class="nav-pills">
+            <a href="index.html" class="nav-link">&larr; Library Home</a>
+            <a href="vocab-directory.html" class="nav-link">📊 Directory &amp; Counts</a>
+          </div>
         </div>
-        <div class="control-group">
-            <label for="fontSlider">Arabic Size:</label>
-            <input type="range" id="fontSlider" min="22" max="48" value="32" oninput="updateFontSize(this.value)">
-            <span id="fontVal">32px</span>
-        </div>
-        <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
-        <button class="btn" onclick="window.print()">🖨️ Print</button>
+      </div>
+      <div class="stat-pill">
+        <span class="num">68</span>
+        <span class="lbl">Total Qur'anic Occurrences</span>
+      </div>
     </div>
+  </div>
+</header>
+
+<div class="controls-bar">
+  <div class="container controls-inner">
+    <div class="filter-group">
+      <button class="btn active" data-filter="all">All Forms (7)</button>
+      <button class="btn" data-filter="noun">Nouns &amp; Participles (6)</button>
+      <button class="btn" data-filter="verb">Verbs (1)</button>
+    </div>
+    <div class="slider-group">
+      <label for="fontSlider">Arabic Size: <strong id="fontVal">36px</strong></label>
+      <input type="range" id="fontSlider" min="24" max="54" value="36">
+      <button class="btn" id="themeToggle" type="button">Dark Mode</button>
+    </div>
+  </div>
 </div>
 
-<div class="container">
-    <header class="hero">
-        <div class="ar hero-root" dir="rtl">ح م د</div>
-        <div class="ar hero-word" dir="rtl">حَمْدٌ / مَحْمُودٌ</div>
-        <div class="hero-meta">
-            <div class="stat-pill"><strong>Transliteration:</strong> Ḥ-M-D</div>
-            <div class="stat-pill"><strong>Core Meaning:</strong> Praise, gratitude, commendation</div>
-            <div class="stat-pill"><strong>Total Qur'anic Occurrences:</strong> 68</div>
-        </div>
-    </header>
-
-    <div class="chips-wrap" id="chipsContainer">
-        <button class="chip" data-group="noun" onclick="scrollToForm('form-1')"><span class="ar">حَمْدٌ</span> <span class="badge">43</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-2')"><span class="ar">حَمِيدٌ</span> <span class="badge">17</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-3')"><span class="ar">مُحَمَّدٌ</span> <span class="badge">4</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-4')"><span class="ar">أَحْمَدُ</span> <span class="badge">1</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-5')"><span class="ar">مَحْمُودٌ</span> <span class="badge">1</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-6')"><span class="ar">حَامِدُونَ</span> <span class="badge">1</span></button>
-<button class="chip" data-group="verb" onclick="scrollToForm('form-7')"><span class="ar">يُحْمَدُوا</span> <span class="badge">1</span></button>
-
-    </div>
-
-    <div class="table-card">
-        <table>
-            <thead>
-                <tr>
-                    <th>Arabic Form</th>
-                    <th>Transliteration</th>
-                    <th>Morphology</th>
-                    <th>Meaning / Gloss</th>
-                    <th style="text-align:right;">Occurrences</th>
-                </tr>
-            </thead>
-            <tbody>
-                
-        <tr data-group="noun" onclick="scrollToForm('form-1')">
-            <td class="ar form-cell">حَمْدٌ</td>
-            <td>Ḥamd</td>
-            <td><span class="cat-pill noun">Verbal Noun / Masdar</span></td>
-            <td>Praise, gratitude</td>
-            <td class="count-cell"><strong>43</strong></td>
+<main class="container">
+  <div class="chips-wrap" id="chipsWrap"><span class="chips-label">Quick Jump:</span></div>
+  <h2 class="section-title">Summary of Morphological Forms (Nouns &amp; Participles First, Then Verbs)</h2>
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Category</th>
+          <th>English / Malay Gloss</th>
+          <th style="text-align:right;">Occurrences</th>
         </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-2')">
-            <td class="ar form-cell">حَمِيدٌ</td>
-            <td>Ḥamīd</td>
-            <td><span class="cat-pill noun">Intensive Adjective (Faʿīl)</span></td>
-            <td>Praiseworthy, Worthy of All Praise</td>
-            <td class="count-cell"><strong>17</strong></td>
+      </thead>
+      <tbody id="tableBody"></tbody>
+      <tfoot>
+        <tr>
+          <td colspan="4">Total Verified Qur'anic Occurrences (Root <span class="ar" style="font-size:1.3rem;">ح م د</span>)</td>
+          <td class="freq-cell" style="color:var(--gold); font-size:1.05rem;">68</td>
         </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-3')">
-            <td class="ar form-cell">مُحَمَّدٌ</td>
-            <td>Muḥammad</td>
-            <td><span class="cat-pill noun">Proper Noun / Passive Participle (Form II)</span></td>
-            <td>Muhammad (The Praised One)</td>
-            <td class="count-cell"><strong>4</strong></td>
-        </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-4')">
-            <td class="ar form-cell">أَحْمَدُ</td>
-            <td>Aḥmad</td>
-            <td><span class="cat-pill noun">Proper Noun / Elative (Afʿal)</span></td>
-            <td>Ahmad (Most Praiseworthy)</td>
-            <td class="count-cell"><strong>1</strong></td>
-        </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-5')">
-            <td class="ar form-cell">مَحْمُودٌ</td>
-            <td>Maḥmūd</td>
-            <td><span class="cat-pill noun">Passive Participle (Form I)</span></td>
-            <td>Praised, laudable</td>
-            <td class="count-cell"><strong>1</strong></td>
-        </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-6')">
-            <td class="ar form-cell">حَامِدُونَ</td>
-            <td>Ḥāmidūn</td>
-            <td><span class="cat-pill noun">Active Participle (Plural)</span></td>
-            <td>Those who praise Allah</td>
-            <td class="count-cell"><strong>1</strong></td>
-        </tr>
-        <tr data-group="verb" onclick="scrollToForm('form-7')">
-            <td class="ar form-cell">يُحْمَدُوا</td>
-            <td>Yuḥmadū</td>
-            <td><span class="cat-pill verb">Form I Passive Verb</span></td>
-            <td>To be praised</td>
-            <td class="count-cell"><strong>1</strong></td>
-        </tr>
-            </tbody>
-            <tfoot>
-                <tr>
-                    <td colspan="4">Total Verified Qur'anic Occurrences</td>
-                    <td class="count-cell">68</td>
-                </tr>
-            </tfoot>
-        </table>
-    </div>
-
-    <main id="cardsContainer">
-        
-        <section class="form-card" id="form-1" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">حَمْدٌ</span>
-                    <div>
-                        <h3>Ḥamd — Praise, gratitude</h3>
-                        <span class="cat-pill noun">Verbal Noun / Masdar</span>
-                    </div>
-                </div>
-                <div class="occ-badge">43 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl"><span class='highlight'>الْحَمْدُ</span> لِلَّهِ رَبِّ الْعَالَمِينَ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Fatihah 1:2</span>
-                    <span class="verse-en">[All] praise is [due] to Allah, Lord of the worlds.</span>
-                </div>
-            </div>
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَقُلِ <span class='highlight'>الْحَمْدُ</span> لِلَّهِ الَّذِي لَمْ يَتَّخِذْ وَلَدًا</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Isra 17:111</span>
-                    <span class="verse-en">And say, 'Praise to Allah, who has not taken a son.'</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-2" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">حَمِيدٌ</span>
-                    <div>
-                        <h3>Ḥamīd — Praiseworthy, Worthy of All Praise</h3>
-                        <span class="cat-pill noun">Intensive Adjective (Faʿīl)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">17 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَاعْلَمُوا أَنَّ اللَّهَ غَنِيٌّ <span class='highlight'>حَمِيدٌ</span></div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Baqarah 2:267</span>
-                    <span class="verse-en">And know that Allah is Free of need and Praiseworthy.</span>
-                </div>
-            </div>
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">تَنزِيلٌ مِّنْ حَكِيمٍ <span class='highlight'>حَمِيدٍ</span></div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Fussilat 41:42</span>
-                    <span class="verse-en">[It is] a revelation from a [Lord who is] Wise and Praiseworthy.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-3" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">مُحَمَّدٌ</span>
-                    <div>
-                        <h3>Muḥammad — Muhammad (The Praised One)</h3>
-                        <span class="cat-pill noun">Proper Noun / Passive Participle (Form II)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">4 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl"><span class='highlight'>مُّحَمَّدٌ</span> رَّسُولُ اللَّهِ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Fath 48:29</span>
-                    <span class="verse-en">Muhammad is the Messenger of Allah.</span>
-                </div>
-            </div>
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَمَا <span class='highlight'>مُحَمَّدٌ</span> إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Ali 'Imran 3:144</span>
-                    <span class="verse-en">Muhammad is not but a messenger. [Other] messengers have passed on before him.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-4" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">أَحْمَدُ</span>
-                    <div>
-                        <h3>Aḥmad — Ahmad (Most Praiseworthy)</h3>
-                        <span class="cat-pill noun">Proper Noun / Elative (Afʿal)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">1 occurrence</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِن بَعْدِي اسْمُهُ <span class='highlight'>أَحْمَدُ</span></div>
-                <div class="verse-meta">
-                    <span class="surah-ref">As-Saff 61:6</span>
-                    <span class="verse-en">And bringing good tidings of a messenger to come after me, whose name is Ahmad.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-5" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">مَحْمُودٌ</span>
-                    <div>
-                        <h3>Maḥmūd — Praised, laudable</h3>
-                        <span class="cat-pill noun">Passive Participle (Form I)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">1 occurrence</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">عَسَىٰ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا <span class='highlight'>مَّحْمُودًا</span></div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Isra 17:79</span>
-                    <span class="verse-en">It is expected that your Lord will resurrect you to a praised station.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-6" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">حَامِدُونَ</span>
-                    <div>
-                        <h3>Ḥāmidūn — Those who praise Allah</h3>
-                        <span class="cat-pill noun">Active Participle (Plural)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">1 occurrence</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">التَّائِبُونَ الْعَابِدُونَ <span class='highlight'>الْحَامِدُونَ</span> السَّائِحُونَ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">At-Tawbah 9:112</span>
-                    <span class="verse-en">[Such believers are] the repentant, the worshippers, the praisers [of Allah], the travelers [for His cause].</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-7" data-group="verb">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">يُحْمَدُوا</span>
-                    <div>
-                        <h3>Yuḥmadū — To be praised</h3>
-                        <span class="cat-pill verb">Form I Passive Verb</span>
-                    </div>
-                </div>
-                <div class="occ-badge">1 occurrence</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَيُحِبُّونَ أَن <span class='highlight'>يُحْمَدُوا</span> بِمَا لَمْ يَفْعَلُوا</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Ali 'Imran 3:188</span>
-                    <span class="verse-en">And love to be praised for what they did not do.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-    </main>
-</div>
+      </tfoot>
+    </table>
+  </div>
+  <h2 class="section-title">Representative Qur'anic Examples by Morphological Form</h2>
+  <div class="form-cards" id="cardsContainer"></div>
+</main>
 
 <script>
-function updateFontSize(val) {
-    document.documentElement.style.setProperty('--ar-size', val + 'px');
-    document.getElementById('fontVal').textContent = val + 'px';
+const formsData = [{"id": "f1", "arabic": "الْحَمْدُ / حَمْدٌ", "translit": "al-ḥamd / ḥamd", "type": "noun", "category": "Verbal Noun / Maṣdar (Form I)", "gloss": "Praise, gratitude / Segala puji", "count": 43, "examples": [{"ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", "ref": "Surah Al-Fatihah 1:2", "en": "[All] praise (al-ḥamdu) is [due] to Allah, Lord of the worlds."}]}, {"id": "f2", "arabic": "حَمِيدٌ / الْحَمِيدُ", "translit": "ḥamīd / al-Ḥamīd", "type": "noun", "category": "Adjective (Faʿīl)", "gloss": "Praiseworthy / Yang Maha Terpuji", "count": 17, "examples": [{"ar": "وَهُوَ الْوَلِيُّ الْحَمِيدُ", "ref": "Surah Ash-Shura 42:28", "en": "And He is the Protector, the Praiseworthy (al-Ḥamīd)."}]}, {"id": "f3", "arabic": "مُحَمَّدٌ", "translit": "Muḥammad", "type": "noun", "category": "Form II Passive Participle / Proper Name", "gloss": "Muhammad (The Praised One) / Nabi Muhammad", "count": 4, "examples": [{"ar": "مُّحَمَّدٌ رَّسُولُ اللَّهِ", "ref": "Surah Al-Fath 48:29", "en": "Muhammad (Muḥammadun) is the Messenger of Allah."}]}, {"id": "f4", "arabic": "أَحْمَدُ", "translit": "Aḥmad", "type": "noun", "category": "Elative / Proper Name", "gloss": "Ahmad (Most Praiseworthy) / Nabi Ahmad", "count": 1, "examples": [{"ar": "وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِن بَعْدِي اسْمُهُ أَحْمَدُ", "ref": "Surah As-Saff 61:6", "en": "And bringing good tidings of a messenger to come after me, whose name is Ahmad (Aḥmadu)."}]}, {"id": "f5", "arabic": "مَّحْمُودًا", "translit": "maḥmūdā", "type": "noun", "category": "Form I Passive Participle", "gloss": "Praised, commendable / Yang terpuji", "count": 1, "examples": [{"ar": "عَسَىٰ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا مَّحْمُودًا", "ref": "Surah Al-Isra 17:79", "en": "It is expected that your Lord will resurrect you to a praised station (maqāman maḥmūdā)."}]}, {"id": "f6", "arabic": "الْحَامِدُونَ", "translit": "al-ḥāmidūn", "type": "noun", "category": "Active Participle (Plural)", "gloss": "Those who praise (Allah) / Orang-orang yang memuji", "count": 1, "examples": [{"ar": "التَّائِبُونَ الْعَابِدُونَ الْحَامِدُونَ", "ref": "Surah At-Tawbah 9:112", "en": "[Such believers are] the repentant, the worshippers, the praisers [of Allah] (al-ḥāmidūn)."}]}, {"id": "f7", "arabic": "يُحْمَدُوا", "translit": "yuḥmadū", "type": "verb", "category": "Form I Passive Imperfect Verb", "gloss": "To be praised / Dipuji", "count": 1, "examples": [{"ar": "وَيُحِبُّونَ أَن يُحْمَدُوا بِمَا لَمْ يَفْعَلُوا", "ref": "Surah Ali 'Imran 3:188", "en": "And love to be praised (yuḥmadū) for what they have not done."}]}];
+const tableBody = document.getElementById('tableBody');
+const cardsContainer = document.getElementById('cardsContainer');
+const chipsWrap = document.getElementById('chipsWrap');
+
+function renderAll(filter = 'all') {
+  tableBody.innerHTML = '';
+  cardsContainer.innerHTML = '';
+  chipsWrap.innerHTML = '<span class="chips-label">Quick Jump:</span>';
+  formsData.forEach(item => {
+    if (filter !== 'all' && item.type !== filter) return;
+    const chip = document.createElement('a');
+    chip.href = `#${item.id}`;
+    chip.className = 'chip';
+    chip.innerHTML = `<span class="ar">${item.arabic}</span><span class="cnt">${item.count.toLocaleString()}</span>`;
+    chipsWrap.appendChild(chip);
+
+    const tr = document.createElement('tr');
+    tr.onclick = () => document.getElementById(item.id).scrollIntoView({ behavior: 'smooth' });
+    const badgeClass = item.type === 'noun' ? 'badge-noun' : 'badge-verb';
+    tr.innerHTML = `
+      <td class="ar ar-cell">${item.arabic}</td>
+      <td><strong>${item.translit}</strong></td>
+      <td><span class="badge ${badgeClass}">${item.category}</span></td>
+      <td>${item.gloss}</td>
+      <td class="freq-cell">${item.count.toLocaleString()}</td>
+    `;
+    tableBody.appendChild(tr);
+
+    const card = document.createElement('section');
+    card.className = 'form-card';
+    card.id = item.id;
+    const examplesHtml = item.examples.map(ex => `
+      <div class="example-box">
+        <div class="example-ar ar">${ex.ar}</div>
+        <div>
+          <div class="example-ref">${ex.ref}</div>
+          <div class="example-en">${ex.en}</div>
+        </div>
+      </div>
+    `).join('');
+    card.innerHTML = `
+      <div class="form-card-header">
+        <div class="form-card-title">
+          <span class="ar">${item.arabic}</span>
+          <div class="form-card-meta">
+            <span class="translit">${item.translit} — <span class="badge ${badgeClass}">${item.category}</span></span>
+            <span class="gloss">${item.gloss}</span>
+          </div>
+        </div>
+        <span class="count-pill">${item.count.toLocaleString()} occurrence${item.count > 1 ? 's' : ''}</span>
+      </div>
+      <div class="examples-grid">${examplesHtml}</div>
+    `;
+    cardsContainer.appendChild(card);
+  });
 }
-function toggleTheme() {
-    const html = document.documentElement;
-    const isDark = html.getAttribute('data-theme') === 'dark';
-    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
-    document.getElementById('themeBtn').textContent = isDark ? '🌙 Dark' : '☀️ Light';
-}
-function filterForms(group, btn) {
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+renderAll();
+document.querySelectorAll('.filter-group .btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-group .btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    document.querySelectorAll('[data-group]').forEach(el => {
-        if (group === 'all' || el.getAttribute('data-group') === group) {
-            el.classList.remove('hidden');
-        } else {
-            el.classList.add('hidden');
-        }
-    });
-}
-function scrollToForm(id) {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-}
+    renderAll(btn.dataset.filter);
+  });
+});
+document.getElementById('fontSlider').addEventListener('input', (e) => {
+  const px = e.target.value + 'px';
+  document.getElementById('fontVal').textContent = px;
+  document.documentElement.style.setProperty('--arabic-size', px);
+});
+document.getElementById('themeToggle').addEventListener('click', function() {
+  document.body.classList.toggle('dark');
+  this.textContent = document.body.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+});
 </script>
 </body>
 </html>

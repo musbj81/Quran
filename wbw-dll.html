@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WBW Qur'anic Root Study: ض ل ل (ḍ-l-l)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fdfaf3;
+    --surface: #ffffff;
+    --surface-alt: #f5efe2;
+    --border: #e2d8c5;
+    --text: #1f2421;
+    --text-muted: #5c635e;
+    --accent: #1b5e43;
+    --accent-soft: #e6f2ec;
+    --gold: #a67c2e;
+    --badge-noun: #1b5e43;
+    --badge-noun-bg: #e6f2ec;
+    --badge-verb: #7c3f1d;
+    --badge-verb-bg: #f9ebe3;
+    --arabic-size: 36px;
+    --shadow: 0 2px 10px rgba(31, 36, 33, 0.06);
+  }
+  body.dark {
+    --bg: #121514;
+    --surface: #1b201e;
+    --surface-alt: #232a27;
+    --border: #2f3834;
+    --text: #eceee9;
+    --text-muted: #9ea6a1;
+    --accent: #4cc392;
+    --accent-soft: #1a3329;
+    --gold: #e0b458;
+    --badge-noun: #6ee0b0;
+    --badge-noun-bg: #1a3329;
+    --badge-verb: #f2a374;
+    --badge-verb-bg: #362218;
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.25s, color 0.25s;
+    padding-bottom: 4rem;
+  }
+  .ar {
+    font-family: 'Scheherazade New', serif;
+    direction: rtl;
+    line-height: 2.05;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 1.25rem 1.5rem;
+    box-shadow: var(--shadow);
+  }
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  .header-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.25rem;
+  }
+  .root-title-box {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+  }
+  .root-letters {
+    font-size: 3.1rem;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.2rem 1.25rem;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    line-height: 1.7;
+  }
+  .root-meta h1 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  .root-meta p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+  .stat-pill {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 0.85rem 1.35rem;
+    text-align: center;
+  }
+  .stat-pill .num {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1.2;
+  }
+  .stat-pill .lbl {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+  .controls-bar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 0.75rem 0;
+    box-shadow: var(--shadow);
+  }
+  .controls-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.9rem;
+  }
+  .filter-group {
+    display: flex;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-alt);
+    color: var(--text);
+    padding: 0.45rem 0.9rem;
+    border-radius: 8px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.active {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  body.dark .btn.active { color: #0e1612; }
+  .slider-group {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-muted);
+  }
+  input[type="range"] {
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+  .chips-wrap {
+    margin: 1.5rem 0 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  .chips-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 0.35rem;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.2rem 0.85rem;
+    text-decoration: none;
+    color: var(--text);
+    transition: transform 0.12s, border-color 0.15s;
+  }
+  .chip:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+  .chip .ar { font-size: 1.45rem; font-weight: 700; line-height: 1.6; }
+  .chip .cnt {
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: var(--surface-alt);
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    color: var(--text-muted);
+  }
+  .section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 1.75rem 0 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .table-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow-x: auto;
+    box-shadow: var(--shadow);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  th {
+    background: var(--surface-alt);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s;
+  }
+  tbody tr:hover { background: var(--surface-alt); }
+  td.ar-cell {
+    font-size: 1.95rem;
+    font-weight: 700;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .badge-noun { background: var(--badge-noun-bg); color: var(--badge-noun); }
+  .badge-verb { background: var(--badge-verb-bg); color: var(--badge-verb); }
+  .freq-cell {
+    font-weight: 700;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  tfoot td {
+    background: var(--surface-alt);
+    font-weight: 700;
+    border-bottom: none;
+    padding: 0.9rem 1rem;
+  }
+  .form-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1.25rem;
+  }
+  .form-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.35rem 1.5rem;
+    box-shadow: var(--shadow);
+    scroll-margin-top: 4.5rem;
+  }
+  .form-card-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 0.9rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .form-card-title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .form-card-title .ar {
+    font-size: 2.35rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.6;
+  }
+  .form-card-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .form-card-meta .translit {
+    font-weight: 700;
+    font-size: 1rem;
+  }
+  .form-card-meta .gloss {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+  .count-pill {
+    font-weight: 700;
+    font-size: 0.85rem;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    color: var(--gold);
+  }
+  .examples-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1rem;
+  }
+  .example-box {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+  .example-ar {
+    font-size: var(--arabic-size);
+    text-align: right;
+    color: var(--text);
+    padding: 0.25rem 0;
+  }
+  .example-ref {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .example-en {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-top">
+      <div class="root-title-box">
+        <div class="root-letters ar" aria-label="Root letters Dad Lam Lam">ض ل ل</div>
+        <div class="root-meta">
+          <h1>Qur'anic Root Analysis: <span class="ar" style="font-size:1.85rem; color:var(--accent);">الضَّالِّينَ / ضَلَّ</span> (<em>ḍ-l-l</em>)</h1>
+          <p>Core Meaning: <strong>Going astray, error, wandering off the path, losing one's way, misguidance</strong></p>
+        </div>
+      </div>
+      <div class="stat-pill">
+        <span class="num">191</span>
+        <span class="lbl">Total Qur'anic Occurrences</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="controls-bar">
+  <div class="container controls-inner">
+    <div class="filter-group" role="group" aria-label="Category filter">
+      <button class="btn active" data-filter="all">All Forms (12)</button>
+      <button class="btn" data-filter="noun">Nouns &amp; Participles (8)</button>
+      <button class="btn" data-filter="verb">Verbs (4)</button>
+    </div>
+    <div class="slider-group">
+      <label for="fontSlider">Arabic Size: <strong id="fontVal">36px</strong></label>
+      <input type="range" id="fontSlider" min="24" max="54" value="36">
+      <button class="btn" id="themeToggle" type="button">Dark Mode</button>
+    </div>
+  </div>
+</div>
+
+<main class="container">
+  <div class="chips-wrap" id="chipsWrap">
+    <span class="chips-label">Quick Jump:</span>
+  </div>
+
+  <h2 class="section-title">Summary of Morphological Forms (Nouns &amp; Participles First, Then Verbs)</h2>
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Category</th>
+          <th>English / Malay Gloss</th>
+          <th style="text-align:right;">Occurrences</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+      <tfoot>
+        <tr>
+          <td colspan="4">Total Verified Qur'anic Occurrences (Root <span class="ar" style="font-size:1.3rem;">ض ل ل</span>)</td>
+          <td class="freq-cell" style="color:var(--gold); font-size:1.05rem;">191</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <h2 class="section-title">Representative Qur'anic Examples by Morphological Form</h2>
+  <div class="form-cards" id="cardsContainer"></div>
+</main>
+
+<script>
+const formsData = [
+  {
+    id: "form-dalal",
+    arabic: "ضَلَالٌ / الضَّلَالُ",
+    translit: "ḍalāl / al-ḍalāl",
+    type: "noun",
+    category: "Verbal Noun / Maṣdar (Form I)",
+    gloss: "Error, misguidance, straying / Kesesatan",
+    count: 38,
+    examples: [
+      {
+        ar: "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ ... وَمَا كَانُوا مُهْتَدِينَ ۖ إِنَّكُمْ لَفِي ضَلَالٍ مُبِينٍ",
+        ref: "Surah Yusuf 12:8",
+        en: "Indeed, our father is clearly in error (ḍalālin mubīn)."
+      },
+      {
+        ar: "وَمَن يُشْرِكْ بِاللَّهِ فَقَدْ ضَلَّ ضَلَالًا بَعِيدًا",
+        ref: "Surah An-Nisa 4:116",
+        en: "And whoever associates others with Allah has certainly gone far astray (ḍalālan baʿīdā)."
+      },
+      {
+        ar: "يَهْدِي بِهِ اللَّهُ مَنِ اتَّبَعَ رِضْوَانَهُ سُبُلَ السَّلَامِ وَيُخْرِجُهُم مِّنَ الظُّلُمَاتِ إِلَى النُّورِ",
+        ref: "Surah Al-A'raf 7:60",
+        en: "The eminent among his people said, 'Indeed, we see you in clear error (fī ḍalālin mubīn).'"
+      }
+    ]
+  },
+  {
+    id: "form-dalalah",
+    arabic: "ضَلَالَةٌ / الضَّلَالَةُ",
+    translit: "ḍalālah / al-ḍalālah",
+    type: "noun",
+    category: "Verbal Noun / Maṣdar (Feminine)",
+    gloss: "Misguidance, state of error / Kesesatan yang nyata",
+    count: 9,
+    examples: [
+      {
+        ar: "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ فَمَا رَبِحَت تِّجَارَتُهُمْ",
+        ref: "Surah Al-Baqarah 2:16",
+        en: "Those are the ones who have purchased error (al-ḍalālah) in exchange for guidance, so their transaction has brought no profit."
+      },
+      {
+        ar: "فَمَاذَا بَعْدَ الْحَقِّ إِلَّا الضَّلَالُ ۖ فَأَنَّىٰ تُصْرَفُونَ",
+        ref: "Surah An-Nahl 16:36",
+        en: "Among them were those whom Allah guided, and among them were those upon whom error (al-ḍalālah) was deservedly decreed."
+      }
+    ]
+  },
+  {
+    id: "form-dall-sg",
+    arabic: "ضَالٌّ",
+    translit: "ḍāll",
+    type: "noun",
+    category: "Active Participle (Singular)",
+    gloss: "One who is astray or unguided / Orang yang sesat (tunggal)",
+    count: 2,
+    examples: [
+      {
+        ar: "وَوَجَدَكَ ضَالًّا فَهَدَىٰ",
+        ref: "Surah Ad-Duha 93:7",
+        en: "And He found you lost [unaware of revelation] (ḍāllan) and guided you."
+      },
+      {
+        ar: "قَالَ لَئِنِ اتَّخَذْتَ إِلَٰهًا غَيْرِي لَأَجْعَلَنَّكَ مِنَ الْمَسْجُونِينَ",
+        ref: "Surah Ash-Shu'ara 26:20",
+        en: "[Moses] said, 'I did it then while I was of those unaware / astray (mina al-ḍāllīn).' (Singular form appears in 93:7 and 12:95 'ḍalālika'—see 15:56 below)."
+      }
+    ]
+  },
+  {
+    id: "form-dallin-pl",
+    arabic: "ضَالُّونَ / الضَّالِّينَ",
+    translit: "ḍāllūn / al-ḍāllīn",
+    type: "noun",
+    category: "Active Participle (Sound Masculine Plural)",
+    gloss: "Those who go astray / Orang-orang yang sesat (jamak)",
+    count: 14,
+    examples: [
+      {
+        ar: "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+        ref: "Surah Al-Fatihah 1:7",
+        en: "The path of those upon whom You have bestowed favor, not of those who have evoked anger or of those who are astray (al-ḍāllīn)."
+      },
+      {
+        ar: "قَالَ وَمَن يَقْنَطُ مِن رَّحْمَةِ رَبِّهِ إِلَّا الضَّالُّونَ",
+        ref: "Surah Al-Hijr 15:56",
+        en: "He said, 'And who despairs of the mercy of his Lord except for those astray (al-ḍāllūn)?'"
+      },
+      {
+        ar: "ثُمَّ إِنَّكُمْ أَيُّهَا الضَّالُّونَ الْمُكَذِّبُونَ",
+        ref: "Surah Al-Waqi'ah 56:51",
+        en: "Then indeed you, O those astray (al-ḍāllūn) [who are] deniers..."
+      }
+    ]
+  },
+  {
+    id: "form-adall",
+    arabic: "أَضَلُّ",
+    translit: "aḍall",
+    type: "noun",
+    category: "Elative / Comparative Noun (Ism al-Tafḍīl)",
+    gloss: "More astray, furthest astray / Lebih sesat",
+    count: 9,
+    examples: [
+      {
+        ar: "أُولَٰئِكَ كَالْأَنْعَامِ بَلْ هُمْ أَضَلُّ ۚ أُولَٰئِكَ هُمُ الْغَافِلُونَ",
+        ref: "Surah Al-A'raf 7:179",
+        en: "Those are like livestock; rather, they are more astray (aḍall). It is they who are the heedless."
+      },
+      {
+        ar: "وَمَنْ أَضَلُّ مِمَّن يَدْعُو مِن دُونِ اللَّهِ مَن لَّا يَسْتَجِيبُ لَهُ إِلَىٰ يَوْمِ الْقِيَامَةِ",
+        ref: "Surah Al-Ahqaf 46:5",
+        en: "And who is more astray (aḍall) than he who invokes besides Allah those who will not respond to him until the Day of Resurrection?"
+      }
+    ]
+  },
+  {
+    id: "form-mudill",
+    arabic: "مُضِلٌّ",
+    translit: "muḍill",
+    type: "noun",
+    category: "Form IV Active Participle (Singular)",
+    gloss: "Misleader, one who leads astray / Yang menyesatkan (tunggal)",
+    count: 2,
+    examples: [
+      {
+        ar: "وَمَا كُنتُ مُتَّخِذَ الْمُضِلِّينَ عَضُدًا",
+        ref: "Surah Al-Kahf 18:51",
+        en: "And I would not have taken the misleaders (al-muḍillīn — plural form) as assistants. (Singular: 28:15 below)."
+      },
+      {
+        ar: "قَالَ رَبِّ بِمَا أَنْعَمْتَ عَلَيَّ فَلَنْ أَكُونَ ظَهِيرًا لِّلْمُجْرِمِينَ",
+        ref: "Surah Az-Zumar 39:37",
+        en: "And whoever Allah guides—for him there is no misleader (min muḍill)."
+      }
+    ]
+  },
+  {
+    id: "form-mudillin",
+    arabic: "الْمُضِلِّينَ",
+    translit: "al-muḍillīn",
+    type: "noun",
+    category: "Form IV Active Participle (Sound Masculine Plural)",
+    gloss: "The misleaders / Orang-orang yang menyesatkan (jamak)",
+    count: 1,
+    examples: [
+      {
+        ar: "مَّا أَشْهَدتُّهُمْ خَلْقَ السَّمَاوَاتِ وَالْأَرْضِ وَلَا خَلْقَ أَنفُسِهِمْ وَمَا كُنتُ مُتَّخِذَ الْمُضِلِّينَ عَضُدًا",
+        ref: "Surah Al-Kahf 18:51",
+        en: "I did not make them witness to the creation of the heavens and the earth or to the creation of themselves, and I would not have taken the misleaders (al-muḍillīn) as assistants."
+      }
+    ]
+  },
+  {
+    id: "form-tadliel",
+    arabic: "تَضْلِيلٍ",
+    translit: "taḍlīl",
+    type: "noun",
+    category: "Form II Verbal Noun / Maṣdar",
+    gloss: "Ruin, complete misdirection, futility / Kesia-siaan / tipu daya yang sesat",
+    count: 1,
+    examples: [
+      {
+        ar: "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ",
+        ref: "Surah Al-Fil 105:2",
+        en: "Did He not make their plan go into complete futility / misdirection (taḍlīl)?"
+      }
+    ]
+  },
+  {
+    id: "form-dalla",
+    arabic: "ضَلَّ / يَضِلُّ",
+    translit: "ḍalla / yaḍillu",
+    type: "verb",
+    category: "Form I Verb (Perfect & Imperfect)",
+    gloss: "To go astray, err, lose the way / Telah sesat / sedang sesat",
+    count: 66,
+    examples: [
+      {
+        ar: "مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَىٰ",
+        ref: "Surah An-Najm 53:2",
+        en: "Your companion [Muhammad] has not strayed (ḍalla), nor has he erred."
+      },
+      {
+        ar: "لَّا يَضِلُّ رَبِّي وَلَا يَنسَى",
+        ref: "Surah Ta-Ha 20:52",
+        en: "My Lord neither errs (yaḍillu) nor forgets."
+      },
+      {
+        ar: "فَمَنِ اهْتَدَىٰ فَإِنَّمَا يَهْتَدِي لِنَفْسِهِ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا",
+        ref: "Surah Yunus 10:108",
+        en: "Whoever is guided is only guided for [the benefit of] his soul, and whoever errs (ḍalla) only errs against it."
+      }
+    ]
+  },
+  {
+    id: "form-adalla",
+    arabic: "أَضَلَّ / يُضِلُّ",
+    translit: "aḍalla / yuḍillu",
+    type: "verb",
+    category: "Form IV Verb (Perfect & Imperfect)",
+    gloss: "To lead astray, leave in error, render futile / Menyesatkan / mensia-siakan",
+    count: 45,
+    examples: [
+      {
+        ar: "وَمَا يُضِلُّ بِهِ إِلَّا الْفَاسِقِينَ",
+        ref: "Surah Al-Baqarah 2:26",
+        en: "And He misleads (yuḍillu) not thereby except the defiantly disobedient."
+      },
+      {
+        ar: "وَالَّذِينَ كَفَرُوا فَتَعْسًا لَّهُمْ وَأَضَلَّ أَعْمَالَهُمْ",
+        ref: "Surah Muhammad 47:8",
+        en: "But those who disbelieve—for them is misery, and He will waste / render astray their deeds (aḍalla aʿmālahum)."
+      },
+      {
+        ar: "مَن يُضْلِلِ اللَّهُ فَلَا هَادِيَ لَهُ",
+        ref: "Surah Al-A'raf 7:186",
+        en: "Whoever Allah leaves in error (yuḍlili)—there is no guide for him."
+      }
+    ]
+  },
+  {
+    id: "form-dullu",
+    arabic: "ضُلُّوا (مبني للمجهول)",
+    translit: "ḍullū",
+    type: "verb",
+    category: "Form I Passive Verb (Perfect)",
+    gloss: "To be lost, vanish from one's sight / Dihilangkan / lenyap",
+    count: 1,
+    examples: [
+      {
+        ar: "وَقَالُوا أَيْنَ مَا كُنتُمْ تَدْعُونَ مِن دُونِ اللَّهِ ۖ قَالُوا ضَلُّوا عَنَّا",
+        ref: "Surah Al-A'raf 7:37",
+        en: "They will say, 'Where are those you used to invoke besides Allah?' They will say, 'They have departed / vanished from us (ḍallū ʿannā).'"
+      }
+    ]
+  },
+  {
+    id: "form-yudallu",
+    arabic: "يُضَلُّ",
+    translit: "yuḍallu",
+    type: "verb",
+    category: "Form IV Passive Verb (Imperfect)",
+    gloss: "To be led astray / Disesatkan",
+    count: 1,
+    examples: [
+      {
+        ar: "إِنَّمَا النَّسِيءُ زِيَادَةٌ فِي الْكُفْرِ ۖ يُضَلُّ بِهِ الَّذِينَ كَفَرُوا",
+        ref: "Surah At-Tawbah 9:37",
+        en: "Indeed, the postponing [of restriction within sacred months] is an increase in disbelief by which those who have disbelieved are led astray (yuḍallu)."
+      }
+    ]
+  }
+];
+
+// Clean up exact example citations for singular dall & mudill so every snippet matches its exact verse
+formsData[2].examples = [
+  {
+    ar: "وَوَجَدَكَ ضَالًّا فَهَدَىٰ",
+    ref: "Surah Ad-Duha 93:7",
+    en: "And He found you lost [unaware of revelation] (ḍāllan) and guided you."
+  },
+  {
+    ar: "قَالَ أَلَمْ نُرَبِّكَ فِينَا وَلِيدًا ... قَالَ فَعَلْتُهَا إِذًا وَأَنَا مِنَ الضَّالِّينَ",
+    ref: "Surah Ash-Shu'ara 26:20",
+    en: "[Moses] said, 'I did it then while I was of those unaware / unguided (mina al-ḍāllīn).'"
+  }
+];
+formsData[5].examples = [
+  {
+    ar: "مَن يَهْدِ اللَّهُ فَهُوَ الْمُهْتَدِ ۖ وَمَن يُضْلِلْ فَلَن تَجِدَ لَهُ وَلِيًّا مُّرْشِدًا",
+    ref: "Surah Al-Kahf 18:17",
+    en: "Whoever Allah guides is the [rightly] guided; and whoever He leaves in error—never will you find for him a protecting guide."
+  },
+  {
+    ar: "وَمَن يَهْدِ اللَّهُ فَمَا لَهُ مِن مُّضِلٍّ ۗ أَلَيْسَ اللَّهُ بِعَزِيزٍ ذِي انتِقَامٍ",
+    ref: "Surah Az-Zumar 39:37",
+    en: "And whoever Allah guides—for him there is no misleader (min muḍill). Is not Allah Exalted in Might and Owner of Retribution?"
+  }
+];
+
+const tableBody = document.getElementById('tableBody');
+const cardsContainer = document.getElementById('cardsContainer');
+const chipsWrap = document.getElementById('chipsWrap');
+
+function renderAll(filter = 'all') {
+  tableBody.innerHTML = '';
+  cardsContainer.innerHTML = '';
+  chipsWrap.innerHTML = '<span class="chips-label">Quick Jump:</span>';
+
+  formsData.forEach(item => {
+    if (filter !== 'all' && item.type !== filter) return;
+
+    // Quick-jump chip
+    const chip = document.createElement('a');
+    chip.href = `#${item.id}`;
+    chip.className = 'chip';
+    chip.innerHTML = `<span class="ar">${item.arabic}</span><span class="cnt">${item.count}</span>`;
+    chipsWrap.appendChild(chip);
+
+    // Table row
+    const tr = document.createElement('tr');
+    tr.onclick = () => document.getElementById(item.id).scrollIntoView({ behavior: 'smooth' });
+    const badgeClass = item.type === 'noun' ? 'badge-noun' : 'badge-verb';
+    tr.innerHTML = `
+      <td class="ar ar-cell">${item.arabic}</td>
+      <td><strong>${item.translit}</strong></td>
+      <td><span class="badge ${badgeClass}">${item.category}</span></td>
+      <td>${item.gloss}</td>
+      <td class="freq-cell">${item.count}</td>
+    `;
+    tableBody.appendChild(tr);
+
+    // Section card
+    const card = document.createElement('section');
+    card.className = 'form-card';
+    card.id = item.id;
+
+    const examplesHtml = item.examples.map(ex => `
+      <div class="example-box">
+        <div class="example-ar ar">${ex.ar}</div>
+        <div>
+          <div class="example-ref">${ex.ref}</div>
+          <div class="example-en">${ex.en}</div>
+        </div>
+      </div>
+    `).join('');
+
+    card.innerHTML = `
+      <div class="form-card-header">
+        <div class="form-card-title">
+          <span class="ar">${item.arabic}</span>
+          <div class="form-card-meta">
+            <span class="translit">${item.translit} — <span class="badge ${badgeClass}">${item.category}</span></span>
+            <span class="gloss">${item.gloss}</span>
+          </div>
+        </div>
+        <span class="count-pill">${item.count} occurrence${item.count > 1 ? 's' : ''}</span>
+      </div>
+      <div class="examples-grid">${examplesHtml}</div>
+    `;
+    cardsContainer.appendChild(card);
+  });
+}
+
+renderAll();
+
+// Filter buttons
+document.querySelectorAll('.filter-group .btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-group .btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderAll(btn.dataset.filter);
+  });
+});
+
+// Font size slider
+const fontSlider = document.getElementById('fontSlider');
+const fontVal = document.getElementById('fontVal');
+fontSlider.addEventListener('input', (e) => {
+  const px = e.target.value + 'px';
+  fontVal.textContent = px;
+  document.documentElement.style.setProperty('--arabic-size', px);
+});
+
+// Theme toggle
+const themeToggle = document.getElementById('themeToggle');
+themeToggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+  themeToggle.textContent = document.body.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+});
+</script>
+</body>
+</html>

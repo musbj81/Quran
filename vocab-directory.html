@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WBW Vocabulary Directory &amp; Frequency Index</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fdfaf3;
+    --surface: #ffffff;
+    --surface-alt: #f5efe2;
+    --border: #e2d8c5;
+    --text: #1f2421;
+    --text-muted: #5c635e;
+    --accent: #1b5e43;
+    --accent-soft: #e6f2ec;
+    --gold: #a67c2e;
+    --shadow: 0 2px 12px rgba(31, 36, 33, 0.06);
+  }
+  body.dark {
+    --bg: #121514;
+    --surface: #1b201e;
+    --surface-alt: #232a27;
+    --border: #2f3834;
+    --text: #eceee9;
+    --text-muted: #9ea6a1;
+    --accent: #4cc392;
+    --accent-soft: #1a3329;
+    --gold: #e0b458;
+    --shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.25s, color 0.25s;
+    padding-bottom: 4rem;
+  }
+  .ar {
+    font-family: 'Scheherazade New', serif;
+    direction: rtl;
+    line-height: 1.85;
+  }
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 0 1.5rem;
+    box-shadow: var(--shadow);
+  }
+  .header-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  .title-block h1 {
+    font-size: 1.55rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  .title-block p {
+    color: var(--text-muted);
+    font-size: 0.94rem;
+  }
+  .nav-actions {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    border: 1px solid var(--border);
+    background: var(--surface-alt);
+    color: var(--text);
+    padding: 0.55rem 1rem;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.9rem;
+    margin: 1.5rem 0 1rem;
+  }
+  .search-input {
+    flex: 1 1 260px;
+    max-width: 380px;
+    padding: 0.58rem 0.95rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.92rem;
+  }
+  .sort-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .sort-group .btn.active {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  body.dark .sort-group .btn.active { color: #0e1612; }
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow-x: auto;
+    box-shadow: var(--shadow);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  th {
+    background: var(--surface-alt);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.72rem 1rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+  tbody tr:hover { background: var(--surface-alt); }
+  .root-cell {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .sample-cell {
+    font-size: 1.65rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .bar-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.65rem;
+  }
+  .bar-bg {
+    width: 90px;
+    height: 8px;
+    background: var(--surface-alt);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .bar-fill {
+    height: 100%;
+    background: var(--gold);
+    border-radius: 999px;
+  }
+  .count-num {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    min-width: 3.2rem;
+    text-align: right;
+  }
+  .link-pill {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 7px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-decoration: none;
+    border: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  .link-pill:hover {
+    background: var(--accent);
+    color: #ffffff;
+  }
+  body.dark .link-pill:hover { color: #0e1612; }
+  tfoot td {
+    background: var(--surface-alt);
+    font-weight: 700;
+    padding: 0.95rem 1rem;
+    border-bottom: none;
+  }
+  .particles-note {
+    margin-top: 1.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.15rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .particles-note h2 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--accent);
+  }
+  .particles-note p {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container header-flex">
+    <div class="title-block">
+      <h1>Vocabulary &amp; Qur'anic Occurrence Count Directory</h1>
+      <p>Complete inventory of all <strong>20</strong> WBW study pages &middot; <strong>8,316</strong> total cataloged Qur'anic occurrences</p>
+    </div>
+    <div class="nav-actions">
+      <a href="index.html" class="btn">&larr; Back to Library Home (index.html)</a>
+      <button type="button" class="btn" id="themeToggle">Dark Mode</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="controls-bar">
+    <input type="search" id="searchInput" class="search-input" placeholder="Filter by root, Surah reference, meaning, or file...">
+    <div class="sort-group">
+      <button type="button" class="btn active" data-sort="order">Order of Study</button>
+      <button type="button" class="btn" data-sort="desc">Highest Count First</button>
+      <button type="button" class="btn" data-sort="asc">Lowest Count First</button>
+      <button type="button" class="btn" data-sort="alpha">Arabic Alphabetical</button>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Root / Lemma</th>
+          <th>Key Qur'anic Form</th>
+          <th>Transliteration</th>
+          <th>Primary Reference</th>
+          <th>Core Meaning</th>
+          <th style="text-align:right;">Qur'anic Count</th>
+          <th>Study Page</th>
+        </tr>
+      </thead>
+      <tbody id="dirBody"></tbody>
+      <tfoot>
+        <tr>
+          <td colspan="6">Total Across All 20 Interactive WBW Pages (19 Roots + 1 Detached Pronoun)</td>
+          <td class="count-num" style="color:var(--gold); font-size:1.05rem;">8,316</td>
+          <td>20 HTML files</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <section class="particles-note">
+    <h2>Non-Root Prefixed Particles Reference (Al-Fatihah 1:1–1:7)</h2>
+    <p>In addition to the 20 root/lemma pages above, inseparable grammatical prefixes (<span class="ar" style="font-size:1.25rem;">حُرُوف</span>) studied in Surah Al-Fatihah appear across the Qur'an as follows: <span class="ar" style="font-size:1.35rem; font-weight:700;">وَ</span> (<em>wa-</em>, conjunction/oath: <strong>9,534</strong> occurrences) and <span class="ar" style="font-size:1.35rem; font-weight:700;">بِ</span> (<em>bi-</em>, preposition: <strong>2,782</strong> occurrences).</p>
+  </section>
+</main>
+
+<script>
+const rows = [
+  { idx: 1, root: "س م و", sample: "بِسْمِ / السَّمَاوَاتِ", translit: "s-m-w", ref: "Al-Fatihah 1:1", meaning: "Name, highness, heavens", count: 381, file: "wbw-smw.html" },
+  { idx: 2, root: "ص ب ر", sample: "الصَّبْرِ", translit: "ṣ-b-r", ref: "Thematic Core", meaning: "Patience, steadfastness", count: 103, file: "wbw-sbr.html" },
+  { idx: 3, root: "أ ل ه", sample: "اللَّهِ / إِلَٰه", translit: "ʾ-l-h", ref: "Al-Fatihah 1:1", meaning: "Deity, worship, Allah", count: 2851, file: "wbw-alh.html" },
+  { idx: 4, root: "ر ح م", sample: "الرَّحْمَٰنِ الرَّحِيمِ", translit: "r-ḥ-m", ref: "Al-Fatihah 1:1, 1:3", meaning: "Mercy, compassion", count: 339, file: "wbw-rhm.html" },
+  { idx: 5, root: "ر ب ب", sample: "رَبِّ", translit: "r-b-b", ref: "Al-Fatihah 1:2", meaning: "Lord, Master, Sustainer", count: 980, file: "wbw-rbb.html" },
+  { idx: 6, root: "ح م د", sample: "الْحَمْدُ", translit: "ḥ-m-d", ref: "Al-Fatihah 1:2", meaning: "Praise, gratitude", count: 68, file: "wbw-hmd.html" },
+  { idx: 7, root: "ي و م", sample: "يَوْمِ", translit: "y-w-m", ref: "Al-Fatihah 1:4", meaning: "Day, time, era", count: 475, file: "wbw-ywm.html" },
+  { idx: 8, root: "ع ل م", sample: "الْعَالَمِينَ", translit: "ʿ-l-m", ref: "Al-Fatihah 1:2", meaning: "Knowledge, worlds", count: 854, file: "wbw-ilm.html" },
+  { idx: 9, root: "م ل ك", sample: "مَالِكِ", translit: "m-l-k", ref: "Al-Fatihah 1:4", meaning: "Sovereignty, master, king", count: 206, file: "wbw-mlk.html" },
+  { idx: 10, root: "إِيَّا", sample: "إِيَّاكَ", translit: "iyyā", ref: "Al-Fatihah 1:5", meaning: "Detached accusative pronoun", count: 24, file: "wbw_iyya.html" },
+  { idx: 11, root: "ع ب د", sample: "نَعْبُدُ", translit: "ʿ-b-d", ref: "Al-Fatihah 1:5", meaning: "Worship, servitude, servant", count: 275, file: "wbw-abd.html" },
+  { idx: 12, root: "ع و ن", sample: "نَسْتَعِينُ", translit: "ʿ-w-n", ref: "Al-Fatihah 1:5", meaning: "Help, aid, assistance", count: 12, file: "wbw-awn.html" },
+  { idx: 13, root: "ه د ي", sample: "اهْدِنَا", translit: "h-d-y", ref: "Al-Fatihah 1:6", meaning: "Guidance, direction, gift", count: 316, file: "wbw-hdy.html" },
+  { idx: 14, root: "ص ر ط", sample: "الصِّرَاطَ", translit: "ṣ-r-ṭ", ref: "Al-Fatihah 1:6–7", meaning: "Straight, clear path", count: 45, file: "wbw-srt.html" },
+  { idx: 15, root: "ق و م", sample: "الْمُسْتَقِيمَ", translit: "q-w-m", ref: "Al-Fatihah 1:6", meaning: "Standing upright, straightness", count: 660, file: "wbw-qwm.html" },
+  { idx: 16, root: "د ي ن", sample: "الدِّينِ", translit: "d-y-n", ref: "Al-Fatihah 1:4", meaning: "Recompense, judgment, religion", count: 101, file: "wbw-dyn.html" },
+  { idx: 17, root: "ن ع م", sample: "أَنْعَمْتَ", translit: "n-ʿ-m", ref: "Al-Fatihah 1:7", meaning: "Favor, blessing, grace", count: 140, file: "wbw-nam.html" },
+  { idx: 18, root: "غ ي ر", sample: "غَيْرِ", translit: "gh-y-r", ref: "Al-Fatihah 1:7", meaning: "Other than, without, change", count: 154, file: "wbw-ghyr.html" },
+  { idx: 19, root: "غ ض ب", sample: "الْمَغْضُوبِ", translit: "gh-ḍ-b", ref: "Al-Fatihah 1:7", meaning: "Wrath, divine displeasure", count: 24, file: "wbw-ghdb.html" },
+  { idx: 20, root: "ض ل ل", sample: "الضَّالِّينَ", translit: "ḍ-l-l", ref: "Al-Fatihah 1:7", meaning: "Going astray, error", count: 191, file: "wbw-dll.html" }
+];
+
+const maxCount = Math.max(...rows.map(r => r.count));
+const dirBody = document.getElementById("dirBody");
+const searchInput = document.getElementById("searchInput");
+let sortMode = "order";
+
+function renderTable() {
+  const q = searchInput.value.trim().toLowerCase();
+  let list = rows.filter(r => {
+    const hay = `${r.root} ${r.sample} ${r.translit} ${r.ref} ${r.meaning} ${r.file}`.toLowerCase();
+    return !q || hay.includes(q);
+  });
+
+  if (sortMode === "desc") list.sort((a, b) => b.count - a.count);
+  else if (sortMode === "asc") list.sort((a, b) => a.count - b.count);
+  else if (sortMode === "alpha") list.sort((a, b) => a.root.localeCompare(b.root, "ar"));
+  else list.sort((a, b) => a.idx - b.idx);
+
+  dirBody.innerHTML = "";
+  list.forEach((r, i) => {
+    const pct = Math.max(4, Math.round((r.count / maxCount) * 100));
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td>${i + 1}</td>
+      <td class="ar root-cell">${r.root}</td>
+      <td class="ar sample-cell">${r.sample}</td>
+      <td><strong>${r.translit}</strong></td>
+      <td>${r.ref}</td>
+      <td>${r.meaning}</td>
+      <td>
+        <div class="bar-wrap">
+          <div class="bar-bg"><div class="bar-fill" style="width:${pct}%"></div></div>
+          <span class="count-num">${r.count.toLocaleString()}</span>
+        </div>
+      </td>
+      <td><a class="link-pill" href="${r.file}">Open ${r.file} &rarr;</a></td>
+    `;
+    dirBody.appendChild(tr);
+  });
+}
+
+renderTable();
+searchInput.addEventListener("input", renderTable);
+document.querySelectorAll(".sort-group .btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".sort-group .btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    sortMode = btn.dataset.sort;
+    renderTable();
+  });
+});
+document.getElementById("themeToggle").addEventListener("click", function() {
+  document.body.classList.toggle("dark");
+  this.textContent = document.body.classList.contains("dark") ? "Light Mode" : "Dark Mode";
+});
+</script>
+</body>
+</html>

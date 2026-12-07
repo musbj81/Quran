@@ -1,779 +1,351 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Surah Al-Fatihah — Interactive Root Explorer & 10-Root WBW Lexicon</title>
+<title>Qur'anic Word-by-Word (WBW) Root Study Library</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root {
-    --bg: #fbf8f1;
+  :root {
+    --bg: #fdfaf3;
     --surface: #ffffff;
-    --surface-alt: #f4efe4;
+    --surface-alt: #f5efe2;
+    --border: #e2d8c5;
     --text: #1f2421;
     --text-muted: #5c635e;
-    --border: #e2dac8;
-    --accent: #1b6b50;
-    --accent-soft: #e6f2ed;
-    --accent-hover: #14533e;
-    --gold: #b45309;
-    --gold-bg: #fef3c7;
-    --ar-size: 36px;
-}
-[data-theme="dark"] {
-    --bg: #12151a;
-    --surface: #1b2028;
-    --surface-alt: #232933;
-    --text: #eef1f5;
-    --text-muted: #9aa4b2;
-    --border: #2e3642;
-    --accent: #34d399;
-    --accent-soft: rgba(52, 211, 153, 0.14);
-    --accent-hover: #6ee7b7;
-    --gold: #fbbf24;
-    --gold-bg: rgba(251, 191, 36, 0.18);
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
+    --accent: #1b5e43;
+    --accent-soft: #e6f2ec;
+    --gold: #a67c2e;
+    --shadow: 0 2px 12px rgba(31, 36, 33, 0.06);
+  }
+  body.dark {
+    --bg: #121514;
+    --surface: #1b201e;
+    --surface-alt: #232a27;
+    --border: #2f3834;
+    --text: #eceee9;
+    --text-muted: #9ea6a1;
+    --accent: #4cc392;
+    --accent-soft: #1a3329;
+    --gold: #e0b458;
+    --shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     background: var(--bg);
     color: var(--text);
     line-height: 1.6;
-    transition: background 0.2s, color 0.2s;
-}
-.ar {
+    transition: background 0.25s, color 0.25s;
+    padding-bottom: 4rem;
+  }
+  .ar {
     font-family: 'Scheherazade New', serif;
-    line-height: 2.35;
-}
-.topbar {
-    position: sticky;
-    top: 0;
-    z-index: 100;
+    direction: rtl;
+    line-height: 1.8;
+  }
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  header {
     background: var(--surface);
     border-bottom: 1px solid var(--border);
-    padding: 12px 20px;
+    padding: 2.25rem 0 1.75rem;
+    box-shadow: var(--shadow);
+  }
+  .header-flex {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
-    align-items: center;
     justify-content: space-between;
-}
-.brand {
+    align-items: center;
+    gap: 1.25rem;
+  }
+  .title-block h1 {
+    font-size: 1.65rem;
     font-weight: 700;
-    color: var(--accent);
-    font-size: 0.98rem;
-}
-.controls {
+    margin-bottom: 0.3rem;
+  }
+  .title-block p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+  .nav-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 14px;
+    gap: 0.65rem;
     align-items: center;
-}
-.control-group {
-    display: flex;
+  }
+  .btn {
+    display: inline-flex;
     align-items: center;
-    gap: 8px;
-    font-size: 0.85rem;
-    color: var(--text-muted);
-}
-button.btn {
+    gap: 0.45rem;
+    border: 1px solid var(--border);
     background: var(--surface-alt);
     color: var(--text);
-    border: 1px solid var(--border);
-    padding: 6px 12px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 0.85rem;
-    font-weight: 500;
-}
-button.btn.active {
-    background: var(--accent);
-    color: #fff;
-    border-color: var(--accent);
-}
-[data-theme="dark"] button.btn.active {
-    color: #0b1913;
-}
-.container {
-    max-width: 1120px;
-    margin: 0 auto;
-    padding: 28px 20px 64px;
-}
-.hero {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 28px 24px;
-    text-align: center;
-    margin-bottom: 24px;
-}
-.hero-surah {
-    font-size: calc(var(--ar-size) * 1.25);
-    color: var(--accent);
-    font-weight: 700;
-}
-.hero h1 {
-    font-size: 1.65rem;
-    margin-top: -6px;
-    margin-bottom: 8px;
-}
-.hero p {
-    color: var(--text-muted);
-    max-width: 720px;
-    margin: 0 auto 16px;
-    font-size: 0.95rem;
-}
-.stats-bar {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-.stat-pill {
-    background: var(--surface-alt);
-    border: 1px solid var(--border);
-    padding: 6px 16px;
-    border-radius: 999px;
+    padding: 0.55rem 1rem;
+    border-radius: 10px;
     font-size: 0.88rem;
-}
-
-/* Interactive Surah Al-Fatihah Panel */
-.surah-layout {
-    display: grid;
-    grid-template-columns: 1fr 330px;
-    gap: 20px;
-    align-items: start;
-    margin-bottom: 36px;
-}
-@media (max-width: 900px) {
-    .surah-layout {
-        grid-template-columns: 1fr;
-    }
-}
-.mushaf-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 24px;
-}
-.mushaf-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 18px;
-}
-.mushaf-header h2 {
-    font-size: 1.15rem;
-}
-.legend {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 0.82rem;
-    color: var(--text-muted);
-}
-.legend-dot {
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--accent);
-    margin-right: 4px;
-}
-.ayah-row {
-    background: var(--surface-alt);
-    border: 1px solid transparent;
-    border-radius: 14px;
-    padding: 16px 20px;
-    margin-bottom: 14px;
-    transition: border-color 0.15s;
-}
-.ayah-row:hover {
-    border-color: var(--border);
-}
-.ayah-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 6px;
-}
-.ayah-num {
-    font-size: 0.78rem;
-    font-weight: 700;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 2px 10px;
-    border-radius: 999px;
-}
-.ayah-ar {
-    font-size: var(--ar-size);
-    text-align: right;
-    direction: rtl;
-    margin-bottom: 8px;
-}
-.ayah-en {
-    font-size: 0.92rem;
-    color: var(--text-muted);
-}
-.ayah-en.hidden {
-    display: none;
-}
-
-/* Clickable Root Words inside Arabic Text */
-a.root-word {
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0 7px;
-    border-radius: 8px;
+    font-weight: 600;
     text-decoration: none;
-    font-weight: 700;
-    border-bottom: 2px solid var(--accent);
-    transition: background 0.15s, transform 0.12s, box-shadow 0.15s;
-    display: inline-block;
-}
-a.root-word:hover, a.root-word.active-highlight {
-    background: var(--gold-bg);
-    color: var(--gold);
-    border-bottom-color: var(--gold);
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-}
-.ayah-end {
-    color: var(--text-muted);
-    font-size: 0.85em;
-    margin-right: 4px;
-}
-
-/* Sticky Word Inspector Sidebar */
-.inspector-card {
-    position: sticky;
-    top: 76px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .btn-primary {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  body.dark .btn-primary { color: #0e1612; }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .stat-card {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 22px;
-}
-.inspector-label {
-    font-size: 0.76rem;
+    border-radius: 14px;
+    padding: 1.1rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .stat-card .val {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1.2;
+  }
+  .stat-card .lbl {
+    font-size: 0.8rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: var(--text-muted);
-    font-weight: 700;
-    margin-bottom: 10px;
-}
-.insp-word {
-    font-size: 2.3rem;
-    font-weight: 700;
-    color: var(--accent);
-    text-align: center;
-    background: var(--surface-alt);
-    border-radius: 12px;
-    padding: 6px 12px;
-    margin-bottom: 12px;
-}
-.insp-row {
-    display: flex;
-    justify-content: space-between;
-    padding: 8px 0;
-    border-bottom: 1px solid var(--border);
-    font-size: 0.9rem;
-}
-.insp-row:last-of-type {
-    border-bottom: none;
-}
-.insp-cta {
-    display: block;
-    width: 100%;
-    text-align: center;
-    background: var(--accent);
-    color: #fff;
-    text-decoration: none;
     font-weight: 600;
-    padding: 11px 16px;
-    border-radius: 10px;
-    margin-top: 16px;
-    transition: opacity 0.15s;
-}
-[data-theme="dark"] .insp-cta {
-    color: #0b1913;
-}
-.insp-cta:hover {
-    opacity: 0.9;
-}
-
-/* All 10 Roots Grid Section */
-.section-header {
+    margin-top: 0.2rem;
+  }
+  .toolbar {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 18px;
-}
-.section-header h2 {
-    font-size: 1.3rem;
-}
-.filter-pills {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-input.search-box {
-    padding: 8px 14px;
+    gap: 0.85rem;
+    margin: 1.5rem 0 1.25rem;
+  }
+  .search-input {
+    flex: 1 1 280px;
+    max-width: 420px;
+    padding: 0.6rem 0.95rem;
     border-radius: 10px;
     border: 1px solid var(--border);
     background: var(--surface);
     color: var(--text);
-    font-size: 0.9rem;
-    width: 240px;
-}
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
-    gap: 16px;
-}
-.root-card {
+    font-size: 0.92rem;
+  }
+  .filter-pills {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .filter-pills .btn.active {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  body.dark .filter-pills .btn.active { color: #0e1612; }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+    gap: 1rem;
+  }
+  .root-card {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 18px;
+    border-radius: 14px;
+    padding: 1.15rem 1.25rem;
     text-decoration: none;
-    color: inherit;
-    transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
-}
-.root-card:hover {
-    transform: translateY(-3px);
+    color: var(--text);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+    transition: transform 0.15s, border-color 0.15s;
+  }
+  .root-card:hover {
+    transform: translateY(-2px);
     border-color: var(--accent);
-    box-shadow: 0 10px 24px rgba(0,0,0,0.06);
-}
-.card-top {
+  }
+  .card-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 6px;
-}
-.fatihah-tag {
-    font-size: 0.74rem;
+    gap: 0.75rem;
+  }
+  .root-badge {
+    font-size: 2rem;
     font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 6px;
-}
-.fatihah-tag.in-surah {
-    background: var(--gold-bg);
-    color: var(--gold);
-}
-.fatihah-tag.companion {
-    background: var(--surface-alt);
-    color: var(--text-muted);
-}
-.occ {
+    color: var(--accent);
     background: var(--accent-soft);
-    color: var(--accent);
+    padding: 0.1rem 0.85rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .count-tag {
+    font-size: 0.82rem;
     font-weight: 700;
-    font-size: 0.78rem;
-    padding: 3px 9px;
+    color: var(--gold);
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 0.25rem 0.65rem;
     border-radius: 999px;
-}
-.root-letters {
-    font-size: 2.2rem;
+  }
+  .card-body h3 {
+    font-size: 1rem;
     font-weight: 700;
-    color: var(--accent);
-    text-align: center;
-}
-.sample-word {
-    font-size: 1.45rem;
-    text-align: center;
-    margin-top: -10px;
-}
-.translit {
-    text-align: center;
-    font-weight: 700;
-    font-size: 0.92rem;
-    margin-top: 2px;
-}
-.meaning {
-    text-align: center;
+    margin-bottom: 0.2rem;
+  }
+  .card-body p {
+    font-size: 0.86rem;
     color: var(--text-muted);
-    font-size: 0.88rem;
-    margin: 6px 0 12px;
-    flex-grow: 1;
-}
-.forms-count {
-    text-align: center;
-    font-size: 0.84rem;
+  }
+  .card-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--border);
+  }
+  .ayah-tag {
     font-weight: 600;
     color: var(--accent);
-    padding-top: 10px;
-    border-top: 1px solid var(--border);
-}
-.hidden { display: none !important; }
+  }
 </style>
 </head>
 <body>
 
-<div class="topbar">
-    <div class="brand">📖 Surah Al-Fatihah & WBW Root Lexicon</div>
-    <div class="controls">
-        <button class="btn" id="transBtn" onclick="toggleTranslations()">Hide Translations</button>
-        <div class="control-group">
-            <label for="fontSlider">Arabic Size:</label>
-            <input type="range" id="fontSlider" min="24" max="52" value="36" oninput="updateFontSize(this.value)">
-            <span id="fontVal">36px</span>
-        </div>
-        <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
+<header>
+  <div class="container header-flex">
+    <div class="title-block">
+      <h1>Qur'anic Word-by-Word (WBW) Study Library</h1>
+      <p>Interactive root-word concordance, morphological tables, and representative Qur'anic verses</p>
     </div>
-</div>
-
-<div class="container">
-    <header class="hero">
-        <div class="ar hero-surah" dir="rtl">سُورَةُ الْفَاتِحَةِ</div>
-        <h1>Interactive Surah Al-Fatihah Root Explorer</h1>
-        <p>Hover or tap any highlighted Arabic word in Surah Al-Fatihah to inspect its triliteral root and Qur'anic frequency, or click to open its full Word-by-Word (WBW) concordance page.</p>
-        <div class="stats-bar">
-            <div class="stat-pill"><strong>8</strong> Linked Roots in Al-Fatihah</div>
-            <div class="stat-pill"><strong>2</strong> Companion High-Frequency Roots</div>
-            <div class="stat-pill"><strong>6,358</strong> Total Qur'anic Occurrences (~8.21%)</div>
-        </div>
-    </header>
-
-    <div class="surah-layout">
-        <!-- Left: Surah Al-Fatihah Interactive Text -->
-        <div class="mushaf-card">
-            <div class="mushaf-header">
-                <h2>Al-Fatihah (1:1–7) — Click Any Highlighted Word</h2>
-                <div class="legend">
-                    <span><span class="legend-dot"></span>Linked to WBW Study Page (14 words across 7 roots)</span>
-                </div>
-            </div>
-
-            <!-- Ayah 1:1 -->
-            <div class="ayah-row">
-                <div class="ayah-top"><span class="ayah-num">1:1</span></div>
-                <div class="ar ayah-ar" dir="rtl">
-                    <a class="root-word" href="wbw-smw.html" data-root-key="smw"
-                       data-word="بِسْمِ" data-root="س م و" data-translit="S-M-W"
-                       data-gloss="In the name of (Noun: Ism)" data-occ="381" data-file="wbw-smw.html">بِسْمِ</a>
-                    <a class="root-word" href="wbw-alh.html" data-root-key="alh"
-                       data-word="اللَّهِ" data-root="ا ل ه" data-translit="ʾ-L-H"
-                       data-gloss="Allah, the One True God" data-occ="2,851" data-file="wbw-alh.html">اللَّهِ</a>
-                    <a class="root-word" href="wbw-rhm.html" data-root-key="rhm"
-                       data-word="الرَّحْمَٰنِ" data-root="ر ح م" data-translit="R-Ḥ-M"
-                       data-gloss="The Entirely Merciful (Faʿlān)" data-occ="339" data-file="wbw-rhm.html">الرَّحْمَٰنِ</a>
-                    <a class="root-word" href="wbw-rhm.html" data-root-key="rhm"
-                       data-word="الرَّحِيمِ" data-root="ر ح م" data-translit="R-Ḥ-M"
-                       data-gloss="The Especially Merciful (Faʿīl)" data-occ="339" data-file="wbw-rhm.html">الرَّحِيمِ</a>
-                    <span class="ayah-end">﴿١﴾</span>
-                </div>
-                <div class="ayah-en">In the name of Allah, the Entirely Merciful, the Especially Merciful.</div>
-            </div>
-
-            <!-- Ayah 1:2 -->
-            <div class="ayah-row">
-                <div class="ayah-top"><span class="ayah-num">1:2</span></div>
-                <div class="ar ayah-ar" dir="rtl">
-                    <a class="root-word" href="wbw-hmd.html" data-root-key="hmd"
-                       data-word="الْحَمْدُ" data-root="ح م د" data-translit="Ḥ-M-D"
-                       data-gloss="All praise and gratitude (Maṣdar)" data-occ="68" data-file="wbw-hmd.html">الْحَمْدُ</a>
-                    <a class="root-word" href="wbw-alh.html" data-root-key="alh"
-                       data-word="لِلَّهِ" data-root="ا ل ه" data-translit="ʾ-L-H"
-                       data-gloss="To Allah (Preposition li- + Allāh)" data-occ="2,851" data-file="wbw-alh.html">لِلَّهِ</a>
-                    <a class="root-word" href="wbw-rbb.html" data-root-key="rbb"
-                       data-word="رَبِّ" data-root="ر ب ب" data-translit="R-B-B"
-                       data-gloss="Lord, Sustainer, Cherisher" data-occ="980" data-file="wbw-rbb.html">رَبِّ</a>
-                    <a class="root-word" href="wbw-ilm.html" data-root-key="ilm"
-                       data-word="الْعَالَمِينَ" data-root="ع ل م" data-translit="ʿ-L-M"
-                       data-gloss="The worlds / all creation" data-occ="854" data-file="wbw-ilm.html">الْعَالَمِينَ</a>
-                    <span class="ayah-end">﴿٢﴾</span>
-                </div>
-                <div class="ayah-en">[All] praise is [due] to Allah, Lord of the worlds.</div>
-            </div>
-
-            <!-- Ayah 1:3 -->
-            <div class="ayah-row">
-                <div class="ayah-top"><span class="ayah-num">1:3</span></div>
-                <div class="ar ayah-ar" dir="rtl">
-                    <a class="root-word" href="wbw-rhm.html" data-root-key="rhm"
-                       data-word="الرَّحْمَٰنِ" data-root="ر ح م" data-translit="R-Ḥ-M"
-                       data-gloss="The Entirely Merciful (Faʿlān)" data-occ="339" data-file="wbw-rhm.html">الرَّحْمَٰنِ</a>
-                    <a class="root-word" href="wbw-rhm.html" data-root-key="rhm"
-                       data-word="الرَّحِيمِ" data-root="ر ح م" data-translit="R-Ḥ-M"
-                       data-gloss="The Especially Merciful (Faʿīl)" data-occ="339" data-file="wbw-rhm.html">الرَّحِيمِ</a>
-                    <span class="ayah-end">﴿٣﴾</span>
-                </div>
-                <div class="ayah-en">The Entirely Merciful, the Especially Merciful,</div>
-            </div>
-
-            <!-- Ayah 1:4 -->
-            <div class="ayah-row">
-                <div class="ayah-top"><span class="ayah-num">1:4</span></div>
-                <div class="ar ayah-ar" dir="rtl">
-                    <a class="root-word" href="wbw-mlk.html" data-root-key="mlk"
-                       data-word="مَالِكِ" data-root="م ل ك" data-translit="M-L-K"
-                       data-gloss="Sovereign, Owner, Master (Active Participle)" data-occ="206" data-file="wbw-mlk.html">مَالِكِ</a>
-                    <a class="root-word" href="wbw-ywm.html" data-root-key="ywm"
-                       data-word="يَوْمِ" data-root="ي و م" data-translit="Y-W-M"
-                       data-gloss="Day (Noun: Yawm)" data-occ="475" data-file="wbw-ywm.html">يَوْمِ</a>
-                    <a class="root-word" href="wbw-dyn.html" data-root-key="dyn"
-                       data-word="الدِّينِ" data-root="د ي ن" data-translit="D-Y-N"
-                       data-gloss="Recompense, Judgment, Religion (Dīn)" data-occ="101" data-file="wbw-dyn.html">الدِّينِ</a>
-                    <span class="ayah-end">﴿٤﴾</span>
-                </div>
-                <div class="ayah-en">Sovereign of the Day of Recompense.</div>
-            </div>
-
-            <!-- Ayah 1:5 -->
-            <div class="ayah-row">
-                <div class="ayah-top"><span class="ayah-num">1:5</span></div>
-                <div class="ar ayah-ar" dir="rtl">
-                    إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
-                    <span class="ayah-end">﴿٥﴾</span>
-                </div>
-                <div class="ayah-en">It is You we worship and You we ask for help.</div>
-            </div>
-
-            <!-- Ayah 1:6 -->
-            <div class="ayah-row">
-                <div class="ayah-top"><span class="ayah-num">1:6</span></div>
-                <div class="ar ayah-ar" dir="rtl">
-                    اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ
-                    <span class="ayah-end">﴿٦﴾</span>
-                </div>
-                <div class="ayah-en">Guide us to the straight path —</div>
-            </div>
-
-            <!-- Ayah 1:7 -->
-            <div class="ayah-row">
-                <div class="ayah-top"><span class="ayah-num">1:7</span></div>
-                <div class="ar ayah-ar" dir="rtl">
-                    صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
-                    <span class="ayah-end">﴿٧﴾</span>
-                </div>
-                <div class="ayah-en">The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.</div>
-            </div>
-        </div>
-
-        <!-- Right: Live Root Inspector Panel -->
-        <aside class="inspector-card" id="inspector">
-            <div class="inspector-label">Root Word Inspector</div>
-            <div class="ar insp-word" id="inspWord" dir="rtl">بِسْمِ</div>
-            <div class="insp-row">
-                <span>Arabic Root</span>
-                <strong class="ar" id="inspRoot" style="font-size:1.35rem; line-height:1.4; color:var(--accent);">س م و</strong>
-            </div>
-            <div class="insp-row">
-                <span>Transliteration</span>
-                <strong id="inspTranslit">S-M-W</strong>
-            </div>
-            <div class="insp-row">
-                <span>Word Gloss</span>
-                <strong id="inspGloss" style="text-align:right; max-width:170px;">In the name of (Noun: Ism)</strong>
-            </div>
-            <div class="insp-row">
-                <span>Qur'anic Occurrences</span>
-                <strong id="inspOcc">381</strong>
-            </div>
-            <a class="insp-cta" id="inspLink" href="wbw-smw.html">Open Full Root Study (س م و) →</a>
-        </aside>
+    <div class="nav-actions">
+      <a href="vocab-directory.html" class="btn btn-primary">📊 Full Vocabulary &amp; Count Directory</a>
+      <button type="button" class="btn" id="themeToggle">Dark Mode</button>
     </div>
+  </div>
+</header>
 
-    <!-- Bottom Section: All 10 WBW Root Study Pages -->
-    <div class="section-header">
-        <h2>All 10 WBW Qur'anic Root Study Pages</h2>
-        <div class="filter-pills">
-            <button class="btn filter-btn active" onclick="filterCards('all', this)">All (10)</button>
-            <button class="btn filter-btn" onclick="filterCards('fatihah', this)">In Al-Fatihah (8)</button>
-            <button class="btn filter-btn" onclick="filterCards('companion', this)">Companion Roots (2)</button>
-            <input type="text" class="search-box" placeholder="Search root or meaning..." oninput="searchCards(this.value)">
-        </div>
+<main class="container">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="val">20</div>
+      <div class="lbl">Interactive Study Pages</div>
     </div>
+    <div class="stat-card">
+      <div class="val">19 + 1</div>
+      <div class="lbl">Roots + Detached Pronoun</div>
+    </div>
+    <div class="stat-card">
+      <div class="val">8,316</div>
+      <div class="lbl">Total Qur'anic Occurrences</div>
+    </div>
+    <div class="stat-card">
+      <div class="val">1:1 – 1:7</div>
+      <div class="lbl">Surah Al-Fatihah Complete</div>
+    </div>
+  </div>
 
-    <main class="grid" id="rootsGrid">
-        <a class="root-card" href="wbw-alh.html" data-cat="fatihah" data-search="ا ل ه اللَّهُ إِلَٰهٌ ʾ-L-H Deity God Fatihah 1:1 1:2">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:1, 1:2</span>
-                <span class="occ">2,851×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">ا ل ه</div>
-            <div class="ar sample-word" dir="rtl">اللَّهُ / إِلَٰهٌ</div>
-            <div class="translit">ʾ-L-H</div>
-            <div class="meaning">Deity, God, Object of Worship</div>
-            <div class="forms-count">5 morphological forms →</div>
-        </a>
+  <div class="toolbar">
+    <input type="search" id="searchBox" class="search-input" placeholder="Search Arabic root, transliteration, meaning, or filename...">
+    <div class="filter-pills">
+      <button type="button" class="btn active" data-group="all">All (20)</button>
+      <button type="button" class="btn" data-group="fatihah">Surah Al-Fatihah (19)</button>
+      <button type="button" class="btn" data-group="thematic">Thematic Roots (1)</button>
+    </div>
+  </div>
 
-        <a class="root-card" href="wbw-rbb.html" data-cat="fatihah" data-search="ر ب ب رَبٌّ R-B-B Lord Sustainer Fatihah 1:2">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:2</span>
-                <span class="occ">980×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">ر ب ب</div>
-            <div class="ar sample-word" dir="rtl">رَبٌّ</div>
-            <div class="translit">R-B-B</div>
-            <div class="meaning">Lord, Sustainer, Cherisher, Master</div>
-            <div class="forms-count">5 morphological forms →</div>
-        </a>
-
-        <a class="root-card" href="wbw-ilm.html" data-cat="fatihah" data-search="ع ل م عَلِمَ عِلْمٌ عَالَمِينَ ʿ-L-M Knowledge Worlds Fatihah 1:2">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:2</span>
-                <span class="occ">854×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">ع ل م</div>
-            <div class="ar sample-word" dir="rtl">عَلِمَ / عِلْمٌ</div>
-            <div class="translit">ʿ-L-M</div>
-            <div class="meaning">To know, knowledge, sign, worlds</div>
-            <div class="forms-count">12 morphological forms →</div>
-        </a>
-
-        <a class="root-card" href="wbw-ywm.html" data-cat="fatihah" data-search="ي و م يَوْمٌ Y-W-M Day Time Fatihah 1:4">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:4</span>
-                <span class="occ">475×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">ي و م</div>
-            <div class="ar sample-word" dir="rtl">يَوْمٌ</div>
-            <div class="translit">Y-W-M</div>
-            <div class="meaning">Day, era, time</div>
-            <div class="forms-count">4 morphological forms →</div>
-        </a>
-
-        <a class="root-card" href="wbw-smw.html" data-cat="fatihah" data-search="س م و سَمَاءٌ اسْمٌ بِسْمِ S-M-W Sky Name Fatihah 1:1">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:1</span>
-                <span class="occ">381×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">س م و</div>
-            <div class="ar sample-word" dir="rtl">سَمَاءٌ / اسْمٌ</div>
-            <div class="translit">S-M-W</div>
-            <div class="meaning">Height, sky, heaven, name, renown</div>
-            <div class="forms-count">7 morphological forms →</div>
-        </a>
-
-        <a class="root-card" href="wbw-rhm.html" data-cat="fatihah" data-search="ر ح م رَحْمَةٌ رَحِيمٌ الرَّحْمَٰنِ R-Ḥ-M Mercy Compassion Fatihah 1:1 1:3">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:1, 1:3</span>
-                <span class="occ">339×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">ر ح م</div>
-            <div class="ar sample-word" dir="rtl">رَحْمَةٌ / رَحِيمٌ</div>
-            <div class="translit">R-Ḥ-M</div>
-            <div class="meaning">Mercy, compassion, grace, womb</div>
-            <div class="forms-count">7 morphological forms →</div>
-        </a>
-
-        <a class="root-card" href="wbw-mlk.html" data-cat="fatihah" data-search="م ل ك مُلْكٌ مَلِكٌ مَالِكِ M-L-K Sovereignty King Angel Fatihah 1:4">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:4</span>
-                <span class="occ">206×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">م ل ك</div>
-            <div class="ar sample-word" dir="rtl">مُلْكٌ / مَلِكٌ / مَلَكٌ</div>
-            <div class="translit">M-L-K</div>
-            <div class="meaning">Sovereignty, dominion, kingship, angel</div>
-            <div class="forms-count">10 morphological forms →</div>
-        </a>
-
-        <a class="root-card" href="wbw-sbr.html" data-cat="companion" data-search="ص ب ر صَبَرَ صَبْرٌ Ṣ-B-R Patience Steadfastness">
-            <div class="card-top">
-                <span class="fatihah-tag companion">Companion Root</span>
-                <span class="occ">103×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">ص ب ر</div>
-            <div class="ar sample-word" dir="rtl">صَبَرَ / صَبْرٌ</div>
-            <div class="translit">Ṣ-B-R</div>
-            <div class="meaning">Patience, steadfastness, perseverance</div>
-            <div class="forms-count">8 morphological forms →</div>
-        </a>
-
-        <a class="root-card" href="wbw-dyn.html" data-cat="fatihah" data-search="د ي ن دِينٌ دَيْنٌ الدِّينِ D-Y-N Religion Judgment Debt Fatihah 1:4">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:4</span>
-                <span class="occ">101×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">د ي ن</div>
-            <div class="ar sample-word" dir="rtl">دِينٌ / دَيْنٌ</div>
-            <div class="translit">D-Y-N</div>
-            <div class="meaning">Religion, way of life, judgment, debt</div>
-            <div class="forms-count">5 morphological forms →</div>
-        </a>
-
-        <a class="root-card" href="wbw-hmd.html" data-cat="fatihah" data-search="ح م د حَمْدٌ مَحْمُودٌ الْحَمْدُ Ḥ-M-D Praise Gratitude Fatihah 1:2">
-            <div class="card-top">
-                <span class="fatihah-tag in-surah">Al-Fatihah 1:2</span>
-                <span class="occ">68×</span>
-            </div>
-            <div class="ar root-letters" dir="rtl">ح م د</div>
-            <div class="ar sample-word" dir="rtl">حَمْدٌ / مَحْمُودٌ</div>
-            <div class="translit">Ḥ-M-D</div>
-            <div class="meaning">Praise, gratitude, commendation</div>
-            <div class="forms-count">7 morphological forms →</div>
-        </a>
-    </main>
-</div>
+  <div class="cards-grid" id="cardsGrid"></div>
+</main>
 
 <script>
-// Fix tag on wbw-hmd.html in grid to be in-surah (1:2) -> 8 roots in Al-Fatihah!
-document.querySelectorAll('a.root-word').forEach(el => {
-    el.addEventListener('mouseenter', () => inspectWord(el));
-    el.addEventListener('focus', () => inspectWord(el));
+const vocabData = [
+  { file: "wbw-smw.html", root: "س م و", translit: "s-m-w", sample: "بِسْمِ / السَّمَاوَاتِ", meaning: "Name, highness, elevation, heavens", count: 381, ayah: "Al-Fatihah 1:1", group: "fatihah" },
+  { file: "wbw-alh.html", root: "أ ل ه", translit: "ʾ-l-h", sample: "اللَّهِ / إِلَٰه", meaning: "Deity, worship, Allah (Divine Name)", count: 2851, ayah: "Al-Fatihah 1:1", group: "fatihah" },
+  { file: "wbw-rhm.html", root: "ر ح م", translit: "r-ḥ-m", sample: "الرَّحْمَٰنِ الرَّحِيمِ", meaning: "Mercy, womb-like compassion, grace", count: 339, ayah: "Al-Fatihah 1:1, 1:3", group: "fatihah" },
+  { file: "wbw-hmd.html", root: "ح م د", translit: "ḥ-m-d", sample: "الْحَمْدُ", meaning: "Praise, gratitude, commendation", count: 68, ayah: "Al-Fatihah 1:2", group: "fatihah" },
+  { file: "wbw-rbb.html", root: "ر ب ب", translit: "r-b-b", sample: "رَبِّ", meaning: "Lord, Master, Nurturer, Sustainer", count: 980, ayah: "Al-Fatihah 1:2", group: "fatihah" },
+  { file: "wbw-ilm.html", root: "ع ل م", translit: "ʿ-l-m", sample: "الْعَالَمِينَ", meaning: "Knowledge, knowing, worlds, creation", count: 854, ayah: "Al-Fatihah 1:2", group: "fatihah" },
+  { file: "wbw-mlk.html", root: "م ل ك", translit: "m-l-k", sample: "مَالِكِ", meaning: "Sovereignty, master, king, dominion", count: 206, ayah: "Al-Fatihah 1:4", group: "fatihah" },
+  { file: "wbw-ywm.html", root: "ي و م", translit: "y-w-m", sample: "يَوْمِ", meaning: "Day, time, period, era", count: 475, ayah: "Al-Fatihah 1:4", group: "fatihah" },
+  { file: "wbw-dyn.html", root: "د ي ن", translit: "d-y-n", sample: "الدِّينِ", meaning: "Recompense, judgment, religion, debt", count: 101, ayah: "Al-Fatihah 1:4", group: "fatihah" },
+  { file: "wbw_iyya.html", root: "إِيَّا (ضمير)", translit: "iyyā", sample: "إِيَّاكَ", meaning: "Detached accusative pronoun (You alone)", count: 24, ayah: "Al-Fatihah 1:5", group: "fatihah" },
+  { file: "wbw-abd.html", root: "ع ب د", translit: "ʿ-b-d", sample: "نَعْبُدُ", meaning: "Worship, servitude, devotion, servant", count: 275, ayah: "Al-Fatihah 1:5", group: "fatihah" },
+  { file: "wbw-awn.html", root: "ع و ن", translit: "ʿ-w-n", sample: "نَسْتَعِينُ", meaning: "Help, aid, seeking assistance", count: 12, ayah: "Al-Fatihah 1:5", group: "fatihah" },
+  { file: "wbw-hdy.html", root: "ه د ي", translit: "h-d-y", sample: "اهْدِنَا", meaning: "Guidance, direction, gift", count: 316, ayah: "Al-Fatihah 1:6", group: "fatihah" },
+  { file: "wbw-srt.html", root: "ص ر ط", translit: "ṣ-r-ṭ", sample: "الصِّرَاطَ", meaning: "Straight, clear, broad path", count: 45, ayah: "Al-Fatihah 1:6–7", group: "fatihah" },
+  { file: "wbw-qwm.html", root: "ق و م", translit: "q-w-m", sample: "الْمُسْتَقِيمَ", meaning: "Standing upright, straightness, people", count: 660, ayah: "Al-Fatihah 1:6", group: "fatihah" },
+  { file: "wbw-nam.html", root: "ن ع م", translit: "n-ʿ-m", sample: "أَنْعَمْتَ", meaning: "Favor, blessing, grace, comfort", count: 140, ayah: "Al-Fatihah 1:7", group: "fatihah" },
+  { file: "wbw-ghyr.html", root: "غ ي ر", translit: "gh-y-r", sample: "غَيْرِ", meaning: "Other than, without, change", count: 154, ayah: "Al-Fatihah 1:7", group: "fatihah" },
+  { file: "wbw-ghdb.html", root: "غ ض ب", translit: "gh-ḍ-b", sample: "الْمَغْضُوبِ", meaning: "Wrath, anger, divine displeasure", count: 24, ayah: "Al-Fatihah 1:7", group: "fatihah" },
+  { file: "wbw-dll.html", root: "ض ل ل", translit: "ḍ-l-l", sample: "الضَّالِّينَ", meaning: "Going astray, error, wandering off", count: 191, ayah: "Al-Fatihah 1:7", group: "fatihah" },
+  { file: "wbw-sbr.html", root: "ص ب ر", translit: "ṣ-b-r", sample: "الصَّبْرِ", meaning: "Patience, steadfastness, perseverance", count: 103, ayah: "Thematic Core", group: "thematic" }
+];
+
+const cardsGrid = document.getElementById("cardsGrid");
+const searchBox = document.getElementById("searchBox");
+let activeGroup = "all";
+
+function renderCards() {
+  const q = searchBox.value.trim().toLowerCase();
+  cardsGrid.innerHTML = "";
+  vocabData.forEach(item => {
+    if (activeGroup !== "all" && item.group !== activeGroup) return;
+    const hay = `${item.root} ${item.translit} ${item.sample} ${item.meaning} ${item.file} ${item.ayah}`.toLowerCase();
+    if (q && !hay.includes(q)) return;
+
+    const a = document.createElement("a");
+    a.href = item.file;
+    a.className = "root-card";
+    a.innerHTML = `
+      <div class="card-top">
+        <span class="root-badge ar">${item.root}</span>
+        <span class="count-tag">${item.count.toLocaleString()} occurrences</span>
+      </div>
+      <div class="card-body">
+        <h3>${item.translit} &middot; <span class="ar" style="font-size:1.35rem; color:var(--accent);">${item.sample}</span></h3>
+        <p>${item.meaning}</p>
+      </div>
+      <div class="card-foot">
+        <span class="ayah-tag">${item.ayah}</span>
+        <span>${item.file}</span>
+      </div>
+    `;
+    cardsGrid.appendChild(a);
+  });
+}
+
+renderCards();
+searchBox.addEventListener("input", renderCards);
+document.querySelectorAll(".filter-pills .btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-pills .btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeGroup = btn.dataset.group;
+    renderCards();
+  });
 });
-
-function inspectWord(el) {
-    document.querySelectorAll('a.root-word').forEach(w => w.classList.remove('active-highlight'));
-    const key = el.getAttribute('data-root-key');
-    document.querySelectorAll(`a.root-word[data-root-key="${key}"]`).forEach(w => w.classList.add('active-highlight'));
-
-    document.getElementById('inspWord').textContent = el.getAttribute('data-word');
-    document.getElementById('inspRoot').textContent = el.getAttribute('data-root');
-    document.getElementById('inspTranslit').textContent = el.getAttribute('data-translit');
-    document.getElementById('inspGloss').textContent = el.getAttribute('data-gloss');
-    document.getElementById('inspOcc').textContent = el.getAttribute('data-occ') + ' times';
-    const link = document.getElementById('inspLink');
-    link.href = el.getAttribute('data-file');
-    link.textContent = `Open Full Root Study (${el.getAttribute('data-root')}) →`;
-}
-
-function updateFontSize(val) {
-    document.documentElement.style.setProperty('--ar-size', val + 'px');
-    document.getElementById('fontVal').textContent = val + 'px';
-}
-
-function toggleTheme() {
-    const html = document.documentElement;
-    const isDark = html.getAttribute('data-theme') === 'dark';
-    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
-    document.getElementById('themeBtn').textContent = isDark ? '🌙 Dark' : '☀️ Light';
-}
-
-let transVisible = true;
-function toggleTranslations() {
-    transVisible = !transVisible;
-    document.querySelectorAll('.ayah-en').forEach(el => el.classList.toggle('hidden', !transVisible));
-    document.getElementById('transBtn').textContent = transVisible ? 'Hide Translations' : 'Show Translations';
-}
-
-function filterCards(cat, btn) {
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    document.querySelectorAll('.root-card').forEach(card => {
-        const c = card.getAttribute('data-cat');
-        card.classList.toggle('hidden', cat !== 'all' && c !== cat);
-    });
-}
-
-function searchCards(q) {
-    const query = q.toLowerCase().trim();
-    document.querySelectorAll('.root-card').forEach(card => {
-        const hay = card.getAttribute('data-search').toLowerCase();
-        card.classList.toggle('hidden', query && !hay.includes(query));
-    });
-}
+document.getElementById("themeToggle").addEventListener("click", function() {
+  document.body.classList.toggle("dark");
+  this.textContent = document.body.classList.contains("dark") ? "Light Mode" : "Dark Mode";
+});
 </script>
 </body>
 </html>

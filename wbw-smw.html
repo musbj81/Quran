@@ -1,647 +1,227 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WBW Qur'anic Root Study: س م و (S-M-W)</title>
+<title>WBW Qur'anic Root Study: س م و (s-m-w)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root {
-    --bg: #fbf8f1;
-    --surface: #ffffff;
-    --surface-alt: #f4efe4;
-    --text: #1f2421;
-    --text-muted: #5c635e;
-    --border: #e2dac8;
-    --accent: #1b6b50;
-    --accent-soft: #e6f2ed;
-    --verb-bg: #eef2fa;
-    --verb-text: #2a4b8d;
-    --highlight: #b45309;
-    --highlight-bg: #fef3c7;
-    --ar-size: 32px;
-}
-[data-theme="dark"] {
-    --bg: #12151a;
-    --surface: #1b2028;
-    --surface-alt: #232933;
-    --text: #eef1f5;
-    --text-muted: #9aa4b2;
-    --border: #2e3642;
-    --accent: #34d399;
-    --accent-soft: rgba(52, 211, 153, 0.14);
-    --verb-bg: rgba(96, 165, 250, 0.15);
-    --verb-text: #93c5fd;
-    --highlight: #fbbf24;
-    --highlight-bg: rgba(251, 191, 36, 0.18);
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    transition: background 0.2s, color 0.2s;
-}
-.ar {
-    font-family: 'Scheherazade New', serif;
-    line-height: 2.25;
-}
-.highlight {
-    color: var(--highlight);
-    background: var(--highlight-bg);
-    padding: 0 6px;
-    border-radius: 6px;
-    font-weight: 700;
-}
-.topbar {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    padding: 12px 20px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    align-items: center;
-    justify-content: space-between;
-}
-.nav-links a {
-    text-decoration: none;
-    color: var(--accent);
-    font-weight: 600;
-    font-size: 0.92rem;
-}
-.controls {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-    align-items: center;
-}
-.control-group {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 0.85rem;
-    color: var(--text-muted);
-}
-button.btn {
-    background: var(--surface-alt);
-    color: var(--text);
-    border: 1px solid var(--border);
-    padding: 6px 12px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 0.85rem;
-    font-weight: 500;
-}
-button.btn.active {
-    background: var(--accent);
-    color: #fff;
-    border-color: var(--accent);
-}
-[data-theme="dark"] button.btn.active {
-    color: #0b1913;
-}
-.container {
-    max-width: 1020px;
-    margin: 0 auto;
-    padding: 28px 20px 60px;
-}
-.hero {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px;
-    text-align: center;
-    margin-bottom: 24px;
-}
-.hero-root {
-    font-size: calc(var(--ar-size) * 1.45);
-    color: var(--accent);
-    font-weight: 700;
-}
-.hero-word {
-    font-size: calc(var(--ar-size) * 1.15);
-    margin-top: -8px;
-}
-.hero-meta {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin-top: 14px;
-}
-.stat-pill {
-    background: var(--surface-alt);
-    border: 1px solid var(--border);
-    padding: 8px 16px;
-    border-radius: 999px;
-    font-size: 0.92rem;
-}
-.chips-wrap {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 24px;
-}
-.chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 4px 14px;
-    cursor: pointer;
-    color: var(--text);
-    transition: transform 0.12s, border-color 0.12s;
-}
-.chip:hover {
-    border-color: var(--accent);
-    transform: translateY(-1px);
-}
-.chip .ar {
-    font-size: calc(var(--ar-size) * 0.8);
-    line-height: 1.8;
-}
-.chip .badge {
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-size: 0.78rem;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 999px;
-}
-.table-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    overflow-x: auto;
-    margin-bottom: 32px;
-}
-table {
-    width: 100%;
-    border-collapse: collapse;
-    text-align: left;
-}
-th, td {
-    padding: 12px 16px;
-    border-bottom: 1px solid var(--border);
-}
-th {
-    background: var(--surface-alt);
-    font-size: 0.82rem;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--text-muted);
-}
-tbody tr {
-    cursor: pointer;
-    transition: background 0.15s;
-}
-tbody tr:hover {
-    background: var(--surface-alt);
-}
-.form-cell {
-    font-size: calc(var(--ar-size) * 0.95);
-    font-weight: 700;
-}
-.count-cell {
-    text-align: right;
-}
-tfoot td {
-    background: var(--surface-alt);
-    font-weight: 700;
-    border-bottom: none;
-}
-.cat-pill {
-    display: inline-block;
-    font-size: 0.76rem;
-    font-weight: 600;
-    padding: 3px 9px;
-    border-radius: 6px;
-}
-.cat-pill.noun {
-    background: var(--accent-soft);
-    color: var(--accent);
-}
-.cat-pill.verb {
-    background: var(--verb-bg);
-    color: var(--verb-text);
-}
-.form-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 22px;
-    margin-bottom: 20px;
-    scroll-margin-top: 84px;
-}
-.card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 16px;
-}
-.card-title-group {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-}
-.card-ar {
-    font-size: calc(var(--ar-size) * 1.15);
-    font-weight: 700;
-    color: var(--accent);
-}
-.occ-badge {
-    background: var(--surface-alt);
-    border: 1px solid var(--border);
-    padding: 6px 14px;
-    border-radius: 999px;
-    font-weight: 600;
-    font-size: 0.88rem;
-}
-.verses-list {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-}
-.verse-box {
-    background: var(--surface-alt);
-    border-radius: 12px;
-    padding: 16px 18px;
-}
-.verse-text {
-    font-size: var(--ar-size);
-    text-align: right;
-    margin-bottom: 8px;
-}
-.verse-meta {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-.surah-ref {
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: var(--accent);
-}
-.verse-en {
-    font-size: 0.94rem;
-    color: var(--text-muted);
-}
-.hidden { display: none !important; }
-@media print {
-    .topbar, .chips-wrap { display: none; }
-    body { background: #fff; color: #000; }
-    .form-card, .table-card, .hero { border: 1px solid #ccc; break-inside: avoid; }
-}
+  :root {
+    --bg: #fdfaf3; --surface: #ffffff; --surface-alt: #f5efe2; --border: #e2d8c5;
+    --text: #1f2421; --text-muted: #5c635e; --accent: #1b5e43; --accent-soft: #e6f2ec;
+    --gold: #a67c2e; --badge-noun: #1b5e43; --badge-noun-bg: #e6f2ec;
+    --badge-verb: #7c3f1d; --badge-verb-bg: #f9ebe3; --arabic-size: 36px;
+    --shadow: 0 2px 10px rgba(31, 36, 33, 0.06);
+  }
+  body.dark {
+    --bg: #121514; --surface: #1b201e; --surface-alt: #232a27; --border: #2f3834;
+    --text: #eceee9; --text-muted: #9ea6a1; --accent: #4cc392; --accent-soft: #1a3329;
+    --gold: #e0b458; --badge-noun: #6ee0b0; --badge-noun-bg: #1a3329;
+    --badge-verb: #f2a374; --badge-verb-bg: #362218;
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; transition: background 0.25s, color 0.25s; padding-bottom: 4rem; }
+  .ar { font-family: 'Scheherazade New', serif; direction: rtl; line-height: 2.05; }
+  header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 2rem 1.25rem 1.5rem; box-shadow: var(--shadow); }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+  .header-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.25rem; }
+  .root-title-box { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+  .root-letters { font-size: 3.1rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 0.2rem 1.25rem; border-radius: 14px; border: 1px solid var(--border); line-height: 1.7; }
+  .root-meta h1 { font-size: 1.45rem; font-weight: 700; margin-bottom: 0.25rem; }
+  .root-meta p { color: var(--text-muted); font-size: 0.95rem; }
+  .nav-pills { display: flex; gap: 0.5rem; margin-top: 0.65rem; flex-wrap: wrap; }
+  .nav-link { font-size: 0.8rem; font-weight: 600; color: var(--accent); text-decoration: none; background: var(--accent-soft); padding: 0.25rem 0.65rem; border-radius: 7px; border: 1px solid var(--border); }
+  .stat-pill { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 14px; padding: 0.85rem 1.35rem; text-align: center; }
+  .stat-pill .num { display: block; font-size: 1.9rem; font-weight: 700; color: var(--gold); line-height: 1.2; }
+  .stat-pill .lbl { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); font-weight: 600; }
+  .controls-bar { position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.75rem 0; box-shadow: var(--shadow); }
+  .controls-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.9rem; }
+  .filter-group { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+  .btn { border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); padding: 0.45rem 0.9rem; border-radius: 8px; font-size: 0.86rem; font-weight: 600; cursor: pointer; transition: all 0.15s; }
+  .btn:hover { border-color: var(--accent); }
+  .btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+  body.dark .btn.active { color: #0e1612; }
+  .slider-group { display: flex; align-items: center; gap: 0.65rem; font-size: 0.85rem; font-weight: 500; color: var(--text-muted); }
+  input[type="range"] { accent-color: var(--accent); cursor: pointer; }
+  .chips-wrap { margin: 1.5rem 0 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .chips-label { font-size: 0.82rem; font-weight: 600; color: var(--text-muted); margin-right: 0.35rem; }
+  .chip { display: inline-flex; align-items: center; gap: 0.45rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 0.2rem 0.85rem; text-decoration: none; color: var(--text); transition: transform 0.12s, border-color 0.15s; }
+  .chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .chip .ar { font-size: 1.45rem; font-weight: 700; line-height: 1.6; }
+  .chip .cnt { font-size: 0.75rem; font-weight: 700; background: var(--surface-alt); padding: 0.1rem 0.45rem; border-radius: 999px; color: var(--text-muted); }
+  .section-title { font-size: 1.15rem; font-weight: 700; margin: 1.75rem 0 0.85rem; }
+  .table-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow-x: auto; box-shadow: var(--shadow); }
+  table { width: 100%; border-collapse: collapse; text-align: left; }
+  th { background: var(--surface-alt); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); padding: 0.85rem 1rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  td { padding: 0.7rem 1rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  tbody tr { cursor: pointer; transition: background 0.12s; }
+  tbody tr:hover { background: var(--surface-alt); }
+  td.ar-cell { font-size: 1.95rem; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .badge { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
+  .badge-noun { background: var(--badge-noun-bg); color: var(--badge-noun); }
+  .badge-verb { background: var(--badge-verb-bg); color: var(--badge-verb); }
+  .freq-cell { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  tfoot td { background: var(--surface-alt); font-weight: 700; border-bottom: none; padding: 0.9rem 1rem; }
+  .form-cards { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.25rem; }
+  .form-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.35rem 1.5rem; box-shadow: var(--shadow); scroll-margin-top: 4.5rem; }
+  .form-card-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding-bottom: 0.9rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); }
+  .form-card-title { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .form-card-title .ar { font-size: 2.35rem; font-weight: 700; color: var(--accent); line-height: 1.6; }
+  .form-card-meta { display: flex; flex-direction: column; gap: 0.2rem; }
+  .form-card-meta .translit { font-weight: 700; font-size: 1rem; }
+  .form-card-meta .gloss { font-size: 0.88rem; color: var(--text-muted); }
+  .count-pill { font-weight: 700; font-size: 0.85rem; background: var(--surface-alt); border: 1px solid var(--border); padding: 0.35rem 0.8rem; border-radius: 999px; color: var(--gold); }
+  .examples-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; }
+  .example-box { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.15rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.65rem; }
+  .example-ar { font-size: var(--arabic-size); text-align: right; color: var(--text); padding: 0.25rem 0; }
+  .example-ref { font-size: 0.78rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; }
+  .example-en { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; }
 </style>
 </head>
 <body>
-<div class="topbar">
-    <div class="nav-links">
-        <a href="index.html">← All 10 Qur'anic Roots</a>
-    </div>
-    <div class="controls">
-        <div class="control-group">
-            <span>Filter:</span>
-            <button class="btn filter-btn active" onclick="filterForms('all', this)">All (7)</button>
-            <button class="btn filter-btn" onclick="filterForms('noun', this)">Nouns & Participles (6)</button>
-            <button class="btn filter-btn" onclick="filterForms('verb', this)">Verbs (1)</button>
+<header>
+  <div class="container">
+    <div class="header-top">
+      <div class="root-title-box">
+        <div class="root-letters ar">س م و</div>
+        <div class="root-meta">
+          <h1>Qur'anic Root Analysis: <span class="ar" style="font-size:1.85rem; color:var(--accent);">بِسْمِ / السَّمَاوَاتِ</span> (<em>s-m-w</em>)</h1>
+          <p>Core Meaning: <strong>Name, highness, elevation, heavens, sky</strong></p>
+          <div class="nav-pills">
+            <a href="index.html" class="nav-link">&larr; Library Home</a>
+            <a href="vocab-directory.html" class="nav-link">📊 Directory &amp; Counts</a>
+          </div>
         </div>
-        <div class="control-group">
-            <label for="fontSlider">Arabic Size:</label>
-            <input type="range" id="fontSlider" min="22" max="48" value="32" oninput="updateFontSize(this.value)">
-            <span id="fontVal">32px</span>
-        </div>
-        <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark</button>
-        <button class="btn" onclick="window.print()">🖨️ Print</button>
+      </div>
+      <div class="stat-pill">
+        <span class="num">381</span>
+        <span class="lbl">Total Qur'anic Occurrences</span>
+      </div>
     </div>
+  </div>
+</header>
+
+<div class="controls-bar">
+  <div class="container controls-inner">
+    <div class="filter-group">
+      <button class="btn active" data-filter="all">All Forms (8)</button>
+      <button class="btn" data-filter="noun">Nouns &amp; Participles (7)</button>
+      <button class="btn" data-filter="verb">Verbs (1)</button>
+    </div>
+    <div class="slider-group">
+      <label for="fontSlider">Arabic Size: <strong id="fontVal">36px</strong></label>
+      <input type="range" id="fontSlider" min="24" max="54" value="36">
+      <button class="btn" id="themeToggle" type="button">Dark Mode</button>
+    </div>
+  </div>
 </div>
 
-<div class="container">
-    <header class="hero">
-        <div class="ar hero-root" dir="rtl">س م و</div>
-        <div class="ar hero-word" dir="rtl">سَمَاءٌ / اسْمٌ</div>
-        <div class="hero-meta">
-            <div class="stat-pill"><strong>Transliteration:</strong> S-M-W</div>
-            <div class="stat-pill"><strong>Core Meaning:</strong> Height, sky, heaven, name, renown</div>
-            <div class="stat-pill"><strong>Total Qur'anic Occurrences:</strong> 381</div>
-        </div>
-    </header>
-
-    <div class="chips-wrap" id="chipsContainer">
-        <button class="chip" data-group="noun" onclick="scrollToForm('form-1')"><span class="ar">سَمَاوَاتٌ</span> <span class="badge">190</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-2')"><span class="ar">سَمَاءٌ</span> <span class="badge">120</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-3')"><span class="ar">اسْمٌ</span> <span class="badge">22</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-4')"><span class="ar">أَسْمَاءٌ</span> <span class="badge">17</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-5')"><span class="ar">سَمِيٌّ</span> <span class="badge">2</span></button>
-<button class="chip" data-group="noun" onclick="scrollToForm('form-6')"><span class="ar">مُسَمًّى</span> <span class="badge">21</span></button>
-<button class="chip" data-group="verb" onclick="scrollToForm('form-7')"><span class="ar">سَمَّى / يُسَمِّي</span> <span class="badge">9</span></button>
-
-    </div>
-
-    <div class="table-card">
-        <table>
-            <thead>
-                <tr>
-                    <th>Arabic Form</th>
-                    <th>Transliteration</th>
-                    <th>Morphology</th>
-                    <th>Meaning / Gloss</th>
-                    <th style="text-align:right;">Occurrences</th>
-                </tr>
-            </thead>
-            <tbody>
-                
-        <tr data-group="noun" onclick="scrollToForm('form-1')">
-            <td class="ar form-cell">سَمَاوَاتٌ</td>
-            <td>Samāwāt</td>
-            <td><span class="cat-pill noun">Noun (Sound Feminine Plural)</span></td>
-            <td>Heavens, skies</td>
-            <td class="count-cell"><strong>190</strong></td>
+<main class="container">
+  <div class="chips-wrap" id="chipsWrap"><span class="chips-label">Quick Jump:</span></div>
+  <h2 class="section-title">Summary of Morphological Forms (Nouns &amp; Participles First, Then Verbs)</h2>
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Category</th>
+          <th>English / Malay Gloss</th>
+          <th style="text-align:right;">Occurrences</th>
         </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-2')">
-            <td class="ar form-cell">سَمَاءٌ</td>
-            <td>Samāʾ</td>
-            <td><span class="cat-pill noun">Noun (Singular)</span></td>
-            <td>Sky, heaven, firmament</td>
-            <td class="count-cell"><strong>120</strong></td>
+      </thead>
+      <tbody id="tableBody"></tbody>
+      <tfoot>
+        <tr>
+          <td colspan="4">Total Verified Qur'anic Occurrences (Root <span class="ar" style="font-size:1.3rem;">س م و</span>)</td>
+          <td class="freq-cell" style="color:var(--gold); font-size:1.05rem;">381</td>
         </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-3')">
-            <td class="ar form-cell">اسْمٌ</td>
-            <td>Ism</td>
-            <td><span class="cat-pill noun">Noun (Singular)</span></td>
-            <td>Name, designation</td>
-            <td class="count-cell"><strong>22</strong></td>
-        </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-4')">
-            <td class="ar form-cell">أَسْمَاءٌ</td>
-            <td>Asmāʾ</td>
-            <td><span class="cat-pill noun">Noun (Broken Plural)</span></td>
-            <td>Names</td>
-            <td class="count-cell"><strong>17</strong></td>
-        </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-5')">
-            <td class="ar form-cell">سَمِيٌّ</td>
-            <td>Samiyy</td>
-            <td><span class="cat-pill noun">Adjective / Noun (Singular)</span></td>
-            <td>Namesake, equal in name</td>
-            <td class="count-cell"><strong>2</strong></td>
-        </tr>
-        <tr data-group="noun" onclick="scrollToForm('form-6')">
-            <td class="ar form-cell">مُسَمًّى</td>
-            <td>Musamman</td>
-            <td><span class="cat-pill noun">Passive Participle (Form II)</span></td>
-            <td>Named, specified, appointed</td>
-            <td class="count-cell"><strong>21</strong></td>
-        </tr>
-        <tr data-group="verb" onclick="scrollToForm('form-7')">
-            <td class="ar form-cell">سَمَّى / يُسَمِّي</td>
-            <td>Sammā / Yusammī</td>
-            <td><span class="cat-pill verb">Form II Verb</span></td>
-            <td>To name, designate, call</td>
-            <td class="count-cell"><strong>9</strong></td>
-        </tr>
-            </tbody>
-            <tfoot>
-                <tr>
-                    <td colspan="4">Total Verified Qur'anic Occurrences</td>
-                    <td class="count-cell">381</td>
-                </tr>
-            </tfoot>
-        </table>
-    </div>
-
-    <main id="cardsContainer">
-        
-        <section class="form-card" id="form-1" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">سَمَاوَاتٌ</span>
-                    <div>
-                        <h3>Samāwāt — Heavens, skies</h3>
-                        <span class="cat-pill noun">Noun (Sound Feminine Plural)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">190 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">اللَّهُ الَّذِي خَلَقَ سَبْعَ <span class='highlight'>سَمَاوَاتٍ</span></div>
-                <div class="verse-meta">
-                    <span class="surah-ref">At-Talaq 65:12</span>
-                    <span class="verse-en">It is Allah who has created seven heavens.</span>
-                </div>
-            </div>
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">لِلَّهِ مَا فِي <span class='highlight'>السَّمَاوَاتِ</span> وَمَا فِي الْأَرْضِ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Baqarah 2:284</span>
-                    <span class="verse-en">To Allah belongs whatever is in the heavens and whatever is in the earth.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-2" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">سَمَاءٌ</span>
-                    <div>
-                        <h3>Samāʾ — Sky, heaven, firmament</h3>
-                        <span class="cat-pill noun">Noun (Singular)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">120 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَأَنزَلَ مِنَ <span class='highlight'>السَّمَاءِ</span> مَاءً</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Baqarah 2:22</span>
-                    <span class="verse-en">And sent down from the sky, rain.</span>
-                </div>
-            </div>
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl"><span class='highlight'>وَالسَّمَاءَ</span> بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Adh-Dhariyat 51:47</span>
-                    <span class="verse-en">And the heaven We constructed with strength, and indeed, We are [its] expander.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-3" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">اسْمٌ</span>
-                    <div>
-                        <h3>Ism — Name, designation</h3>
-                        <span class="cat-pill noun">Noun (Singular)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">22 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl"><span class='highlight'>بِسْمِ</span> اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Fatihah 1:1</span>
-                    <span class="verse-en">In the name of Allah, the Entirely Merciful, the Especially Merciful.</span>
-                </div>
-            </div>
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">سَبِّحِ <span class='highlight'>اسْمَ</span> رَبِّكَ الْأَعْلَى</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-A'la 87:1</span>
-                    <span class="verse-en">Exalt the name of your Lord, the Most High.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-4" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">أَسْمَاءٌ</span>
-                    <div>
-                        <h3>Asmāʾ — Names</h3>
-                        <span class="cat-pill noun">Noun (Broken Plural)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">17 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَلِلَّهِ <span class='highlight'>الْأَسْمَاءُ</span> الْحُسْنَىٰ فَادْعُوهُ بِهَا</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-A'raf 7:180</span>
-                    <span class="verse-en">And to Allah belong the best names, so invoke Him by them.</span>
-                </div>
-            </div>
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَعَلَّمَ آدَمَ <span class='highlight'>الْأَسْمَاءَ</span> كُلَّهَا</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Baqarah 2:31</span>
-                    <span class="verse-en">And He taught Adam the names - all of them.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-5" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">سَمِيٌّ</span>
-                    <div>
-                        <h3>Samiyy — Namesake, equal in name</h3>
-                        <span class="cat-pill noun">Adjective / Noun (Singular)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">2 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">لَمْ نَجْعَل لَّهُ مِن قَبْلُ <span class='highlight'>سَمِيًّا</span></div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Maryam 19:7</span>
-                    <span class="verse-en">We have not assigned to any before [this] name.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-6" data-group="noun">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">مُسَمًّى</span>
-                    <div>
-                        <h3>Musamman — Named, specified, appointed</h3>
-                        <span class="cat-pill noun">Passive Participle (Form II)</span>
-                    </div>
-                </div>
-                <div class="occ-badge">21 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ <span class='highlight'>مُّسَمًّى</span> فَاكْتُبُوهُ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Baqarah 2:282</span>
-                    <span class="verse-en">When you contract a debt for a specified term, write it down.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-        <section class="form-card" id="form-7" data-group="verb">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <span class="ar card-ar">سَمَّى / يُسَمِّي</span>
-                    <div>
-                        <h3>Sammā / Yusammī — To name, designate, call</h3>
-                        <span class="cat-pill verb">Form II Verb</span>
-                    </div>
-                </div>
-                <div class="occ-badge">9 occurrences</div>
-            </div>
-            <div class="verses-list">
-                
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">هُوَ <span class='highlight'>سَمَّاكُمُ</span> الْمُسْلِمِينَ مِن قَبْلُ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Al-Hajj 22:78</span>
-                    <span class="verse-en">He named you 'Muslims' before [in former scriptures].</span>
-                </div>
-            </div>
-            <div class="verse-box">
-                <div class="ar verse-text" dir="rtl">وَإِنِّي <span class='highlight'>سَمَّيْتُهَا</span> مَرْيَمَ</div>
-                <div class="verse-meta">
-                    <span class="surah-ref">Ali 'Imran 3:36</span>
-                    <span class="verse-en">And I have named her Mary.</span>
-                </div>
-            </div>
-            </div>
-        </section>
-    </main>
-</div>
+      </tfoot>
+    </table>
+  </div>
+  <h2 class="section-title">Representative Qur'anic Examples by Morphological Form</h2>
+  <div class="form-cards" id="cardsContainer"></div>
+</main>
 
 <script>
-function updateFontSize(val) {
-    document.documentElement.style.setProperty('--ar-size', val + 'px');
-    document.getElementById('fontVal').textContent = val + 'px';
+const formsData = [{"id": "f1", "arabic": "سَمَاءٌ / السَّمَاءُ", "translit": "samāʾ / al-samāʾ", "type": "noun", "category": "Noun (Singular)", "gloss": "Sky, heaven / Langit (tunggal)", "count": 120, "examples": [{"ar": "وَأَنزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَّكُمْ", "ref": "Surah Al-Baqarah 2:22", "en": "And He sent down from the sky (al-samāʾ) rain and brought forth thereby fruits as provision for you."}, {"ar": "أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ", "ref": "Surah Ibrahim 14:24", "en": "A good word is like a good tree whose root is firmly fixed and its branches are high in the sky (fī al-samāʾ)."}]}, {"id": "f2", "arabic": "السَّمَاوَاتُ", "translit": "al-samāwāt", "type": "noun", "category": "Noun (Sound Feminine Plural)", "gloss": "The heavens / Langit-langit (jamak)", "count": 190, "examples": [{"ar": "الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ", "ref": "Surah Al-An'am 6:1", "en": "All praise is due to Allah, who created the heavens (al-samāwāt) and the earth."}, {"ar": "تُسَبِّحُ لَهُ السَّمَاوَاتُ السَّبْعُ وَالْأَرْضُ وَمَن فِيهِنَّ", "ref": "Surah Al-Isra 17:44", "en": "The seven heavens (al-samāwāt al-sabʿ) and the earth and whatever is in them exalt Him."}]}, {"id": "f3", "arabic": "اسْمٌ / بِسْمِ", "translit": "ism / bismi", "type": "noun", "category": "Noun (Singular)", "gloss": "Name / Nama (tunggal)", "count": 22, "examples": [{"ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ", "ref": "Surah Al-Fatihah 1:1", "en": "In the name (bismi) of Allah, the Entirely Merciful, the Especially Merciful."}, {"ar": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ", "ref": "Surah Al-Alaq 96:1", "en": "Recite in the name (bi-smi) of your Lord who created."}]}, {"id": "f4", "arabic": "الْأَسْمَاءُ", "translit": "al-asmāʾ", "type": "noun", "category": "Noun (Broken Plural)", "gloss": "The names / Nama-nama (jamak)", "count": 17, "examples": [{"ar": "وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا", "ref": "Surah Al-Baqarah 2:31", "en": "And He taught Adam the names (al-asmāʾ) — all of them."}, {"ar": "وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا", "ref": "Surah Al-A'raf 7:180", "en": "And to Allah belong the best names (al-asmāʾ al-ḥusnā), so invoke Him by them."}]}, {"id": "f5", "arabic": "سَمِيًّا", "translit": "samiyyā", "type": "noun", "category": "Adjective / Verbal Noun (Faʿīl)", "gloss": "Namesake, equal in name / Yang serupa namanya", "count": 2, "examples": [{"ar": "إِنَّا نُبَشِّرُكَ بِغُلَامٍ اسْمُهُ يَحْيَىٰ لَمْ نَجْعَل لَّهُ مِن قَبْلُ سَمِيًّا", "ref": "Surah Maryam 19:7", "en": "We give you good tidings of a boy whose name will be John; We have not assigned to any before him this name (samiyyā)."}, {"ar": "هَلْ تَعْلَمُ لَهُ سَمِيًّا", "ref": "Surah Maryam 19:65", "en": "Do you know of any similarity / namesake to Him (samiyyā)?"}]}, {"id": "f6", "arabic": "مُسَمًّى / مُسَمَّاةٍ", "translit": "musamman / musammāh", "type": "noun", "category": "Form II Passive Participle", "gloss": "Named, appointed, specified / Yang ditentukan", "count": 21, "examples": [{"ar": "إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ", "ref": "Surah Al-Baqarah 2:282", "en": "When you contract a debt for a specified term (ajalin musamman), write it down."}, {"ar": "وَيُؤَخِّرْكُمْ إِلَىٰ أَجَلٍ مُّسَمًّى", "ref": "Surah Nuh 71:4", "en": "And He will delay you for a specified term (ajalin musamman)."}]}, {"id": "f7", "arabic": "تَسْمِيَةً", "translit": "tasmiyah", "type": "noun", "category": "Form II Verbal Noun / Maṣdar", "gloss": "Naming, designation / Penamaan", "count": 1, "examples": [{"ar": "إِنَّ الَّذِينَ لَا يُؤْمِنُونَ بِالْآخِرَةِ لَيُسَمُّونَ الْمَلَائِكَةَ تَسْمِيَةَ الْأُنثَىٰ", "ref": "Surah An-Najm 53:27", "en": "Indeed, those who do not believe in the Hereafter name the angels female names (tasmiyata al-unthā)."}]}, {"id": "f8", "arabic": "سَمَّى / يُسَمِّي", "translit": "sammā / yusammī", "type": "verb", "category": "Form II Verb (Perfect & Imperfect)", "gloss": "To name, designate, call / Menamakan", "count": 8, "examples": [{"ar": "هُوَ سَمَّاكُمُ الْمُسْلِمِينَ مِن قَبْلُ", "ref": "Surah Al-Hajj 22:78", "en": "He named you (sammākum) 'Muslims' before [in former scriptures]."}, {"ar": "وَإِنِّي سَمَّيْتُهَا مَرْيَمَ", "ref": "Surah Ali 'Imran 3:36", "en": "And I have named her (sammaytuhā) Mary."}]}];
+const tableBody = document.getElementById('tableBody');
+const cardsContainer = document.getElementById('cardsContainer');
+const chipsWrap = document.getElementById('chipsWrap');
+
+function renderAll(filter = 'all') {
+  tableBody.innerHTML = '';
+  cardsContainer.innerHTML = '';
+  chipsWrap.innerHTML = '<span class="chips-label">Quick Jump:</span>';
+  formsData.forEach(item => {
+    if (filter !== 'all' && item.type !== filter) return;
+    const chip = document.createElement('a');
+    chip.href = `#${item.id}`;
+    chip.className = 'chip';
+    chip.innerHTML = `<span class="ar">${item.arabic}</span><span class="cnt">${item.count.toLocaleString()}</span>`;
+    chipsWrap.appendChild(chip);
+
+    const tr = document.createElement('tr');
+    tr.onclick = () => document.getElementById(item.id).scrollIntoView({ behavior: 'smooth' });
+    const badgeClass = item.type === 'noun' ? 'badge-noun' : 'badge-verb';
+    tr.innerHTML = `
+      <td class="ar ar-cell">${item.arabic}</td>
+      <td><strong>${item.translit}</strong></td>
+      <td><span class="badge ${badgeClass}">${item.category}</span></td>
+      <td>${item.gloss}</td>
+      <td class="freq-cell">${item.count.toLocaleString()}</td>
+    `;
+    tableBody.appendChild(tr);
+
+    const card = document.createElement('section');
+    card.className = 'form-card';
+    card.id = item.id;
+    const examplesHtml = item.examples.map(ex => `
+      <div class="example-box">
+        <div class="example-ar ar">${ex.ar}</div>
+        <div>
+          <div class="example-ref">${ex.ref}</div>
+          <div class="example-en">${ex.en}</div>
+        </div>
+      </div>
+    `).join('');
+    card.innerHTML = `
+      <div class="form-card-header">
+        <div class="form-card-title">
+          <span class="ar">${item.arabic}</span>
+          <div class="form-card-meta">
+            <span class="translit">${item.translit} — <span class="badge ${badgeClass}">${item.category}</span></span>
+            <span class="gloss">${item.gloss}</span>
+          </div>
+        </div>
+        <span class="count-pill">${item.count.toLocaleString()} occurrence${item.count > 1 ? 's' : ''}</span>
+      </div>
+      <div class="examples-grid">${examplesHtml}</div>
+    `;
+    cardsContainer.appendChild(card);
+  });
 }
-function toggleTheme() {
-    const html = document.documentElement;
-    const isDark = html.getAttribute('data-theme') === 'dark';
-    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
-    document.getElementById('themeBtn').textContent = isDark ? '🌙 Dark' : '☀️ Light';
-}
-function filterForms(group, btn) {
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+renderAll();
+document.querySelectorAll('.filter-group .btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-group .btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    document.querySelectorAll('[data-group]').forEach(el => {
-        if (group === 'all' || el.getAttribute('data-group') === group) {
-            el.classList.remove('hidden');
-        } else {
-            el.classList.add('hidden');
-        }
-    });
-}
-function scrollToForm(id) {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-}
+    renderAll(btn.dataset.filter);
+  });
+});
+document.getElementById('fontSlider').addEventListener('input', (e) => {
+  const px = e.target.value + 'px';
+  document.getElementById('fontVal').textContent = px;
+  document.documentElement.style.setProperty('--arabic-size', px);
+});
+document.getElementById('themeToggle').addEventListener('click', function() {
+  document.body.classList.toggle('dark');
+  this.textContent = document.body.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+});
 </script>
 </body>
 </html>
