@@ -7,18 +7,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 <header>
   <div class="container header-flex">
     <div class="title-block">
       <h1>Qur'anic WBW &amp; Surah Study Library</h1>
-      <p>Standardized flat library with verified links across Surah pages and WBW root studies</p>
+      <p>Complete flat study library covering Surah Al-Fatihah, Surah Al-Baqarah, Surah Ali 'Imran &amp; 20 WBW roots</p>
     </div>
     <div class="nav-actions">
-      <a href="baqarah-pages.html" class="btn">Al-Baqarah (Pages 2–49)</a>
-      <a href="imran-pages.html" class="btn">Ali 'Imran (Pages 50–76)</a>
+      <a href="surah/surah-fatihah.html" class="btn">Al-Fatihah (1:1–1:7)</a>
+      <a href="surah/baqarah-pages.html" class="btn">Al-Baqarah (Pages 2–49)</a>
+      <a href="surah/imran-pages.html" class="btn">Ali 'Imran (Pages 50–76)</a>
       <a href="vocab-directory.html" class="btn btn-primary">Vocab Directory</a>
       <button type="button" class="btn" id="themeToggle">Dark Mode</button>
     </div>
@@ -26,7 +27,19 @@
 </header>
 <main class="container">
   <section class="surah-hub" aria-label="Surah Study Pages">
-    <a href="baqarah-pages.html" class="surah-card">
+    <a href="surah/surah-fatihah.html" class="surah-card">
+      <div>
+        <div class="surah-card-top">
+          <span class="surah-ar-title ar">سُورَةُ الْفَاتِحَةِ</span>
+          <span class="surah-pill">Page 1 &middot; 7 Ayat</span>
+        </div>
+        <h2>Surah Al-Fatihah — Word-by-Word</h2>
+        <p>All 7 verses (1:1–1:7) with English &amp; Malay word meanings and links to WBW root pages.</p>
+      </div>
+      <div class="surah-cta">Open Surah Al-Fatihah &rarr;</div>
+    </a>
+
+    <a href="surah/baqarah-pages.html" class="surah-card">
       <div>
         <div class="surah-card-top">
           <span class="surah-ar-title ar">سُورَةُ الْبَقَرَةِ</span>
@@ -38,7 +51,7 @@
       <div class="surah-cta">Open Al-Baqarah Pages &rarr;</div>
     </a>
 
-    <a href="imran-pages.html" class="surah-card">
+    <a href="surah/imran-pages.html" class="surah-card">
       <div>
         <div class="surah-card-top">
           <span class="surah-ar-title ar">سُورَةُ آلِ عِمْرَانَ</span>
@@ -53,6 +66,10 @@
 
   <div class="stats-grid">
     <div class="stat-card">
+      <div class="val">1 Surah</div>
+      <div class="lbl">Al-Fatihah (1:1–1:7)</div>
+    </div>
+    <div class="stat-card">
       <div class="val">48 Pages</div>
       <div class="lbl">Al-Baqarah (2–49)</div>
     </div>
@@ -64,12 +81,8 @@
       <div class="val">20 Pages</div>
       <div class="lbl">WBW Root Concordance</div>
     </div>
-    <div class="stat-card">
-      <div class="val">8,316</div>
-      <div class="lbl">Cataloged Occurrences</div>
-    </div>
   </div>
 </main>
-<script src="app.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
