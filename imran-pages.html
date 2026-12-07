@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surah Ali 'Imran (Pages 50–76)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="title-block">
+      <h1>Surah Ali 'Imran <span class="ar" style="font-size:1.95rem; color:var(--accent);">سُورَةُ آلِ عِمْرَانَ</span> (Pages 50–76)</h1>
+      <p>Click any page card below to open Mushaf pages <strong>50–76</strong> (Ayat 3:1–3:200)</p>
+    </div>
+    <div class="nav-actions">
+      <a href="index.html" class="btn">&larr; Library Home</a>
+      <a href="baqarah-pages.html" class="btn">&larr; Al-Baqarah (Pages 2–49)</a>
+      <a href="vocab-directory.html" class="btn btn-primary">Vocab Directory</a>
+      <button type="button" class="btn" id="themeToggle">Dark Mode</button>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <div class="toolbar">
+    <input type="search" id="searchBox" class="search-input" placeholder="Search page number (50–76), ayah, or theme...">
+  </div>
+  <div class="pages-grid" id="pagesGrid"></div>
+</main>
+<script>
+const pagesData = [{"page": 50, "file": "imran-p50.html", "range": "3:1–3:9", "theme": "Alif Lam Mim, Steadfastness of the Qur'an & Prayer for Firmness", "hizb": 25}, {"page": 51, "file": "imran-p51.html", "range": "3:10–3:15", "theme": "Warning to Disbelievers, Battle of Badr & True Treasures", "hizb": 25}, {"page": 52, "file": "imran-p52.html", "range": "3:16–3:22", "theme": "Supplication of the Righteous, Tawhid & Reckoning", "hizb": 26}, {"page": 53, "file": "imran-p53.html", "range": "3:23–3:29", "theme": "People Given a Portion of the Book & Sovereignty of Allah", "hizb": 26}, {"page": 54, "file": "imran-p54.html", "range": "3:30–3:37", "theme": "Following the Messenger, Family of 'Imran & Maryam in the Temple", "hizb": 27}, {"page": 55, "file": "imran-p55.html", "range": "3:38–3:45", "theme": "Zakariyya's Prayer, Glad Tidings of Yahya & Birth of 'Isa", "hizb": 27}, {"page": 56, "file": "imran-p56.html", "range": "3:46–3:52", "theme": "Miracles of 'Isa, Disciples' Support & Divine Plan", "hizb": 28}, {"page": 57, "file": "imran-p57.html", "range": "3:53–3:61", "theme": "Raising of 'Isa, Common Word of Tawhid & Mubahalah", "hizb": 28}, {"page": 58, "file": "imran-p58.html", "range": "3:62–3:70", "theme": "True Narrative of 'Isa, Ibrahim's Pure Monotheism & Debate", "hizb": 29}, {"page": 59, "file": "imran-p59.html", "range": "3:71–3:77", "theme": "Mixing Truth with Falsehood, Trustworthiness & Covenant of Prophets", "hizb": 29}, {"page": 60, "file": "imran-p60.html", "range": "3:78–3:84", "theme": "Being Rabbaniyyun Scholars, Religion of Islam & Belief in All Prophets", "hizb": 30}, {"page": 61, "file": "imran-p61.html", "range": "3:85–3:91", "theme": "Acceptance Only of Islam, Apostasy & Ransom of Earth's Gold", "hizb": 30}, {"page": 62, "file": "imran-p62.html", "range": "3:92–3:100", "theme": "Spending What You Love, First House of Worship (Makkah) & Unity", "hizb": 31}, {"page": 63, "file": "imran-p63.html", "range": "3:101–3:108", "theme": "Holding Fast to Allah's Rope, Brotherhood & Two Faces on Judgment Day", "hizb": 31}, {"page": 64, "file": "imran-p64.html", "range": "3:109–3:115", "theme": "Best Nation Enjoining Good & Forbidding Evil & Upright People of the Book", "hizb": 32}, {"page": 65, "file": "imran-p65.html", "range": "3:116–3:121", "theme": "Wealth Not Availing Against Allah & Inner Secrets of Adversaries", "hizb": 32}, {"page": 66, "file": "imran-p66.html", "range": "3:122–3:132", "theme": "Two Groups Faltering at Uhud, Divine Aid & Obeying Allah and Messenger", "hizb": 33}, {"page": 67, "file": "imran-p67.html", "range": "3:133–3:141", "theme": "Racing to Forgiveness & Paradise, Spending in Ease and Hardship & Trials", "hizb": 33}, {"page": 68, "file": "imran-p68.html", "range": "3:142–3:148", "theme": "Testing Believers in Striving, Steadfastness After Rumors & Du'a of Prophets", "hizb": 34}, {"page": 69, "file": "imran-p69.html", "range": "3:149–3:153", "theme": "Obeying Disbelievers, Lessons of Uhud & Forgetfulness of Self", "hizb": 34}, {"page": 70, "file": "imran-p70.html", "range": "3:154–3:159", "theme": "Tranquility Sent Down, Predestination & Gentle Leadership of the Prophet", "hizb": 35}, {"page": 71, "file": "imran-p71.html", "range": "3:160–3:165", "theme": "Allah's Victory, Duty of Trust & Mercy to Believers After Uhud", "hizb": 35}, {"page": 72, "file": "imran-p72.html", "range": "3:166–3:173", "theme": "Clarifying the Day of Meeting, Martyrs Alive with Lord & Hasbunallah", "hizb": 36}, {"page": 73, "file": "imran-p73.html", "range": "3:174–3:180", "theme": "Returning with Grace, Disbelievers Not Harming Allah & Stinginess", "hizb": 36}, {"page": 74, "file": "imran-p74.html", "range": "3:181–3:186", "theme": "Refuting False Claims, Every Soul Tasting Death & Patience in Harm", "hizb": 37}, {"page": 75, "file": "imran-p75.html", "range": "3:187–3:194", "theme": "Covenant of Scholars, Creation of Heavens and Earth & Answering Du'a", "hizb": 37}, {"page": 76, "file": "imran-p76.html", "range": "3:195–3:200", "theme": "Equal Reward for Deeds, Patience & Endurance (Isbiru wa Sabiru)", "hizb": 38}];
+const grid = document.getElementById("pagesGrid");
+const box = document.getElementById("searchBox");
+function draw() {
+  const q = box.value.trim().toLowerCase();
+  grid.innerHTML = "";
+  pagesData.forEach(p => {
+    const hay = `page ${p.page} ${p.range} ${p.theme} hizb ${p.hizb} ${p.file}`.toLowerCase();
+    if (q && !hay.includes(q)) return;
+    const a = document.createElement("a");
+    a.href = p.file;
+    a.className = "page-card";
+    a.innerHTML = `
+      <div class="page-top">
+        <span class="page-num">Page ${p.page}</span>
+        <span class="range-tag">Ayat ${p.range}</span>
+      </div>
+      <div class="page-body"><p>${p.theme}</p></div>
+      <div class="page-foot"><span>Hizb ${p.hizb}</span><span>Open Page ${p.page} &rarr;</span></div>
+    `;
+    grid.appendChild(a);
+  });
+}
+draw();
+box.addEventListener("input", draw);
+</script>
+<script src="app.js"></script>
+</body>
+</html>

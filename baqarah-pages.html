@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surah Al-Baqarah (Pages 2–49)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="title-block">
+      <h1>Surah Al-Baqarah <span class="ar" style="font-size:1.95rem; color:var(--accent);">سُورَةُ الْبَقَرَةِ</span> (Pages 2–49)</h1>
+      <p>Click any page card below to open Mushaf pages <strong>2–49</strong> (Ayat 2:1–2:286)</p>
+    </div>
+    <div class="nav-actions">
+      <a href="index.html" class="btn">&larr; Library Home</a>
+      <a href="imran-pages.html" class="btn btn-primary">Ali 'Imran (Pages 50–76) &rarr;</a>
+      <a href="vocab-directory.html" class="btn">Vocab Directory</a>
+      <button type="button" class="btn" id="themeToggle">Dark Mode</button>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <div class="toolbar">
+    <input type="search" id="searchBox" class="search-input" placeholder="Search page number (2–49), ayah, or theme...">
+  </div>
+  <div class="pages-grid" id="pagesGrid"></div>
+</main>
+<script>
+const pagesData = [{"page": 2, "file": "baqarah-p02.html", "range": "2:1–2:5", "theme": "The God-Conscious & Qualities of True Believers", "hizb": 1}, {"page": 3, "file": "baqarah-p03.html", "range": "2:6–2:16", "theme": "The Disbelievers & Hypocrites Who Barter Guidance for Error", "hizb": 1}, {"page": 4, "file": "baqarah-p04.html", "range": "2:17–2:24", "theme": "Parables of the Hypocrites & Call to Worship the Creator", "hizb": 2}, {"page": 5, "file": "baqarah-p05.html", "range": "2:25–2:29", "theme": "Glad Tidings for Believers & Parable of the Gnat", "hizb": 2}, {"page": 6, "file": "baqarah-p06.html", "range": "2:30–2:37", "theme": "Creation of Adam, Prostration of Angels & Adam's Repentance", "hizb": 3}, {"page": 7, "file": "baqarah-p07.html", "range": "2:38–2:48", "theme": "Descent to Earth & Reminder of Favors to Children of Israel", "hizb": 3}, {"page": 8, "file": "baqarah-p08.html", "range": "2:49–2:57", "theme": "Deliverance from Pharaoh, Mount Sinai & Manna and Quails", "hizb": 4}, {"page": 9, "file": "baqarah-p09.html", "range": "2:58–2:61", "theme": "Entering the Sacred Town, Twelve Springs & Ingratitude for Food", "hizb": 4}, {"page": 10, "file": "baqarah-p10.html", "range": "2:62–2:69", "theme": "Universal Promise of Faith & Command to Sacrifice a Cow", "hizb": 5}, {"page": 11, "file": "baqarah-p11.html", "range": "2:70–2:76", "theme": "Description of the Cow, Hardened Hearts & Concealing Truth", "hizb": 5}, {"page": 12, "file": "baqarah-p12.html", "range": "2:77–2:83", "theme": "Wishful Thinking, Covenant of Bani Isra'il & Kindness to Parents", "hizb": 6}, {"page": 13, "file": "baqarah-p13.html", "range": "2:84–2:88", "theme": "Breaking the Covenant, Following Desires & Rejection of Messengers", "hizb": 6}, {"page": 14, "file": "baqarah-p14.html", "range": "2:89–2:93", "theme": "Envy Over the Final Revelation & Worship of the Calf", "hizb": 7}, {"page": 15, "file": "baqarah-p15.html", "range": "2:94–2:101", "theme": "Longing for Death, Enmity to Jibril & Casting Behind the Book", "hizb": 7}, {"page": 16, "file": "baqarah-p16.html", "range": "2:102–2:105", "theme": "Magic of Babylon (Harut & Marut) & Etiquette of Speech", "hizb": 8}, {"page": 17, "file": "baqarah-p17.html", "range": "2:106–2:112", "theme": "Abrogation of Verses, Exclusive Claims & True Submission", "hizb": 8}, {"page": 18, "file": "baqarah-p18.html", "range": "2:113–2:119", "theme": "Preventing Mosques, Allah's East and West & Divine Majesty", "hizb": 9}, {"page": 19, "file": "baqarah-p19.html", "range": "2:120–2:126", "theme": "Trials of Ibrahim, Building the Ka'bah & Prayer for Makkah", "hizb": 9}, {"page": 20, "file": "baqarah-p20.html", "range": "2:127–2:134", "theme": "Supplication of Ibrahim & Isma'il & Legacy of Ya'qub", "hizb": 10}, {"page": 21, "file": "baqarah-p21.html", "range": "2:135–2:141", "theme": "Creed of Ibrahim, Equal Belief in Prophets & Past Nations", "hizb": 10}, {"page": 22, "file": "baqarah-p22.html", "range": "2:142–2:145", "theme": "Change of the Qiblah & Making the Ummah a Justly Balanced Nation", "hizb": 11}, {"page": 23, "file": "baqarah-p23.html", "range": "2:146–2:153", "theme": "Recognizing the Truth, Racing to Good & Patience and Prayer", "hizb": 11}, {"page": 24, "file": "baqarah-p24.html", "range": "2:154–2:163", "theme": "Martyrs, Trials of Life, Safa & Marwah & Oneness of Allah", "hizb": 12}, {"page": 25, "file": "baqarah-p25.html", "range": "2:164–2:169", "theme": "Signs in Creation, Blind Following & Lawful Pure Provisions", "hizb": 12}, {"page": 26, "file": "baqarah-p26.html", "range": "2:170–2:176", "theme": "Following Ancestors vs. Revelation & Forbidden Foods", "hizb": 13}, {"page": 27, "file": "baqarah-p27.html", "range": "2:177–2:181", "theme": "Definition of True Righteousness (Al-Birr), Qisas & Bequests", "hizb": 13}, {"page": 28, "file": "baqarah-p28.html", "range": "2:182–2:186", "theme": "Prescription of Fasting (Ramadan) & Nearness of Allah in Du'a", "hizb": 14}, {"page": 29, "file": "baqarah-p29.html", "range": "2:187–2:190", "theme": "Night Rules of Fasting, Prohibiting Bribery & Rules of Defense", "hizb": 14}, {"page": 30, "file": "baqarah-p30.html", "range": "2:191–2:196", "theme": "Sacred Precincts, Spending in Allah's Cause & Hajj/Umrah Rites", "hizb": 15}, {"page": 31, "file": "baqarah-p31.html", "range": "2:197–2:202", "theme": "Months of Hajj, Provision of Taqwa & Prayer for Both Worlds", "hizb": 15}, {"page": 32, "file": "baqarah-p32.html", "range": "2:203–2:210", "theme": "Days of Tashriq, Sincere vs. Hypocritical Speech & Entering Peace", "hizb": 16}, {"page": 33, "file": "baqarah-p33.html", "range": "2:211–2:215", "theme": "Trials of Earlier Nations, Question of Victory & Lawful Spending", "hizb": 16}, {"page": 34, "file": "baqarah-p34.html", "range": "2:216–2:219", "theme": "Striving in Allah's Path, Sacred Months & Intoxicants/Gambling", "hizb": 17}, {"page": 35, "file": "baqarah-p35.html", "range": "2:220–2:224", "theme": "Care for Orphans, Marriage Boundaries & Avoiding Rash Oaths", "hizb": 17}, {"page": 36, "file": "baqarah-p36.html", "range": "2:225–2:230", "theme": "Intentional Oaths, Waiting Period ('Iddah) & Divorce Etiquette", "hizb": 18}, {"page": 37, "file": "baqarah-p37.html", "range": "2:231–2:233", "theme": "Retaining or Releasing with Kindness & Nursing of Infants", "hizb": 18}, {"page": 38, "file": "baqarah-p38.html", "range": "2:234–2:237", "theme": "Waiting Period of Widows, Proposal Etiquette & Bridal Gifts", "hizb": 19}, {"page": 39, "file": "baqarah-p39.html", "range": "2:238–2:245", "theme": "Guarding the Middle Prayer, Provision for Widows & Goodly Loan", "hizb": 19}, {"page": 40, "file": "baqarah-p40.html", "range": "2:246–2:248", "theme": "Appointment of King Talut (Saul) & Sign of the Ark", "hizb": 20}, {"page": 41, "file": "baqarah-p41.html", "range": "2:249–2:252", "theme": "Test at the River & Dawud's Victory Over Jalut (Goliath)", "hizb": 20}, {"page": 42, "file": "baqarah-p42.html", "range": "2:253–2:256", "theme": "Ranks of Messengers, Ayat al-Kursi (2:255) & No Compulsion", "hizb": 21}, {"page": 43, "file": "baqarah-p43.html", "range": "2:257–2:259", "theme": "Allah as Ally of Believers, Ibrahim's Debate & Man of 100 Years", "hizb": 21}, {"page": 44, "file": "baqarah-p44.html", "range": "2:260–2:264", "theme": "Ibrahim & the Four Birds & Parable of Multiplied Charity", "hizb": 22}, {"page": 45, "file": "baqarah-p45.html", "range": "2:265–2:269", "theme": "Parable of the Garden on High Ground & Gift of Wisdom (Hikmah)", "hizb": 22}, {"page": 46, "file": "baqarah-p46.html", "range": "2:270–2:274", "theme": "Open & Secret Charity & Giving to the Restrained Needy", "hizb": 23}, {"page": 47, "file": "baqarah-p47.html", "range": "2:275–2:281", "theme": "Prohibition of Usury (Riba) & Warning of Return to Allah", "hizb": 23}, {"page": 48, "file": "baqarah-p48.html", "range": "2:282", "theme": "Ayat al-Dayn — The Longest Verse on Recording Debts & Witnesses", "hizb": 24}, {"page": 49, "file": "baqarah-p49.html", "range": "2:283–2:286", "theme": "Mortgages in Travel, Accountability & Final Du'a of Al-Baqarah", "hizb": 24}];
+const grid = document.getElementById("pagesGrid");
+const box = document.getElementById("searchBox");
+function draw() {
+  const q = box.value.trim().toLowerCase();
+  grid.innerHTML = "";
+  pagesData.forEach(p => {
+    const hay = `page ${p.page} ${p.range} ${p.theme} hizb ${p.hizb} ${p.file}`.toLowerCase();
+    if (q && !hay.includes(q)) return;
+    const a = document.createElement("a");
+    a.href = p.file;
+    a.className = "page-card";
+    a.innerHTML = `
+      <div class="page-top">
+        <span class="page-num">Page ${p.page}</span>
+        <span class="range-tag">Ayat ${p.range}</span>
+      </div>
+      <div class="page-body"><p>${p.theme}</p></div>
+      <div class="page-foot"><span>Hizb ${p.hizb}</span><span>Open Page ${p.page} &rarr;</span></div>
+    `;
+    grid.appendChild(a);
+  });
+}
+draw();
+box.addEventListener("input", draw);
+</script>
+<script src="app.js"></script>
+</body>
+</html>
