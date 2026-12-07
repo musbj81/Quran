@@ -3,416 +3,145 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Surah Al-Baqarah — Word-by-Word Root Explorer (Linked Library Roots)</title>
+<title>Surah Al-Baqarah (2:1–2:286) — 48 Mushaf Pages Index</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+
   :root {
-    --bg: #fdfaf3;
-    --surface: #ffffff;
-    --surface-alt: #f5efe2;
-    --border: #e2d8c5;
-    --text: #1f2421;
-    --text-muted: #5c635e;
-    --accent: #1b5e43;
-    --accent-soft: #e6f2ec;
-    --gold: #a67c2e;
-    --shadow: 0 2px 12px rgba(31, 36, 33, 0.06);
+    --bg: #fdfaf3; --surface: #ffffff; --surface-alt: #f5efe2; --border: #e2d8c5;
+    --text: #1f2421; --text-muted: #5c635e; --accent: #1b5e43; --accent-soft: #e6f2ec;
+    --gold: #a67c2e; --shadow: 0 2px 12px rgba(31, 36, 33, 0.06);
   }
   body.dark {
-    --bg: #121514;
-    --surface: #1b201e;
-    --surface-alt: #232a27;
-    --border: #2f3834;
-    --text: #eceee9;
-    --text-muted: #9ea6a1;
-    --accent: #4cc392;
-    --accent-soft: #1a3329;
-    --gold: #e0b458;
-    --shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+    --bg: #121514; --surface: #1b201e; --surface-alt: #232a27; --border: #2f3834;
+    --text: #eceee9; --text-muted: #9ea6a1; --accent: #4cc392; --accent-soft: #1a3329;
+    --gold: #e0b458; --shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    transition: background 0.25s, color 0.25s;
-    padding-bottom: 4rem;
-  }
-  .ar {
-    font-family: 'Scheherazade New', serif;
-    direction: rtl;
-    line-height: 2.05;
-  }
-  .container {
-    max-width: 1140px;
-    margin: 0 auto;
-    padding: 0 1.25rem;
-  }
-  header {
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    padding: 2rem 0 1.5rem;
-    box-shadow: var(--shadow);
-  }
-  .header-flex {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1.25rem;
-  }
-  .title-block h1 {
-    font-size: 1.6rem;
-    font-weight: 700;
-    margin-bottom: 0.25rem;
-  }
-  .title-block p {
-    color: var(--text-muted);
-    font-size: 0.94rem;
-  }
-  .nav-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem;
-    align-items: center;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    border: 1px solid var(--border);
-    background: var(--surface-alt);
-    color: var(--text);
-    padding: 0.5rem 0.95rem;
-    border-radius: 10px;
-    font-size: 0.86rem;
-    font-weight: 600;
-    text-decoration: none;
-    cursor: pointer;
-    transition: all 0.15s;
-  }
+  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; transition: background 0.25s, color 0.25s; padding-bottom: 4rem; }
+  .ar { font-family: 'Scheherazade New', serif; direction: rtl; line-height: 2.05; }
+  .container { max-width: 1140px; margin: 0 auto; padding: 0 1.25rem; }
+  header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 2rem 0 1.5rem; box-shadow: var(--shadow); }
+  .header-flex { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.25rem; }
+  .title-block h1 { font-size: 1.55rem; font-weight: 700; margin-bottom: 0.25rem; }
+  .title-block p { color: var(--text-muted); font-size: 0.94rem; }
+  .nav-actions { display: flex; flex-wrap: wrap; gap: 0.55rem; align-items: center; }
+  .btn { display: inline-flex; align-items: center; gap: 0.4rem; border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); padding: 0.48rem 0.9rem; border-radius: 10px; font-size: 0.85rem; font-weight: 600; text-decoration: none; cursor: pointer; transition: all 0.15s; }
   .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
-  .btn-primary {
-    background: var(--accent);
-    color: #ffffff;
-    border-color: var(--accent);
-  }
+  .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
   body.dark .btn-primary { color: #0e1612; }
-  .surah-panel {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 1.5rem;
-    margin: 1.5rem 0;
-    box-shadow: var(--shadow);
-  }
-  .surah-panel-head {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 0.75rem;
-    padding-bottom: 0.9rem;
-    margin-bottom: 1.15rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .surah-panel-head h2 {
-    font-size: 1.2rem;
-    font-weight: 700;
-  }
-  .surah-panel-head span {
-    font-size: 0.84rem;
-    color: var(--text-muted);
-  }
-  .ayah-list {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-  .ayah-row {
-    background: var(--surface-alt);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 1.05rem 1.25rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.65rem;
-  }
-  .ayah-meta-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 0.5rem;
-    flex-wrap: wrap;
-  }
-  .ayah-badge {
-    font-size: 0.78rem;
-    font-weight: 700;
-    color: var(--accent);
-    background: var(--accent-soft);
-    border: 1px solid var(--border);
-    padding: 0.2rem 0.65rem;
-    border-radius: 999px;
-  }
-  .ayah-en {
-    font-size: 0.88rem;
-    color: var(--text-muted);
-  }
-  .ayah-words {
-    display: flex;
-    flex-wrap: wrap;
-    direction: rtl;
-    gap: 0.55rem;
-    align-items: center;
-    padding: 0.25rem 0;
-  }
-  .w-link {
-    display: inline-flex;
-    flex-direction: column;
-    align-items: center;
-    text-decoration: none;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 11px;
-    padding: 0.25rem 0.85rem 0.35rem;
-    color: var(--text);
-    transition: transform 0.13s, border-color 0.15s, background 0.15s;
-  }
-  .w-link:hover {
-    transform: translateY(-2px);
-    border-color: var(--accent);
-    background: var(--accent-soft);
-  }
-  .w-link .w-ar {
-    font-size: 2.15rem;
-    font-weight: 700;
-    color: var(--accent);
-    line-height: 1.65;
-  }
-  .w-link .w-sub {
-    font-family: 'Inter', sans-serif;
-    direction: ltr;
-    font-size: 0.72rem;
-    font-weight: 600;
-    color: var(--text-muted);
-  }
-  .w-particle {
-    display: inline-flex;
-    flex-direction: column;
-    align-items: center;
-    background: transparent;
-    border: 1px dashed var(--border);
-    border-radius: 11px;
-    padding: 0.25rem 0.75rem 0.35rem;
-    color: var(--text-muted);
-  }
-  .w-particle .w-ar {
-    font-size: 2.05rem;
-    font-weight: 700;
-    line-height: 1.65;
-  }
-  .w-particle .w-sub {
-    font-family: 'Inter', sans-serif;
-    direction: ltr;
-    font-size: 0.7rem;
-    font-weight: 500;
-  }
-  .ayah-end {
-    font-size: 1.65rem;
-    color: var(--gold);
-    padding: 0 0.25rem;
-  }
+  .surah-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 1.5rem; margin: 1.5rem 0; box-shadow: var(--shadow); }
+  .surah-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding-bottom: 0.9rem; margin-bottom: 1.15rem; border-bottom: 1px solid var(--border); }
+  .surah-panel-head h2 { font-size: 1.15rem; font-weight: 700; }
+  .surah-panel-head span { font-size: 0.84rem; color: var(--text-muted); }
+  .ayah-list { display: flex; flex-direction: column; gap: 1rem; }
+  .ayah-row { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 14px; padding: 1.05rem 1.25rem; display: flex; flex-direction: column; gap: 0.65rem; }
+  .ayah-meta-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+  .ayah-badge { font-size: 0.78rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--border); padding: 0.2rem 0.65rem; border-radius: 999px; }
+  .ayah-en { font-size: 0.88rem; color: var(--text-muted); }
+  .ayah-words { display: flex; flex-wrap: wrap; direction: rtl; gap: 0.55rem; align-items: center; padding: 0.25rem 0; }
+  .w-link { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-radius: 11px; padding: 0.25rem 0.85rem 0.35rem; color: var(--text); transition: transform 0.13s, border-color 0.15s, background 0.15s; }
+  .w-link:hover { transform: translateY(-2px); border-color: var(--accent); background: var(--accent-soft); }
+  .w-link .w-ar { font-size: 2.15rem; font-weight: 700; color: var(--accent); line-height: 1.65; }
+  .w-link .w-sub { font-family: 'Inter', sans-serif; direction: ltr; font-size: 0.72rem; font-weight: 600; color: var(--text-muted); }
+  .w-particle { display: inline-flex; flex-direction: column; align-items: center; background: transparent; border: 1px dashed var(--border); border-radius: 11px; padding: 0.25rem 0.75rem 0.35rem; color: var(--text-muted); }
+  .w-particle .w-ar { font-size: 2.05rem; font-weight: 700; line-height: 1.65; }
+  .w-particle .w-sub { font-family: 'Inter', sans-serif; direction: ltr; font-size: 0.7rem; font-weight: 500; }
+  .ayah-end { font-size: 1.65rem; color: var(--gold); padding: 0 0.25rem; }
+
+  .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.85rem; margin: 1.5rem 0 1.15rem; }
+  .search-input { flex: 1 1 280px; max-width: 420px; padding: 0.6rem 0.95rem; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.92rem; }
+  .filter-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .filter-pills .btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+  body.dark .filter-pills .btn.active { color: #0e1612; }
+  .pages-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 1rem; }
+  .page-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.15rem 1.25rem; text-decoration: none; color: var(--text); box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between; gap: 0.7rem; transition: transform 0.15s, border-color 0.15s; }
+  .page-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .page-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+  .page-num { font-size: 1.15rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 0.2rem 0.75rem; border-radius: 9px; border: 1px solid var(--border); }
+  .range-tag { font-size: 0.8rem; font-weight: 700; color: var(--gold); background: var(--surface-alt); border: 1px solid var(--border); padding: 0.22rem 0.65rem; border-radius: 999px; }
+  .page-body p { font-size: 0.88rem; color: var(--text-muted); }
+  .page-foot { display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--text-muted); padding-top: 0.6rem; border-top: 1px solid var(--border); }
+  .status-linked { font-weight: 700; color: var(--accent); }
 </style>
 </head>
 <body>
 <header>
   <div class="container header-flex">
     <div class="title-block">
-      <h1>Surah Al-Baqarah <span class="ar" style="font-size:1.95rem; color:var(--accent);">سُورَةُ الْبَقَرَةِ</span> — Word-by-Word Explorer</h1>
-      <p>Opening verses (2:1–2:5) &amp; key verses linked to your <strong>20 existing WBW root study pages</strong></p>
+      <h1>Surah Al-Baqarah <span class="ar" style="font-size:1.95rem; color:var(--accent);">سُورَةُ الْبَقَرَةِ</span> (Ayat 2:1–2:286)</h1>
+      <p>Organized into <strong>48 Mushaf Pages</strong> (Pages 2–49) &middot; Click any page to open its Word-by-Word study view</p>
     </div>
     <div class="nav-actions">
       <a href="index.html" class="btn">&larr; Library Home</a>
-      <a href="surah-fatihah.html" class="btn">&larr; Surah Al-Fatihah</a>
-      <a href="vocab-directory.html" class="btn">📊 Directory &amp; Counts</a>
+      <a href="surah-fatihah.html" class="btn">&larr; Surah Al-Fatihah (Page 1)</a>
+      <a href="vocab-directory.html" class="btn btn-primary">📊 Directory &amp; Counts</a>
       <button type="button" class="btn" id="themeToggle">Dark Mode</button>
     </div>
   </div>
 </header>
 
 <main class="container">
-  <section class="surah-panel">
-    <div class="surah-panel-head">
-      <h2>Opening Passage (2:1–2:5) &amp; Key Library Verses in Surah Al-Baqarah</h2>
-      <span>Solid cards open existing <code>wbw-*.html</code> pages &middot; Dashed cards show roots to add next</span>
+  <div class="toolbar">
+    <input type="search" id="searchBox" class="search-input" placeholder="Search Mushaf page number, ayah (e.g. 2:255), or theme...">
+    <div class="filter-pills">
+      <button type="button" class="btn active" data-filter="all">All 48 Pages</button>
+      <button type="button" class="btn" data-filter="linked">WBW Populated Pages (10)</button>
     </div>
-    <div class="ayah-list" id="ayahList"></div>
-  </section>
+  </div>
+  <div class="pages-grid" id="pagesGrid"></div>
 </main>
 
 <script>
-const baqarahAyat = [
-  {
-    num: "2:1",
-    en: "Alif, Lam, Meem.",
-    words: [
-      { ar: "الم", sub: "حروف مقطعة" }
-    ]
-  },
-  {
-    num: "2:2",
-    en: "This is the Book about which there is no doubt, a guidance for those conscious of Allah —",
-    words: [
-      { ar: "ذَٰلِكَ", sub: "اسم إشارة" },
-      { ar: "الْكِتَابُ", sub: "ك ت ب (next)" },
-      { ar: "لَا", sub: "حرف نفي" },
-      { ar: "رَيْبَ", sub: "ر ي ب (next)" },
-      { ar: "فِيهِ", sub: "حرف جر + ضمير" },
-      { ar: "هُدًى", sub: "ه د ي (316)", href: "wbw-hdy.html" },
-      { ar: "لِّلْمُتَّقِينَ", sub: "و ق ي (next)" }
-    ]
-  },
-  {
-    num: "2:3",
-    en: "Who believe in the unseen, establish prayer, and spend out of what We have provided for them,",
-    words: [
-      { ar: "الَّذِينَ", sub: "اسم موصول" },
-      { ar: "يُؤْمِنُونَ", sub: "أ م ن (next)" },
-      { ar: "بِالْغَيْبِ", sub: "غ ي ب (next)" },
-      { ar: "وَيُقِيمُونَ", sub: "ق و م (660)", href: "wbw-qwm.html" },
-      { ar: "الصَّلَاةَ", sub: "ص ل و (next)" },
-      { ar: "وَمِمَّا", sub: "حرف + اسم" },
-      { ar: "رَزَقْنَاهُمْ", sub: "ر ز ق (next)" },
-      { ar: "يُنفِقُونَ", sub: "ن ف ق (next)" }
-    ]
-  },
-  {
-    num: "2:4",
-    en: "And who believe in what has been revealed to you, [O Muhammad], and what was revealed before you, and of the Hereafter they are certain [in faith].",
-    words: [
-      { ar: "وَالَّذِينَ", sub: "اسم موصول" },
-      { ar: "يُؤْمِنُونَ", sub: "أ م ن (next)" },
-      { ar: "بِمَا", sub: "حرف + اسم" },
-      { ar: "أُنزِلَ", sub: "ن ز ل (next)" },
-      { ar: "إِلَيْكَ", sub: "حرف جر + ضمير" },
-      { ar: "وَمَا", sub: "حرف + اسم" },
-      { ar: "أُنزِلَ", sub: "ن ز ل (next)" },
-      { ar: "مِن", sub: "حرف جر" },
-      { ar: "قَبْلِكَ", sub: "ق ب ل (next)" },
-      { ar: "وَبِالْآخِرَةِ", sub: "أ خ ر (next)" },
-      { ar: "هُمْ", sub: "ضمير" },
-      { ar: "يُوقِنُونَ", sub: "ي ق ن (next)" }
-    ]
-  },
-  {
-    num: "2:5",
-    en: "Those are upon [right] guidance from their Lord, and it is those who are the successful.",
-    words: [
-      { ar: "أُولَٰئِكَ", sub: "اسم إشارة" },
-      { ar: "عَلَىٰ", sub: "حرف جر" },
-      { ar: "هُدًى", sub: "ه د ي (316)", href: "wbw-hdy.html" },
-      { ar: "مِّن", sub: "حرف جر" },
-      { ar: "رَّبِّهِمْ", sub: "ر ب ب (980)", href: "wbw-rbb.html" },
-      { ar: "وَأُولَٰئِكَ", sub: "اسم إشارة" },
-      { ar: "هُمُ", sub: "ضمير" },
-      { ar: "الْمُفْلِحُونَ", sub: "ف ل ح (next)" }
-    ]
-  },
-  {
-    num: "2:16",
-    en: "Those are the ones who have purchased error in exchange for guidance, so their transaction has brought no profit, nor were they guided.",
-    words: [
-      { ar: "أُولَٰئِكَ", sub: "اسم إشارة" },
-      { ar: "الَّذِينَ", sub: "اسم موصول" },
-      { ar: "اشْتَرَوُا", sub: "ش ر ي (next)" },
-      { ar: "الضَّلَالَةَ", sub: "ض ل ل (191)", href: "wbw-dll.html" },
-      { ar: "بِالْهُدَىٰ", sub: "ه د ي (316)", href: "wbw-hdy.html" },
-      { ar: "فَمَا", sub: "حرف نفي" },
-      { ar: "رَبِحَت", sub: "ر ب ح (next)" },
-      { ar: "تِّجَارَتُهُمْ", sub: "ت ج ر (next)" },
-      { ar: "وَمَا", sub: "حرف نفي" },
-      { ar: "كَانُوا", sub: "ك و ن (next)" },
-      { ar: "مُهْتَدِينَ", sub: "ه د ي (316)", href: "wbw-hdy.html" }
-    ]
-  },
-  {
-    num: "2:45",
-    en: "And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive [to Allah].",
-    words: [
-      { ar: "وَاسْتَعِينُوا", sub: "ع و ن (12)", href: "wbw-awn.html" },
-      { ar: "بِالصَّبْرِ", sub: "ص ب ر (103)", href: "wbw-sbr.html" },
-      { ar: "وَالصَّلَاةِ", sub: "ص ل و (next)" },
-      { ar: "وَإِنَّهَا", sub: "حرف + ضمير" },
-      { ar: "لَكَبِيرَةٌ", sub: "ك ب ر (next)" },
-      { ar: "إِلَّا", sub: "أداة استثناء" },
-      { ar: "عَلَى", sub: "حرف جر" },
-      { ar: "الْخَاشِعِينَ", sub: "خ ش ع (next)" }
-    ]
-  },
-  {
-    num: "2:155–157",
-    en: "...And give good tidings to the patient, who say 'Indeed we belong to Allah...' Those are upon whom are blessings from their Lord and mercy, and it is those who are the [rightly] guided.",
-    words: [
-      { ar: "وَبَشِّرِ", sub: "ب ش ر (next)" },
-      { ar: "الصَّابِرِينَ", sub: "ص ب ر (103)", href: "wbw-sbr.html" },
-      { ar: "إِنَّا", sub: "حرف + ضمير" },
-      { ar: "لِلَّهِ", sub: "أ ل ه (2,851)", href: "wbw-alh.html" },
-      { ar: "مِّن", sub: "حرف جر" },
-      { ar: "رَّبِّهِمْ", sub: "ر ب ب (980)", href: "wbw-rbb.html" },
-      { ar: "وَرَحْمَةٌ", sub: "ر ح م (339)", href: "wbw-rhm.html" },
-      { ar: "وَأُولَٰئِكَ", sub: "اسم إشارة" },
-      { ar: "هُمُ", sub: "ضمير" },
-      { ar: "الْمُهْتَدُونَ", sub: "ه د ي (316)", href: "wbw-hdy.html" }
-    ]
-  },
-  {
-    num: "2:255 (Ayat al-Kursi)",
-    en: "Allah — there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. To Him belongs whatever is in the heavens and whatever is on the earth...",
-    words: [
-      { ar: "اللَّهُ", sub: "أ ل ه (2,851)", href: "wbw-alh.html" },
-      { ar: "لَا", sub: "حرف نفي" },
-      { ar: "إِلَٰهَ", sub: "أ ل ه (2,851)", href: "wbw-alh.html" },
-      { ar: "إِلَّا", sub: "أداة استثناء" },
-      { ar: "هُوَ", sub: "ضمير" },
-      { ar: "الْحَيُّ", sub: "ح ي ي (next)" },
-      { ar: "الْقَيُّومُ", sub: "ق و م (660)", href: "wbw-qwm.html" },
-      { ar: "فِي", sub: "حرف جر" },
-      { ar: "السَّمَاوَاتِ", sub: "س م و (381)", href: "wbw-smw.html" },
-      { ar: "وَمَا", sub: "اسم موصول" },
-      { ar: "فِي", sub: "حرف جر" },
-      { ar: "الْأَرْضِ", sub: "أ ر ض (next)" }
-    ]
-  }
-];
+const pagesMeta = [{"page": 2, "file": "baqarah-p02.html", "range": "2:1–2:5", "theme": "The God-Conscious & Qualities of True Believers", "hizb": 1, "linked": true}, {"page": 3, "file": "baqarah-p03.html", "range": "2:6–2:16", "theme": "The Disbelievers & Hypocrites Who Barter Guidance for Error", "hizb": 1, "linked": true}, {"page": 4, "file": "baqarah-p04.html", "range": "2:17–2:24", "theme": "Parables of the Hypocrites & Call to Worship the Creator", "hizb": 2, "linked": true}, {"page": 5, "file": "baqarah-p05.html", "range": "2:25–2:29", "theme": "Glad Tidings for Believers & Parable of the Gnat", "hizb": 2, "linked": true}, {"page": 6, "file": "baqarah-p06.html", "range": "2:30–2:37", "theme": "Creation of Adam, Prostration of Angels & Adam's Repentance", "hizb": 3, "linked": true}, {"page": 7, "file": "baqarah-p07.html", "range": "2:38–2:48", "theme": "Descent to Earth & Reminder of Favors to Children of Israel", "hizb": 3, "linked": true}, {"page": 8, "file": "baqarah-p08.html", "range": "2:49–2:57", "theme": "Deliverance from Pharaoh, Mount Sinai & Manna and Quails", "hizb": 4, "linked": false}, {"page": 9, "file": "baqarah-p09.html", "range": "2:58–2:61", "theme": "Entering the Sacred Town, Twelve Springs & Ingratitude for Food", "hizb": 4, "linked": false}, {"page": 10, "file": "baqarah-p10.html", "range": "2:62–2:69", "theme": "Universal Promise of Faith & Command to Sacrifice a Cow", "hizb": 5, "linked": false}, {"page": 11, "file": "baqarah-p11.html", "range": "2:70–2:76", "theme": "Description of the Cow, Hardened Hearts & Concealing Truth", "hizb": 5, "linked": false}, {"page": 12, "file": "baqarah-p12.html", "range": "2:77–2:83", "theme": "Wishful Thinking, Covenant of Bani Isra'il & Kindness to Parents", "hizb": 6, "linked": false}, {"page": 13, "file": "baqarah-p13.html", "range": "2:84–2:88", "theme": "Breaking the Covenant, Following Desires & Rejection of Messengers", "hizb": 6, "linked": false}, {"page": 14, "file": "baqarah-p14.html", "range": "2:89–2:93", "theme": "Envy Over the Final Revelation & Worship of the Calf", "hizb": 7, "linked": false}, {"page": 15, "file": "baqarah-p15.html", "range": "2:94–2:101", "theme": "Longing for Death, Enmity to Jibril & Casting Behind the Book", "hizb": 7, "linked": false}, {"page": 16, "file": "baqarah-p16.html", "range": "2:102–2:105", "theme": "Magic of Babylon (Harut & Marut) & Etiquette of Speech", "hizb": 8, "linked": false}, {"page": 17, "file": "baqarah-p17.html", "range": "2:106–2:112", "theme": "Abrogation of Verses, Exclusive Claims & True Submission", "hizb": 8, "linked": false}, {"page": 18, "file": "baqarah-p18.html", "range": "2:113–2:119", "theme": "Preventing Mosques, Allah's East and West & Divine Majesty", "hizb": 9, "linked": false}, {"page": 19, "file": "baqarah-p19.html", "range": "2:120–2:126", "theme": "Trials of Ibrahim, Building the Ka'bah & Prayer for Makkah", "hizb": 9, "linked": false}, {"page": 20, "file": "baqarah-p20.html", "range": "2:127–2:134", "theme": "Supplication of Ibrahim & Isma'il & Legacy of Ya'qub", "hizb": 10, "linked": false}, {"page": 21, "file": "baqarah-p21.html", "range": "2:135–2:141", "theme": "Creed of Ibrahim, Equal Belief in Prophets & Past Nations", "hizb": 10, "linked": false}, {"page": 22, "file": "baqarah-p22.html", "range": "2:142–2:145", "theme": "Change of the Qiblah & Making the Ummah a Justly Balanced Nation", "hizb": 11, "linked": false}, {"page": 23, "file": "baqarah-p23.html", "range": "2:146–2:153", "theme": "Recognizing the Truth, Racing to Good & Patience and Prayer", "hizb": 11, "linked": false}, {"page": 24, "file": "baqarah-p24.html", "range": "2:154–2:163", "theme": "Martyrs, Trials of Life, Safa & Marwah & Oneness of Allah", "hizb": 12, "linked": true}, {"page": 25, "file": "baqarah-p25.html", "range": "2:164–2:169", "theme": "Signs in Creation, Blind Following & Lawful Pure Provisions", "hizb": 12, "linked": false}, {"page": 26, "file": "baqarah-p26.html", "range": "2:170–2:176", "theme": "Following Ancestors vs. Revelation & Forbidden Foods", "hizb": 13, "linked": false}, {"page": 27, "file": "baqarah-p27.html", "range": "2:177–2:181", "theme": "Definition of True Righteousness (Al-Birr), Qisas & Bequests", "hizb": 13, "linked": false}, {"page": 28, "file": "baqarah-p28.html", "range": "2:182–2:186", "theme": "Prescription of Fasting (Ramadan) & Nearness of Allah in Du'a", "hizb": 14, "linked": false}, {"page": 29, "file": "baqarah-p29.html", "range": "2:187–2:190", "theme": "Night Rules of Fasting, Prohibiting Bribery & Rules of Defense", "hizb": 14, "linked": false}, {"page": 30, "file": "baqarah-p30.html", "range": "2:191–2:196", "theme": "Sacred Precincts, Spending in Allah's Cause & Hajj/Umrah Rites", "hizb": 15, "linked": false}, {"page": 31, "file": "baqarah-p31.html", "range": "2:197–2:202", "theme": "Months of Hajj, Provision of Taqwa & Prayer for Both Worlds", "hizb": 15, "linked": false}, {"page": 32, "file": "baqarah-p32.html", "range": "2:203–2:210", "theme": "Days of Tashriq, Sincere vs. Hypocritical Speech & Entering Peace", "hizb": 16, "linked": false}, {"page": 33, "file": "baqarah-p33.html", "range": "2:211–2:215", "theme": "Trials of Earlier Nations, Question of Victory & Lawful Spending", "hizb": 16, "linked": false}, {"page": 34, "file": "baqarah-p34.html", "range": "2:216–2:219", "theme": "Striving in Allah's Path, Sacred Months & Intoxicants/Gambling", "hizb": 17, "linked": false}, {"page": 35, "file": "baqarah-p35.html", "range": "2:220–2:224", "theme": "Care for Orphans, Marriage Boundaries & Avoiding Rash Oaths", "hizb": 17, "linked": false}, {"page": 36, "file": "baqarah-p36.html", "range": "2:225–2:230", "theme": "Intentional Oaths, Waiting Period ('Iddah) & Divorce Etiquette", "hizb": 18, "linked": false}, {"page": 37, "file": "baqarah-p37.html", "range": "2:231–2:233", "theme": "Retaining or Releasing with Kindness & Nursing of Infants", "hizb": 18, "linked": false}, {"page": 38, "file": "baqarah-p38.html", "range": "2:234–2:237", "theme": "Waiting Period of Widows, Proposal Etiquette & Bridal Gifts", "hizb": 19, "linked": false}, {"page": 39, "file": "baqarah-p39.html", "range": "2:238–2:245", "theme": "Guarding the Middle Prayer, Provision for Widows & Goodly Loan", "hizb": 19, "linked": false}, {"page": 40, "file": "baqarah-p40.html", "range": "2:246–2:248", "theme": "Appointment of King Talut (Saul) & Sign of the Ark", "hizb": 20, "linked": false}, {"page": 41, "file": "baqarah-p41.html", "range": "2:249–2:252", "theme": "Test at the River & Dawud's Victory Over Jalut (Goliath)", "hizb": 20, "linked": false}, {"page": 42, "file": "baqarah-p42.html", "range": "2:253–2:256", "theme": "Ranks of Messengers, Ayat al-Kursi (2:255) & No Compulsion", "hizb": 21, "linked": true}, {"page": 43, "file": "baqarah-p43.html", "range": "2:257–2:259", "theme": "Allah as Ally of Believers, Ibrahim's Debate & Man of 100 Years", "hizb": 21, "linked": false}, {"page": 44, "file": "baqarah-p44.html", "range": "2:260–2:264", "theme": "Ibrahim & the Four Birds & Parable of Multiplied Charity", "hizb": 22, "linked": false}, {"page": 45, "file": "baqarah-p45.html", "range": "2:265–2:269", "theme": "Parable of the Garden on High Ground & Gift of Wisdom (Hikmah)", "hizb": 22, "linked": false}, {"page": 46, "file": "baqarah-p46.html", "range": "2:270–2:274", "theme": "Open & Secret Charity & Giving to the Restrained Needy", "hizb": 23, "linked": false}, {"page": 47, "file": "baqarah-p47.html", "range": "2:275–2:281", "theme": "Prohibition of Usury (Riba) & Warning of Return to Allah", "hizb": 23, "linked": false}, {"page": 48, "file": "baqarah-p48.html", "range": "2:282", "theme": "Ayat al-Dayn — The Longest Verse on Recording Debts & Witnesses", "hizb": 24, "linked": true}, {"page": 49, "file": "baqarah-p49.html", "range": "2:283–2:286", "theme": "Mortgages in Travel, Accountability & Final Du'a of Al-Baqarah", "hizb": 24, "linked": true}];
+const pagesGrid = document.getElementById("pagesGrid");
+const searchBox = document.getElementById("searchBox");
+let activeFilter = "all";
 
-const ayahList = document.getElementById("ayahList");
-baqarahAyat.forEach(a => {
-  const row = document.createElement("div");
-  row.className = "ayah-row";
-  const wordsHtml = a.words.map(w => {
-    if (w.href) {
-      return `<a href="${w.href}" class="w-link" title="Open ${w.href}"><span class="w-ar ar">${w.ar}</span><span class="w-sub">${w.sub}</span></a>`;
-    }
-    return `<span class="w-particle"><span class="w-ar ar">${w.ar}</span><span class="w-sub">${w.sub}</span></span>`;
-  }).join("");
+function renderPages() {
+  const q = searchBox.value.trim().toLowerCase();
+  pagesGrid.innerHTML = "";
+  pagesMeta.forEach(p => {
+    if (activeFilter === "linked" && !p.linked) return;
+    const hay = `page ${p.page} ${p.range} ${p.theme} hizb ${p.hizb} ${p.file}`.toLowerCase();
+    if (q && !hay.includes(q)) return;
 
-  row.innerHTML = `
-    <div class="ayah-meta-top">
-      <span class="ayah-badge">Surah Al-Baqarah ${a.num}</span>
-      <span class="ayah-en">${a.en}</span>
-    </div>
-    <div class="ayah-words">
-      ${wordsHtml}
-      <span class="ayah-end ar">﴿${a.num.split(" ")[0].split(":")[1]}﴾</span>
-    </div>
-  `;
-  ayahList.appendChild(row);
+    const a = document.createElement("a");
+    a.href = p.file;
+    a.className = "page-card";
+    const statusBadge = p.linked
+      ? '<span class="status-linked">● WBW Linked</span>'
+      : '<span>○ Indexed</span>';
+    a.innerHTML = `
+      <div class="page-top">
+        <span class="page-num">Page ${p.page}</span>
+        <span class="range-tag">Ayat ${p.range}</span>
+      </div>
+      <div class="page-body">
+        <p>${p.theme}</p>
+      </div>
+      <div class="page-foot">
+        ${statusBadge}
+        <span>Hizb ${p.hizb} &middot; ${p.file}</span>
+      </div>
+    `;
+    pagesGrid.appendChild(a);
+  });
+}
+
+renderPages();
+searchBox.addEventListener("input", renderPages);
+document.querySelectorAll(".filter-pills .btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-pills .btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeFilter = btn.dataset.filter;
+    renderPages();
+  });
 });
-
 document.getElementById("themeToggle").addEventListener("click", function() {
   document.body.classList.toggle("dark");
   this.textContent = document.body.classList.contains("dark") ? "Light Mode" : "Dark Mode";
