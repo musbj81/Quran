@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Qur'anic Word-by-Word (WBW) Root Study Library</title>
+<title>Qur'anic Word-by-Word (WBW) Root Study Library — Surah Al-Fatihah (1:1–1:7)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -33,6 +33,7 @@
     --shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     background: var(--bg);
@@ -44,7 +45,7 @@
   .ar {
     font-family: 'Scheherazade New', serif;
     direction: rtl;
-    line-height: 1.8;
+    line-height: 2.05;
   }
   .container {
     max-width: 1140px;
@@ -54,7 +55,7 @@
   header {
     background: var(--surface);
     border-bottom: 1px solid var(--border);
-    padding: 2.25rem 0 1.75rem;
+    padding: 2rem 0 1.5rem;
     box-shadow: var(--shadow);
   }
   .header-flex {
@@ -65,18 +66,18 @@
     gap: 1.25rem;
   }
   .title-block h1 {
-    font-size: 1.65rem;
+    font-size: 1.6rem;
     font-weight: 700;
-    margin-bottom: 0.3rem;
+    margin-bottom: 0.25rem;
   }
   .title-block p {
     color: var(--text-muted);
-    font-size: 0.95rem;
+    font-size: 0.94rem;
   }
   .nav-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.65rem;
+    gap: 0.6rem;
     align-items: center;
   }
   .btn {
@@ -86,9 +87,9 @@
     border: 1px solid var(--border);
     background: var(--surface-alt);
     color: var(--text);
-    padding: 0.55rem 1rem;
+    padding: 0.5rem 0.95rem;
     border-radius: 10px;
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     font-weight: 600;
     text-decoration: none;
     cursor: pointer;
@@ -101,27 +102,154 @@
     border-color: var(--accent);
   }
   body.dark .btn-primary { color: #0e1612; }
+
+  /* Interactive Ayah-by-Ayah Explorer */
+  .surah-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    box-shadow: var(--shadow);
+  }
+  .surah-panel-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 0.9rem;
+    margin-bottom: 1.15rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .surah-panel-head h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+  }
+  .surah-panel-head span {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+  .ayah-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .ayah-row {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.05rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+  .ayah-meta-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .ayah-badge {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+  }
+  .ayah-en {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+  .ayah-words {
+    display: flex;
+    flex-wrap: wrap;
+    direction: rtl;
+    gap: 0.55rem;
+    align-items: center;
+    padding: 0.25rem 0;
+  }
+  .w-link {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 0.25rem 0.85rem 0.35rem;
+    color: var(--text);
+    transition: transform 0.13s, border-color 0.15s, background 0.15s;
+  }
+  .w-link:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .w-link .w-ar {
+    font-size: 2.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.65;
+  }
+  .w-link .w-sub {
+    font-family: 'Inter', sans-serif;
+    direction: ltr;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+  .w-particle {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    background: transparent;
+    border: 1px dashed var(--border);
+    border-radius: 11px;
+    padding: 0.25rem 0.75rem 0.35rem;
+    color: var(--text-muted);
+  }
+  .w-particle .w-ar {
+    font-size: 2.05rem;
+    font-weight: 700;
+    line-height: 1.65;
+  }
+  .w-particle .w-sub {
+    font-family: 'Inter', sans-serif;
+    direction: ltr;
+    font-size: 0.7rem;
+    font-weight: 500;
+  }
+  .ayah-end {
+    font-size: 1.65rem;
+    color: var(--gold);
+    padding: 0 0.25rem;
+  }
+
   .stats-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     gap: 1rem;
-    margin: 1.5rem 0;
+    margin: 1.25rem 0;
   }
   .stat-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 14px;
-    padding: 1.1rem 1.35rem;
+    padding: 1rem 1.25rem;
     box-shadow: var(--shadow);
   }
   .stat-card .val {
-    font-size: 1.85rem;
+    font-size: 1.75rem;
     font-weight: 700;
     color: var(--gold);
     line-height: 1.2;
   }
   .stat-card .lbl {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: var(--text-muted);
@@ -134,7 +262,7 @@
     justify-content: space-between;
     align-items: center;
     gap: 0.85rem;
-    margin: 1.5rem 0 1.25rem;
+    margin: 1.5rem 0 1.15rem;
   }
   .search-input {
     flex: 1 1 280px;
@@ -234,7 +362,7 @@
   <div class="container header-flex">
     <div class="title-block">
       <h1>Qur'anic Word-by-Word (WBW) Study Library</h1>
-      <p>Interactive root-word concordance, morphological tables, and representative Qur'anic verses</p>
+      <p>Complete Surah Al-Fatihah (1:1–1:7) interactive root links &amp; thematic concordance</p>
     </div>
     <div class="nav-actions">
       <a href="vocab-directory.html" class="btn btn-primary">📊 Full Vocabulary &amp; Count Directory</a>
@@ -263,10 +391,19 @@
     </div>
   </div>
 
+  <!-- Interactive Word-by-Word Surah Al-Fatihah Explorer -->
+  <section class="surah-panel" aria-label="Surah Al-Fatihah Word-by-Word Links">
+    <div class="surah-panel-head">
+      <h2>Surah Al-Fatihah (1:1–1:7) — Click Any Word to Open Its Root Study Page</h2>
+      <span>Solid cards link directly to <code>wbw-*.html</code> &middot; Dashed cards show non-root particles</span>
+    </div>
+    <div class="ayah-list" id="ayahList"></div>
+  </section>
+
   <div class="toolbar">
     <input type="search" id="searchBox" class="search-input" placeholder="Search Arabic root, transliteration, meaning, or filename...">
     <div class="filter-pills">
-      <button type="button" class="btn active" data-group="all">All (20)</button>
+      <button type="button" class="btn active" data-group="all">All Pages (20)</button>
       <button type="button" class="btn" data-group="fatihah">Surah Al-Fatihah (19)</button>
       <button type="button" class="btn" data-group="thematic">Thematic Roots (1)</button>
     </div>
@@ -276,9 +413,107 @@
 </main>
 
 <script>
+const fatihahAyat = [
+  {
+    num: "1:1",
+    en: "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+    words: [
+      { ar: "بِسْمِ", sub: "س م و (381)", href: "wbw-smw.html" },
+      { ar: "اللَّهِ", sub: "أ ل ه (2,851)", href: "wbw-alh.html" },
+      { ar: "الرَّحْمَٰنِ", sub: "ر ح م (339)", href: "wbw-rhm.html" },
+      { ar: "الرَّحِيمِ", sub: "ر ح م (339)", href: "wbw-rhm.html" }
+    ]
+  },
+  {
+    num: "1:2",
+    en: "[All] praise is [due] to Allah, Lord of the worlds —",
+    words: [
+      { ar: "الْحَمْدُ", sub: "ح م د (68)", href: "wbw-hmd.html" },
+      { ar: "لِلَّهِ", sub: "أ ل ه (2,851)", href: "wbw-alh.html" },
+      { ar: "رَبِّ", sub: "ر ب ب (980)", href: "wbw-rbb.html" },
+      { ar: "الْعَالَمِينَ", sub: "ع ل م (854)", href: "wbw-ilm.html" }
+    ]
+  },
+  {
+    num: "1:3",
+    en: "The Entirely Merciful, the Especially Merciful,",
+    words: [
+      { ar: "الرَّحْمَٰنِ", sub: "ر ح م (339)", href: "wbw-rhm.html" },
+      { ar: "الرَّحِيمِ", sub: "ر ح م (339)", href: "wbw-rhm.html" }
+    ]
+  },
+  {
+    num: "1:4",
+    en: "Sovereign of the Day of Recompense.",
+    words: [
+      { ar: "مَالِكِ", sub: "م ل ك (206)", href: "wbw-mlk.html" },
+      { ar: "يَوْمِ", sub: "ي و م (475)", href: "wbw-ywm.html" },
+      { ar: "الدِّينِ", sub: "د ي ن (101)", href: "wbw-dyn.html" }
+    ]
+  },
+  {
+    num: "1:5",
+    en: "It is You we worship and You we ask for help.",
+    words: [
+      { ar: "إِيَّاكَ", sub: "إِيَّا (24)", href: "wbw_iyya.html" },
+      { ar: "نَعْبُدُ", sub: "ع ب د (275)", href: "wbw-abd.html" },
+      { ar: "وَإِيَّاكَ", sub: "إِيَّا (24)", href: "wbw_iyya.html" },
+      { ar: "نَسْتَعِينُ", sub: "ع و ن (12)", href: "wbw-awn.html" }
+    ]
+  },
+  {
+    num: "1:6",
+    en: "Guide us to the straight path —",
+    words: [
+      { ar: "اهْدِنَا", sub: "ه د ي (316)", href: "wbw-hdy.html" },
+      { ar: "الصِّرَاطَ", sub: "ص ر ط (45)", href: "wbw-srt.html" },
+      { ar: "الْمُسْتَقِيمَ", sub: "ق و م (660)", href: "wbw-qwm.html" }
+    ]
+  },
+  {
+    num: "1:7",
+    en: "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.",
+    words: [
+      { ar: "صِرَاطَ", sub: "ص ر ط (45)", href: "wbw-srt.html" },
+      { ar: "الَّذِينَ", sub: "اسم موصول" },
+      { ar: "أَنْعَمْتَ", sub: "ن ع م (140)", href: "wbw-nam.html" },
+      { ar: "عَلَيْهِمْ", sub: "حرف جر + ضمير" },
+      { ar: "غَيْرِ", sub: "غ ي ر (154)", href: "wbw-ghyr.html" },
+      { ar: "الْمَغْضُوبِ", sub: "غ ض ب (24)", href: "wbw-ghdb.html" },
+      { ar: "عَلَيْهِمْ", sub: "حرف جر + ضمير" },
+      { ar: "وَلَا", sub: "حرف عطف ونفي" },
+      { ar: "الضَّالِّينَ", sub: "ض ل ل (191)", href: "wbw-dll.html" }
+    ]
+  }
+];
+
+const ayahList = document.getElementById("ayahList");
+fatihahAyat.forEach(a => {
+  const row = document.createElement("div");
+  row.className = "ayah-row";
+  const wordsHtml = a.words.map(w => {
+    if (w.href) {
+      return `<a href="${w.href}" class="w-link" title="Open ${w.href}"><span class="w-ar ar">${w.ar}</span><span class="w-sub">${w.sub}</span></a>`;
+    }
+    return `<span class="w-particle"><span class="w-ar ar">${w.ar}</span><span class="w-sub">${w.sub}</span></span>`;
+  }).join("");
+
+  row.innerHTML = `
+    <div class="ayah-meta-top">
+      <span class="ayah-badge">Surah Al-Fatihah ${a.num}</span>
+      <span class="ayah-en">${a.en}</span>
+    </div>
+    <div class="ayah-words">
+      ${wordsHtml}
+      <span class="ayah-end ar">﴿${a.num.split(":")[1]}﴾</span>
+    </div>
+  `;
+  ayahList.appendChild(row);
+});
+
 const vocabData = [
   { file: "wbw-smw.html", root: "س م و", translit: "s-m-w", sample: "بِسْمِ / السَّمَاوَاتِ", meaning: "Name, highness, elevation, heavens", count: 381, ayah: "Al-Fatihah 1:1", group: "fatihah" },
-  { file: "wbw-alh.html", root: "أ ل ه", translit: "ʾ-l-h", sample: "اللَّهِ / إِلَٰه", meaning: "Deity, worship, Allah (Divine Name)", count: 2851, ayah: "Al-Fatihah 1:1", group: "fatihah" },
+  { file: "wbw-alh.html", root: "أ ل ه", translit: "ʾ-l-h", sample: "اللَّهِ / إِلَٰه", meaning: "Deity, worship, Allah (Divine Name)", count: 2851, ayah: "Al-Fatihah 1:1–1:2", group: "fatihah" },
   { file: "wbw-rhm.html", root: "ر ح م", translit: "r-ḥ-m", sample: "الرَّحْمَٰنِ الرَّحِيمِ", meaning: "Mercy, womb-like compassion, grace", count: 339, ayah: "Al-Fatihah 1:1, 1:3", group: "fatihah" },
   { file: "wbw-hmd.html", root: "ح م د", translit: "ḥ-m-d", sample: "الْحَمْدُ", meaning: "Praise, gratitude, commendation", count: 68, ayah: "Al-Fatihah 1:2", group: "fatihah" },
   { file: "wbw-rbb.html", root: "ر ب ب", translit: "r-b-b", sample: "رَبِّ", meaning: "Lord, Master, Nurturer, Sustainer", count: 980, ayah: "Al-Fatihah 1:2", group: "fatihah" },
@@ -286,11 +521,11 @@ const vocabData = [
   { file: "wbw-mlk.html", root: "م ل ك", translit: "m-l-k", sample: "مَالِكِ", meaning: "Sovereignty, master, king, dominion", count: 206, ayah: "Al-Fatihah 1:4", group: "fatihah" },
   { file: "wbw-ywm.html", root: "ي و م", translit: "y-w-m", sample: "يَوْمِ", meaning: "Day, time, period, era", count: 475, ayah: "Al-Fatihah 1:4", group: "fatihah" },
   { file: "wbw-dyn.html", root: "د ي ن", translit: "d-y-n", sample: "الدِّينِ", meaning: "Recompense, judgment, religion, debt", count: 101, ayah: "Al-Fatihah 1:4", group: "fatihah" },
-  { file: "wbw_iyya.html", root: "إِيَّا (ضمير)", translit: "iyyā", sample: "إِيَّاكَ", meaning: "Detached accusative pronoun (You alone)", count: 24, ayah: "Al-Fatihah 1:5", group: "fatihah" },
+  { file: "wbw_iyya.html", root: "إِيَّا (ضمير)", translit: "iyyā", sample: "إِيَّاكَ / وَإِيَّاكَ", meaning: "Detached accusative pronoun (You alone)", count: 24, ayah: "Al-Fatihah 1:5", group: "fatihah" },
   { file: "wbw-abd.html", root: "ع ب د", translit: "ʿ-b-d", sample: "نَعْبُدُ", meaning: "Worship, servitude, devotion, servant", count: 275, ayah: "Al-Fatihah 1:5", group: "fatihah" },
   { file: "wbw-awn.html", root: "ع و ن", translit: "ʿ-w-n", sample: "نَسْتَعِينُ", meaning: "Help, aid, seeking assistance", count: 12, ayah: "Al-Fatihah 1:5", group: "fatihah" },
   { file: "wbw-hdy.html", root: "ه د ي", translit: "h-d-y", sample: "اهْدِنَا", meaning: "Guidance, direction, gift", count: 316, ayah: "Al-Fatihah 1:6", group: "fatihah" },
-  { file: "wbw-srt.html", root: "ص ر ط", translit: "ṣ-r-ṭ", sample: "الصِّرَاطَ", meaning: "Straight, clear, broad path", count: 45, ayah: "Al-Fatihah 1:6–7", group: "fatihah" },
+  { file: "wbw-srt.html", root: "ص ر ط", translit: "ṣ-r-ṭ", sample: "الصِّرَاطَ / صِرَاطَ", meaning: "Straight, clear, broad path", count: 45, ayah: "Al-Fatihah 1:6–1:7", group: "fatihah" },
   { file: "wbw-qwm.html", root: "ق و م", translit: "q-w-m", sample: "الْمُسْتَقِيمَ", meaning: "Standing upright, straightness, people", count: 660, ayah: "Al-Fatihah 1:6", group: "fatihah" },
   { file: "wbw-nam.html", root: "ن ع م", translit: "n-ʿ-m", sample: "أَنْعَمْتَ", meaning: "Favor, blessing, grace, comfort", count: 140, ayah: "Al-Fatihah 1:7", group: "fatihah" },
   { file: "wbw-ghyr.html", root: "غ ي ر", translit: "gh-y-r", sample: "غَيْرِ", meaning: "Other than, without, change", count: 154, ayah: "Al-Fatihah 1:7", group: "fatihah" },
