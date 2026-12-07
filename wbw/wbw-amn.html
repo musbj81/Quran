@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: أ م ن — A-M-N</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Page 2 (Al-Baqarah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">أ م ن</span> — A-M-N</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Faith, belief, security, safety, trustworthiness</p>
+    <span class="stats-pill">879 Qur'anic Occurrences across 13 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (13)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (10)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (3)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-1')" dir="rtl" lang="ar"><span>إِيمَانٌ</span><span class="chip-count" dir="ltr">(45)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-2')" dir="rtl" lang="ar"><span>أَمَانٌ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-3')" dir="rtl" lang="ar"><span>أَمَانَةٌ</span><span class="chip-count" dir="ltr">(5)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-4')" dir="rtl" lang="ar"><span>أَمَانَاتٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-5')" dir="rtl" lang="ar"><span>آمِنٌ</span><span class="chip-count" dir="ltr">(16)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-6')" dir="rtl" lang="ar"><span>آمِنُونَ</span><span class="chip-count" dir="ltr">(7)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-7')" dir="rtl" lang="ar"><span>آمِنِينَ</span><span class="chip-count" dir="ltr">(6)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-8')" dir="rtl" lang="ar"><span>مُؤْمِنٌ</span><span class="chip-count" dir="ltr">(25)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-9')" dir="rtl" lang="ar"><span>مُؤْمِنُونَ</span><span class="chip-count" dir="ltr">(92)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('amn-10')" dir="rtl" lang="ar"><span>مُؤْمِنِينَ</span><span class="chip-count" dir="ltr">(122)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('amn-11')" dir="rtl" lang="ar"><span>أَمِنَ</span><span class="chip-count" dir="ltr">(20)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('amn-12')" dir="rtl" lang="ar"><span>آمَنَ</span><span class="chip-count" dir="ltr">(537)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('amn-13')" dir="rtl" lang="ar"><span>أَمَّنَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('amn-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">إِيمَانٌ</td>
+          <td class="translit-col">īmān</td>
+          <td><span class="cat-badge">Verbal Noun / Maṣdar Form IV</span></td>
+          <td>Faith, belief</td>
+          <td class="count-col">45</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('amn-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَمَانٌ</td>
+          <td class="translit-col">amān</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+          <td>Security, safety</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('amn-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَمَانَةٌ</td>
+          <td class="translit-col">amānah</td>
+          <td><span class="cat-badge">Noun (Singular)</span></td>
+          <td>Trust, stewardship</td>
+          <td class="count-col">5</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('amn-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَمَانَاتٌ</td>
+          <td class="translit-col">amānāt</td>
+          <td><span class="cat-badge">Noun (Sound Feminine Plural)</span></td>
+          <td>Trusts, obligations</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('amn-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">آمِنٌ</td>
+          <td class="translit-col">āmin</td>
+          <td><span class="cat-badge">Active Participle Form I (Singular)</span></td>
+          <td>Safe, secure, tranquil</td>
+          <td class="count-col">16</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('amn-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">آمِنُونَ</td>
+          <td class="translit-col">āminūn</td>
+          <td><span class="cat-badge">Active Participle Form I (Nominative Plural)</span></td>
+          <td>Safe, secure ones</td>
+          <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('amn-7')">
+          <td class="num-col">7</td>
+          <td class="ar-cell" dir="rtl" lang="ar">آمِنِينَ</td>
+          <td class="translit-col">āminīn</td>
+          <td><span class="cat-badge">Active Participle Form I (Oblique Plural)</span></td>
+          <td>Safe, secure ones</td>
+          <td class="count-col">6</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('amn-8')">
+          <td class="num-col">8</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُؤْمِنٌ</td>
+          <td class="translit-col">muʾmin</td>
+          <td><span class="cat-badge">Active Participle Form IV (Singular)</span></td>
+          <td>Believer</td>
+          <td class="count-col">25</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('amn-9')">
+          <td class="num-col">9</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُؤْمِنُونَ</td>
+          <td class="translit-col">muʾminūn</td>
+          <td><span class="cat-badge">Active Participle Form IV (Nominative Plural)</span></td>
+          <td>Believers</td>
+          <td class="count-col">92</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('amn-10')">
+          <td class="num-col">10</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُؤْمِنِينَ</td>
+          <td class="translit-col">muʾminīn</td>
+          <td><span class="cat-badge">Active Participle Form IV (Oblique Plural)</span></td>
+          <td>Believers</td>
+          <td class="count-col">122</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('amn-11')">
+          <td class="num-col">11</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَمِنَ</td>
+          <td class="translit-col">amina</td>
+          <td><span class="cat-badge">Form I Verb (فَعِلَ)</span></td>
+          <td>To feel safe, be secure, trust</td>
+          <td class="count-col">20</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('amn-12')">
+          <td class="num-col">12</td>
+          <td class="ar-cell" dir="rtl" lang="ar">آمَنَ</td>
+          <td class="translit-col">āmana</td>
+          <td><span class="cat-badge">Form IV Verb (أَفْعَلَ)</span></td>
+          <td>To believe, have faith</td>
+          <td class="count-col">537</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('amn-13')">
+          <td class="num-col">13</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَمَّنَ</td>
+          <td class="translit-col">ammana</td>
+          <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+          <td>To grant security, calm fear</td>
+          <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">879</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="amn-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">إِيمَانٌ</span>
+          <span class="form-translit">īmān</span>
+          <span class="cat-badge">Verbal Noun / Maṣdar Form IV</span>
+        </div>
+        <div class="form-occ-badge">45 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Faith, belief</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَن يَتَبَدَّلِ ٱلْكُفْرَ <span class="hl">بِٱلْإِيمَـٰنِ</span> فَقَدْ ضَلَّ سَوَآءَ ٱلسَّبِيلِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:108</span></div>
+          <p class="verse-en">And whoever exchanges faith for disbelief has certainly strayed from the soundness of the way.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَلَمَّا جَآءَهُم مَّا عَرَفُوا۟ كَفَرُوا۟ بِهِۦ ۚ فَلَعْنَةُ ٱللَّهِ عَلَى ٱلْكَـٰفِرِينَ ... بِئْسَمَا ٱشْتَرَوْا۟ بِهِۦٓ أَنفُسَهُمْ أَن يَكْفُرُوا۟ بِمَآ أَنزَلَ ٱللَّهُ بَغْيًا أَن يُنَزِّلَ ٱللَّهُ مِن فَضْلِهِۦ عَلَىٰ مَن يَشَآءُ مِنْ عِبَادِهِۦ ۖ فَبَآءُو بِغَضَبٍ عَلَىٰ غَضَبٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:89–90</span></div>
+          <p class="verse-en">And when there came to them that which they recognized, they disbelieved in it; so the curse of Allah is upon the disbelievers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَمَانٌ</span>
+          <span class="form-translit">amān</span>
+          <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Security, safety</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ثُمَّ أَنزَلَ عَلَيْكُم مِّنۢ بَعْدِ ٱلْغَمِّ <span class="hl">أَمَنَةً</span> نُّعَاسًا يَغْشَىٰ طَآئِفَةً مِّنكُمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:154</span></div>
+          <p class="verse-en">Then after distress He sent down upon you security [in the form of] drowsiness overcoming a faction of you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَمَانَةٌ</span>
+          <span class="form-translit">amānah</span>
+          <span class="cat-badge">Noun (Singular)</span>
+        </div>
+        <div class="form-occ-badge">5 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Trust, stewardship</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّا عَرَضْنَا <span class="hl">ٱلْأَمَانَةَ</span> عَلَى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱلْجِبَالِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aḥzāb 33:72</span></div>
+          <p class="verse-en">Indeed, We offered the Trust to the heavens and the earth and the mountains.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَمَانَاتٌ</span>
+          <span class="form-translit">amānāt</span>
+          <span class="cat-badge">Noun (Sound Feminine Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Trusts, obligations</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ <span class="hl">ٱلْأَمَـٰنَـٰتِ</span> إِلَىٰٓ أَهْلِهَا</p>
+          <div class="verse-meta"><span class="verse-ref">An-Nisāʾ 4:58</span></div>
+          <p class="verse-en">Indeed, Allah commands you to render trusts to whom they are due.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-5" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">آمِنٌ</span>
+          <span class="form-translit">āmin</span>
+          <span class="cat-badge">Active Participle Form I (Singular)</span>
+        </div>
+        <div class="form-occ-badge">16 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Safe, secure, tranquil</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةً لِّلنَّاسِ <span class="hl">وَأَمْنًا</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:125</span></div>
+          <p class="verse-en">And [mention] when We made the House a place of return for the people and [a place of] security.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-6" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">آمِنُونَ</span>
+          <span class="form-translit">āminūn</span>
+          <span class="cat-badge">Active Participle Form I (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">7 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Safe, secure ones</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">أَفَأَمِنَ أَهْلُ ٱلْقُرَىٰٓ أَن يَأْتِيَهُم بَأْسُنَا بَيَاتًا وَهُمْ نَآئِمُونَ ... وَهُمْ <span class="hl">ءَامِنُونَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aʿrāf 7:97–98</span></div>
+          <p class="verse-en">Then did the people of the cities feel secure that Our punishment would not come to them at night while they were asleep?</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-7" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">آمِنِينَ</span>
+          <span class="form-translit">āminīn</span>
+          <span class="cat-badge">Active Participle Form I (Oblique Plural)</span>
+        </div>
+        <div class="form-occ-badge">6 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Safe, secure ones</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">لَتَدْخُلُنَّ ٱلْمَسْجِدَ ٱلْحَرَامَ إِن شَآءَ ٱللَّهُ <span class="hl">ءَامِنِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Fatḥ 48:27</span></div>
+          <p class="verse-en">You will surely enter al-Masjid al-Haram, if Allah wills, in safety.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-8" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُؤْمِنٌ</span>
+          <span class="form-translit">muʾmin</span>
+          <span class="cat-badge">Active Participle Form IV (Singular)</span>
+        </div>
+        <div class="form-occ-badge">25 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Believer</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَا كَانَ <span class="hl">لِمُؤْمِنٍ</span> أَن يَقْتُلَ مُؤْمِنًا إِلَّا خَطَـًٔا</p>
+          <div class="verse-meta"><span class="verse-ref">An-Nisāʾ 4:92</span></div>
+          <p class="verse-en">And it is not for a believer to kill a believer except by mistake.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-9" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُؤْمِنُونَ</span>
+          <span class="form-translit">muʾminūn</span>
+          <span class="cat-badge">Active Participle Form IV (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">92 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Believers</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">قَدْ أَفْلَحَ <span class="hl">ٱلْمُؤْمِنُونَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Muʾminūn 23:1</span></div>
+          <p class="verse-en">Certainly will the believers have succeeded.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-10" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُؤْمِنِينَ</span>
+          <span class="form-translit">muʾminīn</span>
+          <span class="cat-badge">Active Participle Form IV (Oblique Plural)</span>
+        </div>
+        <div class="form-occ-badge">122 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Believers</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَبَشِّرِ <span class="hl">ٱلْمُؤْمِنِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:223</span></div>
+          <p class="verse-en">And give good tidings to the believers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-11" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَمِنَ</span>
+          <span class="form-translit">amina</span>
+          <span class="cat-badge">Form I Verb (فَعِلَ)</span>
+        </div>
+        <div class="form-occ-badge">20 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To feel safe, be secure, trust</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَلْيَعْبُدُوا۟ رَبَّ هَـٰذَا ٱلْبَيْتِ ۝ ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ <span class="hl">وَءَامَنَهُم</span> مِّنْ خَوْفٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Quraysh 106:3–4</span></div>
+          <p class="verse-en">Let them worship the Lord of this House, who has fed them, [saving them] from hunger and made them safe, [saving them] from fear.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-12" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">آمَنَ</span>
+          <span class="form-translit">āmana</span>
+          <span class="cat-badge">Form IV Verb (أَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">537 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To believe, have faith</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ٱلَّذِينَ <span class="hl">يُؤْمِنُونَ</span> بِٱلْغَيْبِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:3</span></div>
+          <p class="verse-en">Who believe in the unseen.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلَّذِينَ <span class="hl">ءَامَنُوا۟</span> ٱدْخُلُوا۟ فِى ٱلسِّلْمِ كَآفَّةً</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:208</span></div>
+          <p class="verse-en">O you who have believed, enter into Islam completely [and perfectly].</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="amn-13" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَمَّنَ</span>
+          <span class="form-translit">ammana</span>
+          <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To grant security, calm fear</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">أَمَّن يُجِيبُ ٱلْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ ٱلسُّوءَ</p>
+          <div class="verse-meta"><span class="verse-ref">An-Naml 27:62</span></div>
+          <p class="verse-en">Is He [not best] who responds to the desperate one when he calls upon Him and removes [their] evil?</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

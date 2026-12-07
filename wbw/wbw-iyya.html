@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: إ ي ي ا — Iyyā (Detached Object Pronoun)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah 1:5)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">إ ي ي ا</span> — Iyyā (Detached Object Pronoun)</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Detached accusative object particle / pronoun stem expressing exclusivity ('You alone', 'Him alone')</p>
+    <span class="stats-pill">24 Qur'anic Occurrences across 6 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (6)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (6)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (0)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('iyya-1')" dir="rtl" lang="ar">
+            <span>إِيَّاهُ</span>
+            <span class="chip-count" dir="ltr">(10)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('iyya-2')" dir="rtl" lang="ar">
+            <span>إِيَّاهُمْ</span>
+            <span class="chip-count" dir="ltr">(5)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('iyya-3')" dir="rtl" lang="ar">
+            <span>إِيَّايَ</span>
+            <span class="chip-count" dir="ltr">(3)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('iyya-4')" dir="rtl" lang="ar">
+            <span>إِيَّانَا</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('iyya-5')" dir="rtl" lang="ar">
+            <span>إِيَّاكَ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('iyya-6')" dir="rtl" lang="ar">
+            <span>إِيَّاكُمْ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('iyya-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">إِيَّاهُ</td>
+            <td class="translit-col">iyyāhu</td>
+            <td><span class="cat-badge">Detached Pronoun (3rd Person Masc. Sing.)</span></td>
+            <td>Him alone</td>
+            <td class="count-col">10</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('iyya-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">إِيَّاهُمْ</td>
+            <td class="translit-col">iyyāhum</td>
+            <td><span class="cat-badge">Detached Pronoun (3rd Person Masc. Pl.)</span></td>
+            <td>Them alone</td>
+            <td class="count-col">5</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('iyya-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">إِيَّايَ</td>
+            <td class="translit-col">iyyāya</td>
+            <td><span class="cat-badge">Detached Pronoun (1st Person Sing.)</span></td>
+            <td>Me alone</td>
+            <td class="count-col">3</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('iyya-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">إِيَّانَا</td>
+            <td class="translit-col">iyyānā</td>
+            <td><span class="cat-badge">Detached Pronoun (1st Person Pl.)</span></td>
+            <td>Us alone</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('iyya-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">إِيَّاكَ</td>
+            <td class="translit-col">iyyāka</td>
+            <td><span class="cat-badge">Detached Pronoun (2nd Person Masc. Sing.)</span></td>
+            <td>You alone (singular)</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('iyya-6')">
+            <td class="num-col">6</td>
+            <td class="ar-cell" dir="rtl" lang="ar">إِيَّاكُمْ</td>
+            <td class="translit-col">iyyākum</td>
+            <td><span class="cat-badge">Detached Pronoun (2nd Person Masc. Pl.)</span></td>
+            <td>You alone (plural)</td>
+            <td class="count-col">2</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">24</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="iyya-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">إِيَّاهُ</span>
+                    <span class="form-translit">iyyāhu</span>
+                    <span class="cat-badge">Detached Pronoun (3rd Person Masc. Sing.)</span>
+                </div>
+                <div class="form-occ-badge">10 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Him alone</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ <span class='hl'>إِيَّاهُ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Isrāʾ 17:23</span>
+                </div>
+                <p class="verse-en">And your Lord has decreed that you not worship except Him.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">أَمَرَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ <span class='hl'>إِيَّاهُ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Yūsuf 12:40</span>
+                </div>
+                <p class="verse-en">He has commanded that you not worship except Him.</p>
+            </div>
+            </div>
+        </section>
+        <section id="iyya-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">إِيَّاهُمْ</span>
+                    <span class="form-translit">iyyāhum</span>
+                    <span class="cat-badge">Detached Pronoun (3rd Person Masc. Pl.)</span>
+                </div>
+                <div class="form-occ-badge">5 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Them alone</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">أَهَـٰٓؤُلَآءِ <span class='hl'>إِيَّاكُمْ</span> كَانُوا۟ يَعْبُدُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Sabaʾ 34:40</span>
+                </div>
+                <p class="verse-en">Did these [people] used to worship you?</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">فَقُلْ أَنتُمْ وَءَابَآؤُكُمْ ... بَلْ كَانُوا۟ <span class='hl'>إِيَّاهُمْ</span> يَعْبُدُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Qaṣaṣ 28:63</span>
+                </div>
+                <p class="verse-en">Rather, it was them [their own desires/devils] they used to worship.</p>
+            </div>
+            </div>
+        </section>
+        <section id="iyya-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">إِيَّايَ</span>
+                    <span class="form-translit">iyyāya</span>
+                    <span class="cat-badge">Detached Pronoun (1st Person Sing.)</span>
+                </div>
+                <div class="form-occ-badge">3 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Me alone</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ <span class='hl'>وَإِيَّـٰىَ</span> فَٱرْهَبُونِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:40</span>
+                </div>
+                <p class="verse-en">And fulfill My covenant [upon you] that I will fulfill your covenant [from Me], and fear only Me.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">يَـٰعِبَادِىَ ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ أَرْضِى وَٰسِعَةٌ <span class='hl'>فَإِيَّـٰىَ</span> فَٱعْبُدُونِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-ʿAnkabūt 29:56</span>
+                </div>
+                <p class="verse-en">O My servants who have believed, indeed My earth is spacious, so worship only Me.</p>
+            </div>
+            </div>
+        </section>
+        <section id="iyya-4" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">إِيَّانَا</span>
+                    <span class="form-translit">iyyānā</span>
+                    <span class="cat-badge">Detached Pronoun (1st Person Pl.)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Us alone</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">قَالُوا۟ سُبْحَـٰنَكَ مَا كَانُوا۟ <span class='hl'>إِيَّانَا</span> يَعْبُدُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Sabaʾ 34:41</span>
+                </div>
+                <p class="verse-en">They will say, 'Exalted are You! Not us did they worship.'</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">مَا كُنتُمْ <span class='hl'>إِيَّانَا</span> تَعْبُدُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Yūnus 10:28</span>
+                </div>
+                <p class="verse-en">It was not us that you used to worship.</p>
+            </div>
+            </div>
+        </section>
+        <section id="iyya-5" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">إِيَّاكَ</span>
+                    <span class="form-translit">iyyāka</span>
+                    <span class="cat-badge">Detached Pronoun (2nd Person Masc. Sing.)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> You alone (singular)</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>إِيَّاكَ</span> نَعْبُدُ <span class='hl'>وَإِيَّاكَ</span> نَسْتَعِينُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:5</span>
+                </div>
+                <p class="verse-en">It is You we worship and You we ask for help.</p>
+            </div>
+            </div>
+        </section>
+        <section id="iyya-6" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">إِيَّاكُمْ</span>
+                    <span class="form-translit">iyyākum</span>
+                    <span class="cat-badge">Detached Pronoun (2nd Person Masc. Pl.)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> You alone (plural)</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">نَّحْنُ نَرْزُقُهُمْ <span class='hl'>وَإِيَّاكُمْ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Isrāʾ 17:31</span>
+                </div>
+                <p class="verse-en">We will provide for them and for you.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">نَّحْنُ نَرْزُقُكُمْ <span class='hl'>وَإِيَّاهُمْ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Anʿām 6:151</span>
+                </div>
+                <p class="verse-en">We will provide for you and for them.</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

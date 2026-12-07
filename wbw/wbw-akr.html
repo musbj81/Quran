@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: أ خ ر — A-Kh-R</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Page 2 (Al-Baqarah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">أ خ ر</span> — A-Kh-R</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Last/latter, Hereafter (*al-ākhirah*), other/another, delaying/falling behind</p>
+    <span class="stats-pill">250 Qur'anic Occurrences across 10 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (10)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (7)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (3)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('akr-1')" dir="rtl" lang="ar"><span>آخِرٌ</span><span class="chip-count" dir="ltr">(110)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('akr-2')" dir="rtl" lang="ar"><span>آخِرَةٌ</span><span class="chip-count" dir="ltr">(103)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('akr-3')" dir="rtl" lang="ar"><span>آخِرِينَ</span><span class="chip-count" dir="ltr">(4)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('akr-4')" dir="rtl" lang="ar"><span>آخِرُونَ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('akr-5')" dir="rtl" lang="ar"><span>أُخْرَىٰ</span><span class="chip-count" dir="ltr">(5)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('akr-6')" dir="rtl" lang="ar"><span>أُخَرُ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('akr-7')" dir="rtl" lang="ar"><span>مُسْتَأْخِرِينَ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('akr-8')" dir="rtl" lang="ar"><span>أَخَّرَ</span><span class="chip-count" dir="ltr">(14)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('akr-9')" dir="rtl" lang="ar"><span>تَأَخَّرَ</span><span class="chip-count" dir="ltr">(4)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('akr-10')" dir="rtl" lang="ar"><span>ٱسْتَأْخَرَ</span><span class="chip-count" dir="ltr">(4)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('akr-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">آخِرٌ</td>
+          <td class="translit-col">ākhir</td>
+          <td><span class="cat-badge">Noun / Participle (Singular)</span></td>
+          <td>Last, latter, end, other (e.g., Last Day)</td>
+          <td class="count-col">110</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('akr-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">آخِرَةٌ</td>
+          <td class="translit-col">ākhirah</td>
+          <td><span class="cat-badge">Noun / Adjective (Feminine Singular)</span></td>
+          <td>The Hereafter, final abode</td>
+          <td class="count-col">103</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('akr-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">آخِرِينَ</td>
+          <td class="translit-col">ākhirīn</td>
+          <td><span class="cat-badge">Active Participle / Noun (Oblique Plural)</span></td>
+          <td>Later ones, those who come after</td>
+          <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('akr-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">آخِرُونَ</td>
+          <td class="translit-col">ākhirūn</td>
+          <td><span class="cat-badge">Active Participle / Noun (Nominative Plural)</span></td>
+          <td>Others, later generations</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('akr-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أُخْرَىٰ</td>
+          <td class="translit-col">ukhrā</td>
+          <td><span class="cat-badge">Adjective / Noun (Feminine Singular)</span></td>
+          <td>Another, other, subsequent</td>
+          <td class="count-col">5</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('akr-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أُخَرُ</td>
+          <td class="translit-col">ukhar</td>
+          <td><span class="cat-badge">Adjective / Noun (Broken Plural)</span></td>
+          <td>Others, other days/matters</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('akr-7')">
+          <td class="num-col">7</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُسْتَأْخِرِينَ</td>
+          <td class="translit-col">mustaʾkhirīn</td>
+          <td><span class="cat-badge">Active Participle Form X (Oblique Plural)</span></td>
+          <td>Those who lag behind / remain later</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('akr-8')">
+          <td class="num-col">8</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَخَّرَ</td>
+          <td class="translit-col">akhkhara</td>
+          <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+          <td>To delay, defer, postpone</td>
+          <td class="count-col">14</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('akr-9')">
+          <td class="num-col">9</td>
+          <td class="ar-cell" dir="rtl" lang="ar">تَأَخَّرَ</td>
+          <td class="translit-col">taʾakhkhara</td>
+          <td><span class="cat-badge">Form V Verb (تَفَعَّلَ)</span></td>
+          <td>To be delayed, fall behind, tarry</td>
+          <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('akr-10')">
+          <td class="num-col">10</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ٱسْتَأْخَرَ</td>
+          <td class="translit-col">istaʾkhara</td>
+          <td><span class="cat-badge">Form X Verb (ٱسْتَفْعَلَ)</span></td>
+          <td>To lag behind / be put later</td>
+          <td class="count-col">4</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">250</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="akr-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">آخِرٌ</span>
+          <span class="form-translit">ākhir</span>
+          <span class="cat-badge">Noun / Participle (Singular)</span>
+        </div>
+        <div class="form-occ-badge">110 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Last, latter, end, other (e.g., Last Day)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَبِٱلْيَوْمِ <span class="hl">ٱلْـَٔاخِرِ</span> وَمَا هُم بِمُؤْمِنِينَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:8</span></div>
+          <p class="verse-en">And in the Last Day, but they are not believers.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">هُوَ ٱلْأَوَّلُ <span class="hl">وَٱلْـَٔاخِرُ</span> وَٱلظَّـٰهِرُ وَٱلْبَاطِنُ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ḥadīd 57:3</span></div>
+          <p class="verse-en">He is the First and the Last, the Ascendant and the Intimate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">آخِرَةٌ</span>
+          <span class="form-translit">ākhirah</span>
+          <span class="cat-badge">Noun / Adjective (Feminine Singular)</span>
+        </div>
+        <div class="form-occ-badge">103 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> The Hereafter, final abode</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:4</span></div>
+          <p class="verse-en">And of the Hereafter they are certain [in faith].</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَلْـَٔاخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلْأُولَىٰ</p>
+          <div class="verse-meta"><span class="verse-ref">Aḍ-Ḍuḥā 93:4</span></div>
+          <p class="verse-en">And the Hereafter is better for you than the first [life].</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">آخِرِينَ</span>
+          <span class="form-translit">ākhirīn</span>
+          <span class="cat-badge">Active Participle / Noun (Oblique Plural)</span>
+        </div>
+        <div class="form-occ-badge">4 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Later ones, those who come after</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى <span class="hl">ٱلْـَٔاخِرِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Ash-Shuʿarāʾ 26:84</span></div>
+          <p class="verse-en">And grant me a reputation of honor among later generations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">آخِرُونَ</span>
+          <span class="form-translit">ākhirūn</span>
+          <span class="cat-badge">Active Participle / Noun (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Others, later generations</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَءَاخَرُونَ مُرْجَوْنَ لِأَمْرِ ٱللَّهِ</p>
+          <div class="verse-meta"><span class="verse-ref">At-Tawbah 9:106</span></div>
+          <p class="verse-en">And [there are] others deferred until the command of Allah.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-5" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أُخْرَىٰ</span>
+          <span class="form-translit">ukhrā</span>
+          <span class="cat-badge">Adjective / Noun (Feminine Singular)</span>
+        </div>
+        <div class="form-occ-badge">5 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Another, other, subsequent</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَعِدَّةٌ مِّنْ أَيَّامٍ <span class="hl">أُخَرَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:184</span></div>
+          <p class="verse-en">Then a number of other days.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-6" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أُخَرُ</span>
+          <span class="form-translit">ukhar</span>
+          <span class="cat-badge">Adjective / Noun (Broken Plural)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Others, other days / matters</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَأُخَرُ لَا تَعْلَمُونَهُمُ ٱللَّهُ يَعْلَمُهُمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anfāl 8:60</span></div>
+          <p class="verse-en">And others whom you do not know [whom] Allah knows.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-7" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُسْتَأْخِرِينَ</span>
+          <span class="form-translit">mustaʾkhirīn</span>
+          <span class="cat-badge">Active Participle Form X (Oblique Plural)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Those who lag behind / remain later</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَقَدْ عَلِمْنَا ٱلْمُسْتَقْدِمِينَ مِنكُمْ وَلَقَدْ عَلِمْنَا <span class="hl">ٱلْمُسْتَأْخِرِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ḥijr 15:24</span></div>
+          <p class="verse-en">And We have already known those among you who went ahead and We have already known those who remain behind.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-8" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَخَّرَ</span>
+          <span class="form-translit">akhkhara</span>
+          <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">14 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To delay, defer, postpone</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَن <span class="hl">يُؤَخِّرَ</span> ٱللَّهُ نَفْسًا إِذَا جَآءَ أَجَلُهَا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Munāfiqūn 63:11</span></div>
+          <p class="verse-en">But never will Allah delay a soul when its time has come.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-9" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">تَأَخَّرَ</span>
+          <span class="form-translit">taʾakhkhara</span>
+          <span class="cat-badge">Form V Verb (تَفَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">4 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To be delayed, fall behind, tarry</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَمَن <span class="hl">تَأَخَّرَ</span> فِى يَوْمَيْنِ فَلَآ إِثْمَ عَلَيْهِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:203</span></div>
+          <p class="verse-en">And whoever delays [until] two days — there is no sin upon him.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="akr-10" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ٱسْتَأْخَرَ</span>
+          <span class="form-translit">istaʾkhara</span>
+          <span class="cat-badge">Form X Verb (ٱسْتَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">4 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To lag behind / be put later</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَإِذَا جَآءَ أَجَلُهُمْ لَا <span class="hl">يَسْتَأْخِرُونَ</span> سَاعَةً وَلَا يَسْتَقْدِمُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aʿrāf 7:34</span></div>
+          <p class="verse-en">So when their term has come, they will not remain behind an hour, nor will they precede [it].</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

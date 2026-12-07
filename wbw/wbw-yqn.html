@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ي ق ن — Y-Q-N</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Page 2 (Al-Baqarah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ي ق ن</span> — Y-Q-N</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Certainty, conviction, firm assurance, being certain</p>
+    <span class="stats-pill">26 Qur'anic Occurrences across 4 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (4)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (2)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (2)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('yqn-1')" dir="rtl" lang="ar"><span>يَقِينٌ</span><span class="chip-count" dir="ltr">(14)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('yqn-2')" dir="rtl" lang="ar"><span>مُوقِنُونَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('yqn-3')" dir="rtl" lang="ar"><span>أَيْقَنَ</span><span class="chip-count" dir="ltr">(7)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('yqn-4')" dir="rtl" lang="ar"><span>ٱسْتَيْقَنَ</span><span class="chip-count" dir="ltr">(4)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('yqn-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">يَقِينٌ</td>
+          <td class="translit-col">yaqīn</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+          <td>Certainty, firm conviction</td>
+          <td class="count-col">14</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('yqn-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُوقِنُونَ</td>
+          <td class="translit-col">mūqinūn</td>
+          <td><span class="cat-badge">Active Participle Form IV (Nominative Plural)</span></td>
+          <td>Those who are certain (in faith)</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('yqn-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَيْقَنَ</td>
+          <td class="translit-col">ayqana</td>
+          <td><span class="cat-badge">Form IV Verb (أَفْعَلَ)</span></td>
+          <td>To be certain, feel sure conviction</td>
+          <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('yqn-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ٱسْتَيْقَنَ</td>
+          <td class="translit-col">istayqana</td>
+          <td><span class="cat-badge">Form X Verb (ٱسْتَفْعَلَ)</span></td>
+          <td>To become thoroughly certain / convinced</td>
+          <td class="count-col">4</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">26</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="yqn-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">يَقِينٌ</span>
+          <span class="form-translit">yaqīn</span>
+          <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+        </div>
+        <div class="form-occ-badge">14 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Certainty, firm conviction</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَٱعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ <span class="hl">ٱلْيَقِينُ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ḥijr 15:99</span></div>
+          <p class="verse-en">And worship your Lord until there comes to you the certainty [death].</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">كَلَّا لَوْ تَعْلَمُونَ عِلْمَ <span class="hl">ٱلْيَقِينِ</span></p>
+          <div class="verse-meta"><span class="verse-ref">At-Takāthur 102:5</span></div>
+          <p class="verse-en">No! If you only knew with knowledge of certainty...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="yqn-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُوقِنُونَ</span>
+          <span class="form-translit">mūqinūn</span>
+          <span class="cat-badge">Active Participle Form IV (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Those who are certain (in faith)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَبِٱلْـَٔاخِرَةِ هُمْ <span class="hl">يُوقِنُونَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:4</span></div>
+          <p class="verse-en">And of the Hereafter they are certain [in faith].</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="yqn-3" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَيْقَنَ</span>
+          <span class="form-translit">ayqana</span>
+          <span class="cat-badge">Form IV Verb (أَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">7 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To be certain, feel sure conviction</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْـَٔاخِرَةِ هُمْ <span class="hl">يُوقِنُونَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:4</span></div>
+          <p class="verse-en">And who believe in what has been revealed to you, [O Muhammad], and what was revealed before you, and of the Hereafter they are certain [in faith].</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="yqn-4" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ٱسْتَيْقَنَ</span>
+          <span class="form-translit">istayqana</span>
+          <span class="cat-badge">Form X Verb (ٱسْتَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">4 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To become thoroughly certain / convinced</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَجَحَدُوا۟ بِهَا <span class="hl">وَٱسْتَيْقَنَتْهَآ</span> أَنفُسُهُمْ ظُلْمًا وَعُلُوًّا</p>
+          <div class="verse-meta"><span class="verse-ref">An-Naml 27:14</span></div>
+          <p class="verse-en">And they rejected them, while their [inner] selves were convinced thereof, out of injustice and haughtiness.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

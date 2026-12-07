@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ح م د — Ḥ-M-D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ح م د</span> — Ḥ-M-D</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Praise, gratitude, commendation, laudation</p>
+    <span class="stats-pill">68 Qur'anic Occurrences across 7 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (7)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (6)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (1)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('hmd-1')" dir="rtl" lang="ar">
+            <span>ٱلْحَمْدُ</span>
+            <span class="chip-count" dir="ltr">(43)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hmd-2')" dir="rtl" lang="ar">
+            <span>حَمِيدٌ</span>
+            <span class="chip-count" dir="ltr">(17)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hmd-3')" dir="rtl" lang="ar">
+            <span>مُحَمَّدٌ</span>
+            <span class="chip-count" dir="ltr">(4)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hmd-4')" dir="rtl" lang="ar">
+            <span>أَحْمَدُ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hmd-5')" dir="rtl" lang="ar">
+            <span>مَحْمُودٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hmd-6')" dir="rtl" lang="ar">
+            <span>ٱلْحَـٰمِدُونَ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('hmd-7')" dir="rtl" lang="ar">
+            <span>يُحْمَدُوا۟</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('hmd-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱلْحَمْدُ</td>
+            <td class="translit-col">al-ḥamd</td>
+            <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+            <td>Praise, gratitude, commendation</td>
+            <td class="count-col">43</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('hmd-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">حَمِيدٌ</td>
+            <td class="translit-col">ḥamīd</td>
+            <td><span class="cat-badge">Intensive Adjective (Faʿīl)</span></td>
+            <td>Praiseworthy, Worthy of all praise</td>
+            <td class="count-col">17</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('hmd-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُحَمَّدٌ</td>
+            <td class="translit-col">Muḥammad</td>
+            <td><span class="cat-badge">Proper Noun / Passive Participle (Form II)</span></td>
+            <td>Muhammad (the Praised One)</td>
+            <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('hmd-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">أَحْمَدُ</td>
+            <td class="translit-col">Aḥmad</td>
+            <td><span class="cat-badge">Proper Noun / Elative Pattern (Afʿal)</span></td>
+            <td>Ahmad (Most Praised)</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('hmd-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَحْمُودٌ</td>
+            <td class="translit-col">maḥmūd</td>
+            <td><span class="cat-badge">Passive Participle (Form I)</span></td>
+            <td>Praised, laudable</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('hmd-6')">
+            <td class="num-col">6</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱلْحَـٰمِدُونَ</td>
+            <td class="translit-col">al-ḥāmidūn</td>
+            <td><span class="cat-badge">Active Participle (Plural)</span></td>
+            <td>Those who praise [Allah]</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('hmd-7')">
+            <td class="num-col">7</td>
+            <td class="ar-cell" dir="rtl" lang="ar">يُحْمَدُوا۟</td>
+            <td class="translit-col">yuḥmadū</td>
+            <td><span class="cat-badge">Form I Passive Verb</span></td>
+            <td>To be praised</td>
+            <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">68</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="hmd-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱلْحَمْدُ</span>
+                    <span class="form-translit">al-ḥamd</span>
+                    <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+                </div>
+                <div class="form-occ-badge">43 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Praise, gratitude, commendation</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>ٱلْحَمْدُ</span> لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:2</span>
+                </div>
+                <p class="verse-en">[All] praise is [due] to Allah, Lord of the worlds.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَلَهُ <span class='hl'>ٱلْحَمْدُ</span> فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ar-Rūm 30:18</span>
+                </div>
+                <p class="verse-en">And to Him is [due all] praise throughout the heavens and the earth.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hmd-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">حَمِيدٌ</span>
+                    <span class="form-translit">ḥamīd</span>
+                    <span class="cat-badge">Intensive Adjective (Faʿīl)</span>
+                </div>
+                <div class="form-occ-badge">17 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Praiseworthy, Worthy of all praise</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ غَنِىٌّ <span class='hl'>حَمِيدٌ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:267</span>
+                </div>
+                <p class="verse-en">And know that Allah is Free of need and Praiseworthy.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">تَنزِيلٌ مِّنْ حَكِيمٍ <span class='hl'>حَمِيدٍ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Fuṣṣilat 41:42</span>
+                </div>
+                <p class="verse-en">[It is] a revelation from a [Lord who is] Wise and Praiseworthy.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hmd-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُحَمَّدٌ</span>
+                    <span class="form-translit">Muḥammad</span>
+                    <span class="cat-badge">Proper Noun / Passive Participle (Form II)</span>
+                </div>
+                <div class="form-occ-badge">4 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Muhammad (the Praised One)</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَمَا <span class='hl'>مُحَمَّدٌ</span> إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Āli ʿImrān 3:144</span>
+                </div>
+                <p class="verse-en">Muhammad is not but a messenger. [Other] messengers have passed on before him.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>مُّحَمَّدٌ</span> رَّسُولُ ٱللَّهِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fatḥ 48:29</span>
+                </div>
+                <p class="verse-en">Muhammad is the Messenger of Allah.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hmd-4" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">أَحْمَدُ</span>
+                    <span class="form-translit">Aḥmad</span>
+                    <span class="cat-badge">Proper Noun / Elative Pattern (Afʿal)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Ahmad (Most Praised)</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَمُبَشِّرًۢا بِرَسُولٍ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ <span class='hl'>أَحْمَدُ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Aṣ-Ṣaff 61:6</span>
+                </div>
+                <p class="verse-en">And bringing good tidings of a messenger to come after me, whose name is Ahmad.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hmd-5" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَحْمُودٌ</span>
+                    <span class="form-translit">maḥmūd</span>
+                    <span class="cat-badge">Passive Participle (Form I)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Praised, laudable</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">عَسَىٰٓ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا <span class='hl'>مَّحْمُودًا</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Isrāʾ 17:79</span>
+                </div>
+                <p class="verse-en">It is expected that your Lord will resurrect you to a praised station.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hmd-6" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱلْحَـٰمِدُونَ</span>
+                    <span class="form-translit">al-ḥāmidūn</span>
+                    <span class="cat-badge">Active Participle (Plural)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Those who praise [Allah]</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ٱلتَّـٰٓئِبُونَ ٱلْعَـٰبِدُونَ <span class='hl'>ٱلْحَـٰمِدُونَ</span> ٱلسَّـٰٓئِحُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">At-Tawbah 9:112</span>
+                </div>
+                <p class="verse-en">[Such believers are] the repentant, the worshippers, the praisers [of Allah], the travelers [for His cause].</p>
+            </div>
+            </div>
+        </section>
+        <section id="hmd-7" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">يُحْمَدُوا۟</span>
+                    <span class="form-translit">yuḥmadū</span>
+                    <span class="cat-badge">Form I Passive Verb</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To be praised</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَيُحِبُّونَ أَن <span class='hl'>يُحْمَدُوا۟</span> بِمَا لَمْ يَفْعَلُوا۟</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Āli ʿImrān 3:188</span>
+                </div>
+                <p class="verse-en">And love to be praised for what they have not done.</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

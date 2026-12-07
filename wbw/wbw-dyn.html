@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: د ي ن — D-Y-N</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">د ي ن</span> — D-Y-N</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Recompense, judgment, religion, way of life, debt, obligation</p>
+    <span class="stats-pill">101 Qur'anic Occurrences across 5 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (5)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (3)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (2)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('dyn-1')" dir="rtl" lang="ar">
+            <span>دِينٌ</span>
+            <span class="chip-count" dir="ltr">(92)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('dyn-2')" dir="rtl" lang="ar">
+            <span>دَيْنٌ</span>
+            <span class="chip-count" dir="ltr">(5)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('dyn-3')" dir="rtl" lang="ar">
+            <span>مَدِينُونَ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('dyn-4')" dir="rtl" lang="ar">
+            <span>يَدِينُونَ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('dyn-5')" dir="rtl" lang="ar">
+            <span>يَتَدَايَنُونَ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('dyn-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">دِينٌ</td>
+            <td class="translit-col">dīn</td>
+            <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+            <td>Religion, way of life, judgment, recompense</td>
+            <td class="count-col">92</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('dyn-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">دَيْنٌ</td>
+            <td class="translit-col">dayn</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Debt, financial obligation</td>
+            <td class="count-col">5</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('dyn-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَدِينُونَ</td>
+            <td class="translit-col">madīnūn</td>
+            <td><span class="cat-badge">Passive Participle (Plural)</span></td>
+            <td>Brought to judgment, indebted/recompensed</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('dyn-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">يَدِينُونَ</td>
+            <td class="translit-col">yadīnūn</td>
+            <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+            <td>To follow a religion/law, acknowledge truth</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('dyn-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">يَتَدَايَنُونَ</td>
+            <td class="translit-col">yatadāyanūn</td>
+            <td><span class="cat-badge">Form VI Verb (تَفَاعَلَ)</span></td>
+            <td>To contract a debt with one another</td>
+            <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">101</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="dyn-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">دِينٌ</span>
+                    <span class="form-translit">dīn</span>
+                    <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+                </div>
+                <div class="form-occ-badge">92 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Religion, way of life, judgment, recompense</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">مَـٰلِكِ يَوْمِ <span class='hl'>ٱلدِّينِ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:4</span>
+                </div>
+                <p class="verse-en">Sovereign of the Day of Recompense.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّ <span class='hl'>ٱلدِّينَ</span> عِندَ ٱللَّهِ ٱلْإِسْلَـٰمُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Āli ʿImrān 3:19</span>
+                </div>
+                <p class="verse-en">Indeed, the religion in the sight of Allah is Islam.</p>
+            </div>
+            </div>
+        </section>
+        <section id="dyn-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">دَيْنٌ</span>
+                    <span class="form-translit">dayn</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">5 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Debt, financial obligation</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِذَا تَدَايَنتُم <span class='hl'>بِدَيْنٍ</span> إِلَىٰٓ أَجَلٍ مُّسَمًّى فَٱكْتُبُوهُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:282</span>
+                </div>
+                <p class="verse-en">When you contract a debt for a specified term, write it down.</p>
+            </div>
+            </div>
+        </section>
+        <section id="dyn-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَدِينُونَ</span>
+                    <span class="form-translit">madīnūn</span>
+                    <span class="cat-badge">Passive Participle (Plural)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Brought to judgment, indebted/recompensed</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">أَءِنَّا <span class='hl'>لَمَدِينُونَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Aṣ-Ṣāffāt 37:53</span>
+                </div>
+                <p class="verse-en">Will we indeed be recompensed?</p>
+            </div>
+            </div>
+        </section>
+        <section id="dyn-4" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">يَدِينُونَ</span>
+                    <span class="form-translit">yadīnūn</span>
+                    <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To follow a religion/law, acknowledge truth</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَلَا <span class='hl'>يَدِينُونَ</span> دِينَ ٱلْحَقِّ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">At-Tawbah 9:29</span>
+                </div>
+                <p class="verse-en">And do not adopt the religion of truth.</p>
+            </div>
+            </div>
+        </section>
+        <section id="dyn-5" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">يَتَدَايَنُونَ</span>
+                    <span class="form-translit">yatadāyanūn</span>
+                    <span class="cat-badge">Form VI Verb (تَفَاعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To contract a debt with one another</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا <span class='hl'>تَدَايَنتُم</span> بِدَيْنٍ إِلَىٰٓ أَجَلٍ مُّسَمًّى فَٱكْتُبُوهُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:282</span>
+                </div>
+                <p class="verse-en">O you who have believed, when you contract a debt with one another for a specified term, write it down.</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

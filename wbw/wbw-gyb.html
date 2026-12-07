@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: غ ي ب — Gh-Y-B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Page 2 (Al-Baqarah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">غ ي ب</span> — Gh-Y-B</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> The unseen, hidden from sight, absence, depths/concealment</p>
+    <span class="stats-pill">60 Qur'anic Occurrences across 6 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (6)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (5)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (1)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('gyb-1')" dir="rtl" lang="ar"><span>غَيْبٌ</span><span class="chip-count" dir="ltr">(49)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('gyb-2')" dir="rtl" lang="ar"><span>غُيُوبٌ</span><span class="chip-count" dir="ltr">(7)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('gyb-3')" dir="rtl" lang="ar"><span>غَآئِبٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('gyb-4')" dir="rtl" lang="ar"><span>غَآئِبُونَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('gyb-5')" dir="rtl" lang="ar"><span>غَآئِبِينَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('gyb-6')" dir="rtl" lang="ar"><span>غَابَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('gyb-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَيْبٌ</td>
+          <td class="translit-col">ghayb</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+          <td>The unseen, hidden realm, concealed</td>
+          <td class="count-col">49</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('gyb-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غُيُوبٌ</td>
+          <td class="translit-col">ghuyūb</td>
+          <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+          <td>Unseen realms, hidden matters</td>
+          <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('gyb-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَآئِبٌ</td>
+          <td class="translit-col">ghāʾib</td>
+          <td><span class="cat-badge">Active Participle Form I (Singular)</span></td>
+          <td>Absent, hidden from sight</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('gyb-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَآئِبُونَ</td>
+          <td class="translit-col">ghāʾibūn</td>
+          <td><span class="cat-badge">Active Participle Form I (Nominative Plural)</span></td>
+          <td>Absent, unseen ones</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('gyb-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَآئِبِينَ</td>
+          <td class="translit-col">ghāʾibīn</td>
+          <td><span class="cat-badge">Active Participle Form I (Oblique Plural)</span></td>
+          <td>Absent ones (away from view)</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('gyb-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَابَ</td>
+          <td class="translit-col">ghāba</td>
+          <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+          <td>To be absent, disappear, set/sink</td>
+          <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">60</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="gyb-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَيْبٌ</span>
+          <span class="form-translit">ghayb</span>
+          <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+        </div>
+        <div class="form-occ-badge">49 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> The unseen, hidden realm, concealed</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ٱلَّذِينَ يُؤْمِنُونَ <span class="hl">بِٱلْغَيْبِ</span> وَيُقِيمُونَ ٱلصَّلَوٰةَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:3</span></div>
+          <p class="verse-en">Who believe in the unseen and establish prayer.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَعِندَهُۥ مَفَاتِحُ <span class="hl">ٱلْغَيْبِ</span> لَا يَعْلَمُهَآ إِلَّا هُوَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anʿām 6:59</span></div>
+          <p class="verse-en">And with Him are the keys of the unseen; none knows them except Him.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gyb-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غُيُوبٌ</span>
+          <span class="form-translit">ghuyūb</span>
+          <span class="cat-badge">Noun (Broken Plural)</span>
+        </div>
+        <div class="form-occ-badge">7 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Unseen realms, hidden matters</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ ٱللَّهَ عَـٰلِمُ <span class="hl">غَيْبِ</span> ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ḥujurāt 49:18</span></div>
+          <p class="verse-en">Indeed, Allah knows the unseen [aspects] of the heavens and the earth.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gyb-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَآئِبٌ</span>
+          <span class="form-translit">ghāʾib</span>
+          <span class="cat-badge">Active Participle Form I (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Absent, hidden from sight</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَا رَطْبٍ وَلَا يَابِسٍ إِلَّا فِى كِتَـٰبٍ مُّبِينٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anʿām 6:59</span></div>
+          <p class="verse-en">And no moist or dry [thing] is [written] except in a clear register.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gyb-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَآئِبُونَ</span>
+          <span class="form-translit">ghāʾibūn</span>
+          <span class="cat-badge">Active Participle Form I (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Absent, unseen ones</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَا كُنتَ لَدَيْهِمْ إِذْ يُلْقُونَ أَقْلَـٰمَهُمْ أَيُّهُمْ يَكْفُلُ مَرْيَمَ</p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:44</span></div>
+          <p class="verse-en">And you were not with them when they cast their pens as to which of them should be responsible for Mary.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gyb-5" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَآئِبِينَ</span>
+          <span class="form-translit">ghāʾibīn</span>
+          <span class="cat-badge">Active Participle Form I (Oblique Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Absent ones (away from view)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ٱقْتُلُوا۟ يُوسُفَ أَوِ ٱطْرَحُوهُ أَرْضًا يَخْلُ لَكُمْ وَجْهُ أَبِيكُمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Yūsuf 12:9</span></div>
+          <p class="verse-en">Kill Joseph or cast him out onto [some] land so that the attention of your father may be [exclusively] for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gyb-6" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَابَ</span>
+          <span class="form-translit">ghāba</span>
+          <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To be absent, disappear, set / sink</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَلَمَّآ أَفَلَ قَالَ لَآ أُحِبُّ ٱلْـَٔآفِلِينَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anʿām 6:76</span></div>
+          <p class="verse-en">Then when it set, he said, 'I like not those that set.'</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: غ ض ب — Gh-Ḍ-B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">غ ض ب</span> — Gh-Ḍ-B</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Wrath, anger, displeasure, indignation</p>
+    <span class="stats-pill">24 Qur'anic Occurrences across 5 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (5)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (4)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (1)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('gdb-1')" dir="rtl" lang="ar"><span>غَضَبٌ</span><span class="chip-count" dir="ltr">(13)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('gdb-2')" dir="rtl" lang="ar"><span>غَضْبَـٰنُ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('gdb-3')" dir="rtl" lang="ar"><span>مَغْضُوبٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('gdb-4')" dir="rtl" lang="ar"><span>مُغَـٰضِبٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('gdb-5')" dir="rtl" lang="ar"><span>غَضِبَ</span><span class="chip-count" dir="ltr">(7)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('gdb-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَضَبٌ</td>
+          <td class="translit-col">ghaḍab</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+          <td>Wrath, anger, displeasure</td>
+          <td class="count-col">13</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('gdb-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَضْبَـٰنُ</td>
+          <td class="translit-col">ghaḍbān</td>
+          <td><span class="cat-badge">Adjective (Faʿlān, Singular)</span></td>
+          <td>Angry, full of wrath</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('gdb-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مَغْضُوبٌ</td>
+          <td class="translit-col">maghḍūb</td>
+          <td><span class="cat-badge">Passive Participle Form I (Singular)</span></td>
+          <td>One upon whom wrath is incurred</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('gdb-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُغَـٰضِبٌ</td>
+          <td class="translit-col">mughāḍib</td>
+          <td><span class="cat-badge">Active Participle Form III (Singular)</span></td>
+          <td>Departing in anger / indignation</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('gdb-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَضِبَ</td>
+          <td class="translit-col">ghaḍiba</td>
+          <td><span class="cat-badge">Form I Verb (فَعِلَ)</span></td>
+          <td>To become angry, be wroth</td>
+          <td class="count-col">7</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">24</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="gdb-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَضَبٌ</span>
+          <span class="form-translit">ghaḍab</span>
+          <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+        </div>
+        <div class="form-occ-badge">13 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Wrath, anger, displeasure</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَبَآءُو <span class="hl">بِغَضَبٍ</span> عَلَىٰ <span class="hl">غَضَبٍ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:90</span></div>
+          <p class="verse-en">So they returned with anger upon anger.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَيَحِلَّ عَلَيْكُمْ <span class="hl">غَضَبِى</span> ۖ وَمَن يَحْلِلْ عَلَيْهِ <span class="hl">غَضَبِى</span> فَقَدْ هَوَىٰ</p>
+          <div class="verse-meta"><span class="verse-ref">Ṭā-Hā 20:81</span></div>
+          <p class="verse-en">Lest My anger descend upon you; and he upon whom My anger descends has certainly fallen.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَمَّا سَكَتَ عَن مُّوسَى <span class="hl">ٱلْغَضَبُ</span> أَخَذَ ٱلْأَلْوَاحَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aʿrāf 7:154</span></div>
+          <p class="verse-en">And when the anger subsided in Moses, he took up the tablets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gdb-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَضْبَـٰنُ</span>
+          <span class="form-translit">ghaḍbān</span>
+          <span class="cat-badge">Adjective (Faʿlān, Singular)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Angry, full of wrath</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَمَّا رَجَعَ مُوسَىٰٓ إِلَىٰ قَوْمِهِۦ <span class="hl">غَضْبَـٰنَ</span> أَسِفًا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aʿrāf 7:150</span></div>
+          <p class="verse-en">And when Moses returned to his people, angry and grieved...</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَرَجَعَ مُوسَىٰٓ إِلَىٰ قَوْمِهِۦ <span class="hl">غَضْبَـٰنَ</span> أَسِفًا</p>
+          <div class="verse-meta"><span class="verse-ref">Ṭā-Hā 20:86</span></div>
+          <p class="verse-en">So Moses returned to his people, angry and grieved.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gdb-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مَغْضُوبٌ</span>
+          <span class="form-translit">maghḍūb</span>
+          <span class="cat-badge">Passive Participle Form I (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> One upon whom wrath is incurred</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ <span class="hl">ٱلْمَغْضُوبِ</span> عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Fātiḥah 1:7</span></div>
+          <p class="verse-en">The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gdb-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُغَـٰضِبٌ</span>
+          <span class="form-translit">mughāḍib</span>
+          <span class="cat-badge">Active Participle Form III (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Departing in anger / indignation</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَذَا ٱلنُّونِ إِذ ذَّهَبَ <span class="hl">مُغَـٰضِبًا</span> فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anbiyāʾ 21:87</span></div>
+          <p class="verse-en">And [mention] the man of the fish, when he went off in anger and thought that We would not decree [anything] upon him.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gdb-5" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَضِبَ</span>
+          <span class="form-translit">ghaḍiba</span>
+          <span class="cat-badge">Form I Verb (فَعِلَ)</span>
+        </div>
+        <div class="form-occ-badge">7 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To become angry, be wroth</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَجَزَآؤُهُۥ جَهَنَّمُ خَـٰلِدًا فِيهَا <span class="hl">وَغَضِبَ</span> ٱللَّهُ عَلَيْهِ وَلَعَنَهُۥ</p>
+          <div class="verse-meta"><span class="verse-ref">An-Nisāʾ 4:93</span></div>
+          <p class="verse-en">His recompense is Hell, to abide therein eternally, and Allah has become angry with him and has cursed him.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَإِذَا مَا <span class="hl">غَضِبُوا۟</span> هُمْ يَغْفِرُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Ash-Shūrā 42:37</span></div>
+          <p class="verse-en">And when they are angry, they forgive.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

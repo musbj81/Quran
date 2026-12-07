@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ص ل و — Ṣ-L-W</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Page 2 (Al-Baqarah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ص ل و</span> — Ṣ-L-W</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Prayer / ritual worship (*ṣalāh*), connecting/turning toward, blessing, place of prayer</p>
+    <span class="stats-pill">99 Qur'anic Occurrences across 5 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (5)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (4)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (1)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('slw-1')" dir="rtl" lang="ar"><span>صَلَوٰةٌ</span><span class="chip-count" dir="ltr">(78)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('slw-2')" dir="rtl" lang="ar"><span>صَلَوٰاتٌ</span><span class="chip-count" dir="ltr">(4)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('slw-3')" dir="rtl" lang="ar"><span>مُصَلًّى</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('slw-4')" dir="rtl" lang="ar"><span>مُصَلُّونَ</span><span class="chip-count" dir="ltr">(3)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('slw-5')" dir="rtl" lang="ar"><span>صَلَّىٰ</span><span class="chip-count" dir="ltr">(13)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('slw-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">صَلَوٰةٌ</td>
+          <td class="translit-col">ṣalāh</td>
+          <td><span class="cat-badge">Noun (Singular)</span></td>
+          <td>Prayer, connection with Allah (*ṣalāh*)</td>
+          <td class="count-col">78</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('slw-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">صَلَوٰاتٌ</td>
+          <td class="translit-col">ṣalawāt</td>
+          <td><span class="cat-badge">Noun (Sound Feminine Plural)</span></td>
+          <td>Prayers, places of worship/prayer</td>
+          <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('slw-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُصَلًّى</td>
+          <td class="translit-col">muṣallan</td>
+          <td><span class="cat-badge">Noun of Place (Singular)</span></td>
+          <td>Place of prayer</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('slw-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُصَلُّونَ</td>
+          <td class="translit-col">muṣallūn</td>
+          <td><span class="cat-badge">Active Participle Form II (Nominative Plural)</span></td>
+          <td>Those who pray / establish prayer</td>
+          <td class="count-col">3</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('slw-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">صَلَّىٰ</td>
+          <td class="translit-col">ṣallā</td>
+          <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+          <td>To pray, send blessings / grace upon</td>
+          <td class="count-col">13</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">99</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="slw-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">صَلَوٰةٌ</span>
+          <span class="form-translit">ṣalāh</span>
+          <span class="cat-badge">Noun (Singular)</span>
+        </div>
+        <div class="form-occ-badge">78 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Prayer, connection with Allah (<em>ṣalāh</em>; written <em>ṣalawāt</em> in Uthmani script)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ <span class="hl">ٱلصَّلَوٰةَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:3</span></div>
+          <p class="verse-en">Who believe in the unseen, establish prayer...</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَأَقِيمُوا۟ <span class="hl">ٱلصَّلَوٰةَ</span> وَءَاتُوا۟ ٱلزَّكَوٰةَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:43</span></div>
+          <p class="verse-en">And establish prayer and give zakah.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="slw-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">صَلَوٰاتٌ</span>
+          <span class="form-translit">ṣalawāt</span>
+          <span class="cat-badge">Noun (Sound Feminine Plural)</span>
+        </div>
+        <div class="form-occ-badge">4 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Prayers, places of prayer / worship</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌ <span class="hl">وَصَلَوَٰتٌ</span> وَمَسَـٰجِدُ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ḥajj 22:40</span></div>
+          <p class="verse-en">And were it not that Allah checks the people, some by means of others, there would have been demolished monasteries, churches, synagogues, and mosques...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="slw-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُصَلًّى</span>
+          <span class="form-translit">muṣallan</span>
+          <span class="cat-badge">Noun of Place (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Place of prayer</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِـۧمَ <span class="hl">مُصَلًّى</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:125</span></div>
+          <p class="verse-en">And take the standing place of Abraham as a place of prayer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="slw-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُصَلُّونَ</span>
+          <span class="form-translit">muṣallūn</span>
+          <span class="cat-badge">Active Participle Form II (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">3 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Those who pray / establish prayer</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِلَّا <span class="hl">ٱلْمُصَلِّينَ</span> ۝ ٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ دَآئِمُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Maʿārij 70:22–23</span></div>
+          <p class="verse-en">Except the observers of prayer — those who are constant in their prayer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="slw-5" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">صَلَّىٰ</span>
+          <span class="form-translit">ṣallā</span>
+          <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">13 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To pray, send blessings / grace upon</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ ٱللَّهَ وَمَلَـٰٓئِكَتَهُۥ <span class="hl">يُصَلُّونَ</span> عَلَى ٱلنَّبِىِّ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aḥzāb 33:56</span></div>
+          <p class="verse-en">Indeed, Allah and His angels send blessings upon the Prophet.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar"><span class="hl">وَصَلِّ</span> عَلَيْهِمْ ۖ إِنَّ صَلَوٰتَكَ سَكَنٌ لَّهُمْ</p>
+          <div class="verse-meta"><span class="verse-ref">At-Tawbah 9:103</span></div>
+          <p class="verse-en">And pray for them. Indeed, your prayers are a reassurance for them.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

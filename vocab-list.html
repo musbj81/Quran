@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qur'anic Root Vocabulary List — Sortable by First Letter &amp; Frequency</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/vocab-bg-pink.css">
+<style>
+  .sort-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+  }
+  .sort-buttons { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .search-input {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 0.9rem;
+    min-width: 200px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="index.html" class="back-link">← Main Index</a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a href="pages/page1.html" class="back-link">Surah Al-Fatihah - Juz 1 - Page 1</a>
+      <a href="pages/page2.html" class="back-link">Surah Al-Baqarah - Juz 1 - Page 2</a>
+    </div>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Qur'anic Root Vocabulary List</h1>
+    <p class="core-meaning">All 26 indexed roots &amp; stems across the project. Sort by <strong>First Arabic Letter</strong> (Hijaiyah order) or by <strong>Qur'anic Frequency</strong>.</p>
+    <span class="stats-pill" id="vocabStatsPill">26 Roots (9,186 / 77,430 Corpus Words • 11.86%)</span>
+  </header>
+
+  <div class="sort-bar">
+    <div class="sort-buttons">
+      <button class="btn active" id="sortLetterBtn" onclick="sortVocab('letter', this)">Sort: First Letter (أ → ي)</button>
+      <button class="btn" id="sortFreqDescBtn" onclick="sortVocab('freq-desc', this)">Sort: Frequency (High → Low)</button>
+      <button class="btn" id="sortFreqAscBtn" onclick="sortVocab('freq-asc', this)">Sort: Frequency (Low → High)</button>
+    </div>
+    <input type="text" id="vocabFilter" class="search-input" placeholder="Filter root, Arabic, or meaning..." oninput="filterVocab(this.value)">
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">First Letter</th>
+          <th style="text-align:right">Root / Stem</th>
+          <th>Transliteration</th>
+          <th>Core Meaning</th>
+          <th class="count-th">Frequency</th>
+          <th>WBW Page</th>
+        </tr>
+      </thead>
+      <tbody id="vocabBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+  const hijaiyahOrder = ['أ','إ','ب','ت','ث','ج','ح','خ','د','ذ','ر','ز','س','ش','ص','ض','ط','ظ','ع','غ','ف','ق','ك','ل','م','ن','ه','و','ي'];
+  const vocabData = [{"root": "أ ل ه", "firstLetter": "أ", "translit": "A-L-H", "meaning": "Divinity, deity, worship, Allah", "freq": 2851, "file": "wbw/wbw-alh.html"}, {"root": "أ خ ر", "firstLetter": "أ", "translit": "A-Kh-R", "meaning": "Last/latter, Hereafter, other, delaying", "freq": 250, "file": "wbw/wbw-akr.html"}, {"root": "ر ب ب", "firstLetter": "ر", "translit": "R-B-B", "meaning": "Lordship, nurturing, sustaining, mastery", "freq": 980, "file": "wbw/wbw-rbb.html"}, {"root": "ر ز ق", "firstLetter": "ر", "translit": "R-Z-Q", "meaning": "Provision, sustenance, livelihood", "freq": 123, "file": "wbw/wbw-rzq.html"}, {"root": "ر ح م", "firstLetter": "ر", "translit": "R-Ḥ-M", "meaning": "Mercy, compassion, grace, womb/kinship", "freq": 339, "file": "wbw/wbw-rhm.html"}, {"root": "س م و", "firstLetter": "س", "translit": "S-M-W", "meaning": "Height, elevation, sky/heaven, name", "freq": 381, "file": "wbw/wbw-smw.html"}, {"root": "ص ر ط", "firstLetter": "ص", "translit": "Ṣ-R-Ṭ", "meaning": "Path, road, highway, straight way", "freq": 45, "file": "wbw/wbw-srt.html"}, {"root": "ص ل و", "firstLetter": "ص", "translit": "Ṣ-L-W", "meaning": "Prayer / ritual worship (ṣalāh), blessing", "freq": 99, "file": "wbw/wbw-slw.html"}, {"root": "ض ل ل", "firstLetter": "ض", "translit": "Ḍ-L-L", "meaning": "Going astray, losing one’s way, error, misguidance", "freq": 191, "file": "wbw/wbw-dll.html"}, {"root": "ع ل م", "firstLetter": "ع", "translit": "ʿ-L-M", "meaning": "Knowledge, knowing, signs, worlds", "freq": 854, "file": "wbw/wbw-alm.html"}, {"root": "ع ب د", "firstLetter": "ع", "translit": "ʿ-B-D", "meaning": "Worship, servitude, devotion, servant", "freq": 275, "file": "wbw/wbw-abd.html"}, {"root": "ع و ن", "firstLetter": "ع", "translit": "ʿ-W-N", "meaning": "Help, assistance, mutual aid", "freq": 12, "file": "wbw/wbw-awn.html"}, {"root": "غ ي ر", "firstLetter": "غ", "translit": "Gh-Y-R", "meaning": "Other than, different, alteration, change", "freq": 154, "file": "wbw/wbw-gyr.html"}, {"root": "غ ض ب", "firstLetter": "غ", "translit": "Gh-Ḍ-B", "meaning": "Wrath, anger, displeasure, indignation", "freq": 24, "file": "wbw/wbw-gdb.html"}, {"root": "غ ي ب", "firstLetter": "غ", "translit": "Gh-Y-B", "meaning": "The unseen, hidden from sight, absence", "freq": 60, "file": "wbw/wbw-gyb.html"}, {"root": "ف ل ح", "firstLetter": "ف", "translit": "F-L-Ḥ", "meaning": "Success, prosperity, flourishing, salvation", "freq": 40, "file": "wbw/wbw-flh.html"}, {"root": "ق و م", "firstLetter": "ق", "translit": "Q-W-M", "meaning": "People/community, standing, rising, establishing", "freq": 660, "file": "wbw/wbw-qwm.html"}, {"root": "ق ب ل", "firstLetter": "ق", "translit": "Q-B-L", "meaning": "Before/prior, front/qiblah, accepting, approaching", "freq": 294, "file": "wbw/wbw-qbl.html"}, {"root": "م ل ك", "firstLetter": "م", "translit": "M-L-K", "meaning": "Sovereignty, dominion, kingship, angel", "freq": 206, "file": "wbw/wbw-mlk.html"}, {"root": "ن ع م", "firstLetter": "ن", "translit": "N-ʿ-M", "meaning": "Favor, blessing, grace, ease, bliss", "freq": 140, "file": "wbw/wbw-nam.html"}, {"root": "ن ف ق", "firstLetter": "ن", "translit": "N-F-Q", "meaning": "Spending in charity/God's way, expenditure", "freq": 74, "file": "wbw/wbw-nfq.html"}, {"root": "ن ز ل", "firstLetter": "ن", "translit": "N-Z-L", "meaning": "Descending, sending down revelation/rain/provision", "freq": 293, "file": "wbw/wbw-nzl.html"}, {"root": "ه د ي", "firstLetter": "ه", "translit": "H-D-Y", "meaning": "Guidance, leading aright, direction", "freq": 316, "file": "wbw/wbw-hdy.html"}, {"root": "ي و م", "firstLetter": "ي", "translit": "Y-W-M", "meaning": "Day, time, era, Day of Judgment", "freq": 475, "file": "wbw/wbw-ywm.html"}, {"root": "ي ق ن", "firstLetter": "ي", "translit": "Y-Q-N", "meaning": "Certainty, conviction, firm assurance", "freq": 26, "file": "wbw/wbw-yqn.html"}, {"root": "إ ي ي ا", "firstLetter": "إ", "translit": "Iyyā", "meaning": "Detached object pronoun (exclusivity)", "freq": 24, "file": "wbw/wbw-iyya.html"}];
+
+  let currentSort = 'letter';
+
+  function letterRank(ch) {
+    const idx = hijaiyahOrder.indexOf(ch);
+    return idx === -1 ? 999 : idx;
+  }
+
+  function renderVocab() {
+    const query = (document.getElementById('vocabFilter').value || '').trim().toLowerCase();
+    let list = vocabData.filter(item =>
+      !query ||
+      item.root.includes(query) ||
+      item.translit.toLowerCase().includes(query) ||
+      item.meaning.toLowerCase().includes(query) ||
+      item.firstLetter.includes(query)
+    );
+
+    if (currentSort === 'letter') {
+      list.sort((a, b) => {
+        const diff = letterRank(a.firstLetter) - letterRank(b.firstLetter);
+        return diff !== 0 ? diff : b.freq - a.freq;
+      });
+    } else if (currentSort === 'freq-desc') {
+      list.sort((a, b) => b.freq - a.freq);
+    } else if (currentSort === 'freq-asc') {
+      list.sort((a, b) => a.freq - b.freq);
+    }
+
+    const tbody = document.getElementById('vocabBody');
+    tbody.innerHTML = list.map((item, idx) => `
+      <tr class="${idx % 2 === 0 ? 'row-tint-a' : 'row-tint-b'}" onclick="window.location.href='${item.file}'">
+        <td class="num-col">${idx + 1}</td>
+        <td class="ar-cell" dir="rtl" lang="ar">${item.firstLetter}</td>
+        <td class="ar-cell" dir="rtl" lang="ar">${item.root}</td>
+        <td class="translit-col">${item.translit}</td>
+        <td>${item.meaning}</td>
+        <td class="count-col">${item.freq.toLocaleString()}</td>
+        <td><a href="${item.file}" class="cat-badge" style="text-decoration:none;">Open WBW ↗</a></td>
+      </tr>
+    `).join('');
+  }
+
+  function sortVocab(mode, btn) {
+    currentSort = mode;
+    ['sortLetterBtn', 'sortFreqDescBtn', 'sortFreqAscBtn'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove('active');
+    });
+    btn.classList.add('active');
+    renderVocab();
+  }
+
+  function filterVocab() {
+    renderVocab();
+  }
+
+  renderVocab();
+</script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ن ف ق — N-F-Q</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Page 2 (Al-Baqarah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ن ف ق</span> — N-F-Q</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Spending in charity/God's way, expenditure, running out/exhaustion, tunnel/passage</p>
+    <span class="stats-pill">74 Qur'anic Occurrences across 7 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (7)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (4)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (3)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('nfq-1')" dir="rtl" lang="ar"><span>نَفَقَةٌ</span><span class="chip-count" dir="ltr">(4)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nfq-2')" dir="rtl" lang="ar"><span>نَفَقٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nfq-3')" dir="rtl" lang="ar"><span>مُنفِقٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nfq-4')" dir="rtl" lang="ar"><span>مُنفِقُونَ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('nfq-5')" dir="rtl" lang="ar"><span>أَنفَقَ</span><span class="chip-count" dir="ltr">(26)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('nfq-6')" dir="rtl" lang="ar"><span>يُنفِقُ</span><span class="chip-count" dir="ltr">(39)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('nfq-7')" dir="rtl" lang="ar"><span>نَفَقَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('nfq-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نَفَقَةٌ</td>
+          <td class="translit-col">nafaqah</td>
+          <td><span class="cat-badge">Noun / Maṣdar Form IV (Singular)</span></td>
+          <td>Expenditure, what is spent in charity</td>
+          <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('nfq-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نَفَقٌ</td>
+          <td class="translit-col">nafaq</td>
+          <td><span class="cat-badge">Noun (Singular)</span></td>
+          <td>Tunnel, shaft, underground passage</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('nfq-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُنفِقٌ</td>
+          <td class="translit-col">munfiq</td>
+          <td><span class="cat-badge">Active Participle Form IV (Singular)</span></td>
+          <td>One who spends (in charity / God's way)</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('nfq-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُنفِقُونَ</td>
+          <td class="translit-col">munfiqūn</td>
+          <td><span class="cat-badge">Active Participle Form IV (Nominative Plural)</span></td>
+          <td>Those who spend generously</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('nfq-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَنفَقَ</td>
+          <td class="translit-col">anfaqa</td>
+          <td><span class="cat-badge">Form IV Verb — Past (أَفْعَلَ)</span></td>
+          <td>Spent, contributed (in charity / way of Allah)</td>
+          <td class="count-col">26</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('nfq-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">يُنفِقُ</td>
+          <td class="translit-col">yunfiqu</td>
+          <td><span class="cat-badge">Form IV Verb — Imperfect (يُفْعِلُ)</span></td>
+          <td>Spends, gives in charity</td>
+          <td class="count-col">39</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('nfq-7')">
+          <td class="num-col">7</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نَفَقَ</td>
+          <td class="translit-col">nafaqa</td>
+          <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+          <td>To run out, be exhausted / depleted</td>
+          <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">74</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="nfq-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نَفَقَةٌ</span>
+          <span class="form-translit">nafaqah</span>
+          <span class="cat-badge">Noun / Maṣdar Form IV (Singular)</span>
+        </div>
+        <div class="form-occ-badge">4 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Expenditure, what is spent in charity</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَآ أَنفَقْتُم مِّن <span class="hl">نَّفَقَةٍ</span> أَوْ نَذَرْتُم مِّن نَّذْرٍ فَإِنَّ ٱللَّهَ يَعْلَمُهُۥ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:270</span></div>
+          <p class="verse-en">And whatever you spend of expenditure or make of a vow — indeed, Allah knows of it.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَا مَنَعَهُمْ أَن تُقْبَلَ مِنْهُمْ <span class="hl">نَفَقَـٰتُهُمْ</span> إِلَّآ أَنَّهُمْ كَفَرُوا۟ بِٱللَّهِ</p>
+          <div class="verse-meta"><span class="verse-ref">At-Tawbah 9:54</span></div>
+          <p class="verse-en">And what prevented their expenditures from being accepted from them except that they disbelieved in Allah...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nfq-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نَفَقٌ</span>
+          <span class="form-translit">nafaq</span>
+          <span class="cat-badge">Noun (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Tunnel, shaft, underground passage</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَإِنِ ٱسْتَطَعْتَ أَن تَبْتَغِىَ <span class="hl">نَفَقًا</span> فِى ٱلْأَرْضِ أَوْ سُلَّمًا فِى ٱلسَّمَآءِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anʿām 6:35</span></div>
+          <p class="verse-en">So if you are able to seek a tunnel into the earth or a stairway into the sky...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nfq-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُنفِقٌ</span>
+          <span class="form-translit">munfiq</span>
+          <span class="cat-badge">Active Participle Form IV (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> One who spends (in charity / God's way)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَآ أَنفَقْتُم مِّن شَىْءٍ فَهُوَ يُخْلِفُهُۥ ۖ وَهُوَ خَيْرُ <span class="hl">ٱلرَّٰزِقِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Sabaʾ 34:39</span></div>
+          <p class="verse-en">And whatever thing you spend [in His cause] — He will compensate it; and He is the best of providers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nfq-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُنفِقُونَ</span>
+          <span class="form-translit">munfiqūn</span>
+          <span class="cat-badge">Active Participle Form IV (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Those who spend generously</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُم بِٱلَّيْلِ وَٱلنَّهَارِ سِرًّا وَعَلَانِيَةً</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:274</span></div>
+          <p class="verse-en">Those who spend their wealth [in Allah's way] by night and by day, secretly and publicly...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nfq-5" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَنفَقَ</span>
+          <span class="form-translit">anfaqa</span>
+          <span class="cat-badge">Form IV Verb — Past (أَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">26 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Spent, contributed (in charity / way of Allah)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">مَّثَلُ ٱلَّذِينَ <span class="hl">يُنفِقُونَ</span> أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:261</span></div>
+          <p class="verse-en">The example of those who spend their wealth in the way of Allah is like a seed [of grain] which grows seven spikes...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nfq-6" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">يُنفِقُ</span>
+          <span class="form-translit">yunfiqu</span>
+          <span class="cat-badge">Form IV Verb — Imperfect (يُفْعِلُ)</span>
+        </div>
+        <div class="form-occ-badge">39 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Spends, gives in charity</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمِمَّا رَزَقْنَـٰهُمْ <span class="hl">يُنفِقُونَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:3</span></div>
+          <p class="verse-en">And spend out of what We have provided for them.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَأَنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلَا تُلْقُوا۟ بِأَيْدِيكُمْ إِلَى ٱلتَّهْلُكَةِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:195</span></div>
+          <p class="verse-en">And spend in the way of Allah and do not throw [yourselves] with your [own] hands into destruction.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nfq-7" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نَفَقَ</span>
+          <span class="form-translit">nafaqa</span>
+          <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To run out, be exhausted / depleted</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">قُل لَّوْ أَنتُمْ تَمْلِكُونَ خَزَآئِنَ رَحْمَةِ رَبِّىٓ إِذًا لَّأَمْسَكْتُمْ خَشْيَةَ ٱلْإِنفَاقِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Isrāʾ 17:100</span></div>
+          <p class="verse-en">Say, 'If you possessed the depositories of the mercy of my Lord, then you would withhold out of fear of spending [exhaustion].'</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

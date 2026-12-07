@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ع ل م — ʿ-L-M</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ع ل م</span> — ʿ-L-M</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Knowledge, knowing, learning, teaching, sign/mark, world/creation</p>
+    <span class="stats-pill">854 Qur'anic Occurrences across 14 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (14)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (11)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (3)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-1')" dir="rtl" lang="ar">
+            <span>عِلْمٌ</span>
+            <span class="chip-count" dir="ltr">(105)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-2')" dir="rtl" lang="ar">
+            <span>عَـٰلَمِينَ</span>
+            <span class="chip-count" dir="ltr">(73)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-3')" dir="rtl" lang="ar">
+            <span>عَلَـٰمَـٰتٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-4')" dir="rtl" lang="ar">
+            <span>عَلِيمٌ</span>
+            <span class="chip-count" dir="ltr">(162)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-5')" dir="rtl" lang="ar">
+            <span>عَلَّـٰمٌ</span>
+            <span class="chip-count" dir="ltr">(4)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-6')" dir="rtl" lang="ar">
+            <span>أَعْلَمُ</span>
+            <span class="chip-count" dir="ltr">(49)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-7')" dir="rtl" lang="ar">
+            <span>عَـٰلِمٌ</span>
+            <span class="chip-count" dir="ltr">(13)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-8')" dir="rtl" lang="ar">
+            <span>عَـٰلِمُونَ</span>
+            <span class="chip-count" dir="ltr">(7)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-9')" dir="rtl" lang="ar">
+            <span>مَعْلُومٌ</span>
+            <span class="chip-count" dir="ltr">(9)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-10')" dir="rtl" lang="ar">
+            <span>مَعْلُومُونَ</span>
+            <span class="chip-count" dir="ltr">(4)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alm-11')" dir="rtl" lang="ar">
+            <span>مُعَلَّمٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('alm-12')" dir="rtl" lang="ar">
+            <span>عَلِمَ</span>
+            <span class="chip-count" dir="ltr">(382)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('alm-13')" dir="rtl" lang="ar">
+            <span>عَلَّمَ</span>
+            <span class="chip-count" dir="ltr">(42)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('alm-14')" dir="rtl" lang="ar">
+            <span>تَعَلَّمَ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('alm-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عِلْمٌ</td>
+            <td class="translit-col">ʿilm</td>
+            <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+            <td>Knowledge, science, certainty</td>
+            <td class="count-col">105</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('alm-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَـٰلَمِينَ</td>
+            <td class="translit-col">ʿālamīn</td>
+            <td><span class="cat-badge">Noun (Sound Masculine Plural)</span></td>
+            <td>Worlds, realms, all creation</td>
+            <td class="count-col">73</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('alm-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَلَـٰمَـٰتٌ</td>
+            <td class="translit-col">ʿalāmāt</td>
+            <td><span class="cat-badge">Noun (Sound Feminine Plural)</span></td>
+            <td>Landmarks, signs, guideposts</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('alm-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَلِيمٌ</td>
+            <td class="translit-col">ʿalīm</td>
+            <td><span class="cat-badge">Intensive Adjective (Faʿīl)</span></td>
+            <td>All-Knowing, deeply knowledgeable</td>
+            <td class="count-col">162</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('alm-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَلَّـٰمٌ</td>
+            <td class="translit-col">ʿallām</td>
+            <td><span class="cat-badge">Hyperbolic Adjective (Faʿʿāl)</span></td>
+            <td>Knower of all unseen realities</td>
+            <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('alm-6')">
+            <td class="num-col">6</td>
+            <td class="ar-cell" dir="rtl" lang="ar">أَعْلَمُ</td>
+            <td class="translit-col">aʿlam</td>
+            <td><span class="cat-badge">Elative Adjective (Afʿal)</span></td>
+            <td>Most Knowing, best aware</td>
+            <td class="count-col">49</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('alm-7')">
+            <td class="num-col">7</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَـٰلِمٌ</td>
+            <td class="translit-col">ʿālim</td>
+            <td><span class="cat-badge">Active Participle (Singular)</span></td>
+            <td>Knower</td>
+            <td class="count-col">13</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('alm-8')">
+            <td class="num-col">8</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَـٰلِمُونَ</td>
+            <td class="translit-col">ʿālimūn</td>
+            <td><span class="cat-badge">Active Participle (Plural)</span></td>
+            <td>Those who know / have understanding</td>
+            <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('alm-9')">
+            <td class="num-col">9</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَعْلُومٌ</td>
+            <td class="translit-col">maʿlūm</td>
+            <td><span class="cat-badge">Passive Participle (Singular)</span></td>
+            <td>Known, appointed, fixed</td>
+            <td class="count-col">9</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('alm-10')">
+            <td class="num-col">10</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَعْلُومُونَ</td>
+            <td class="translit-col">maʿlūmūn</td>
+            <td><span class="cat-badge">Passive Participle (Plural)</span></td>
+            <td>Known / assembled ones</td>
+            <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('alm-11')">
+            <td class="num-col">11</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُعَلَّمٌ</td>
+            <td class="translit-col">muʿallam</td>
+            <td><span class="cat-badge">Passive Participle (Form II)</span></td>
+            <td>Tutored, taught (by others)</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('alm-12')">
+            <td class="num-col">12</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَلِمَ</td>
+            <td class="translit-col">ʿalima</td>
+            <td><span class="cat-badge">Form I Verb (فَعِلَ)</span></td>
+            <td>To know, be aware, recognize</td>
+            <td class="count-col">382</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('alm-13')">
+            <td class="num-col">13</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَلَّمَ</td>
+            <td class="translit-col">ʿallama</td>
+            <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+            <td>To teach, instruct</td>
+            <td class="count-col">42</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('alm-14')">
+            <td class="num-col">14</td>
+            <td class="ar-cell" dir="rtl" lang="ar">تَعَلَّمَ</td>
+            <td class="translit-col">taʿallama</td>
+            <td><span class="cat-badge">Form V Verb (تَفَعَّلَ)</span></td>
+            <td>To learn</td>
+            <td class="count-col">2</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">854</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="alm-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عِلْمٌ</span>
+                    <span class="form-translit">ʿilm</span>
+                    <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+                </div>
+                <div class="form-occ-badge">105 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Knowledge, science, certainty</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَقُل رَّبِّ زِدْنِى <span class='hl'>عِلْمًا</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ṭā-Hā 20:114</span>
+                </div>
+                <p class="verse-en">And say, 'My Lord, increase me in knowledge.'</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ <span class='hl'>ٱلْعِلْمَ</span> دَرَجَـٰتٍ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Mujādilah 58:11</span>
+                </div>
+                <p class="verse-en">Allah will raise those who have believed among you and those who were given knowledge, by degrees.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَـٰلَمِينَ</span>
+                    <span class="form-translit">ʿālamīn</span>
+                    <span class="cat-badge">Noun (Sound Masculine Plural)</span>
+                </div>
+                <div class="form-occ-badge">73 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Worlds, realms, all creation</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ٱلْحَمْدُ لِلَّهِ رَبِّ <span class='hl'>ٱلْعَـٰلَمِينَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:2</span>
+                </div>
+                <p class="verse-en">[All] praise is [due] to Allah, Lord of the worlds.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">تَبَارَكَ ٱلَّذِى نَزَّلَ ٱلْفُرْقَانَ عَلَىٰ عَبْدِهِۦ لِيَكُونَ <span class='hl'>لِلْعَـٰلَمِينَ</span> نَذِيرًا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Furqān 25:1</span>
+                </div>
+                <p class="verse-en">Blessed is He who sent down the Criterion upon His Servant that he may be to the worlds a warner.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَلَـٰمَـٰتٌ</span>
+                    <span class="form-translit">ʿalāmāt</span>
+                    <span class="cat-badge">Noun (Sound Feminine Plural)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Landmarks, signs, guideposts</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>وَعَلَـٰمَـٰتٍ</span> ۚ وَبِٱلنَّجْمِ هُمْ يَهْتَدُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">An-Naḥl 16:16</span>
+                </div>
+                <p class="verse-en">And landmarks. And by the stars they are [also] guided.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-4" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَلِيمٌ</span>
+                    <span class="form-translit">ʿalīm</span>
+                    <span class="cat-badge">Intensive Adjective (Faʿīl)</span>
+                </div>
+                <div class="form-occ-badge">162 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> All-Knowing, deeply knowledgeable</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَٱللَّهُ وَٰسِعٌ <span class='hl'>عَلِيمٌ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:115</span>
+                </div>
+                <p class="verse-en">And Allah is all-Encompassing and Knowing.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّهُۥ هُوَ ٱلسَّمِيعُ <span class='hl'>ٱلْعَلِيمُ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ash-Shuʿarāʾ 26:220</span>
+                </div>
+                <p class="verse-en">Indeed, He is the Hearing, the Knowing.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-5" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَلَّـٰمٌ</span>
+                    <span class="form-translit">ʿallām</span>
+                    <span class="cat-badge">Hyperbolic Adjective (Faʿʿāl)</span>
+                </div>
+                <div class="form-occ-badge">4 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Knower of all unseen realities</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّكَ أَنتَ <span class='hl'>عَلَّـٰمُ</span> ٱلْغُيُوبِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Māʾidah 5:109</span>
+                </div>
+                <p class="verse-en">Indeed, it is You who is Knower of the unseen.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-6" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">أَعْلَمُ</span>
+                    <span class="form-translit">aʿlam</span>
+                    <span class="cat-badge">Elative Adjective (Afʿal)</span>
+                </div>
+                <div class="form-occ-badge">49 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Most Knowing, best aware</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">قَالَ أَتُحَآجُّوٓنَّا فِى ٱللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ ... وَٱللَّهُ <span class='hl'>أَعْلَمُ</span> بِٱلظَّـٰلِمِينَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:139–140</span>
+                </div>
+                <p class="verse-en">And Allah is most knowing of the wrongdoers.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-7" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَـٰلِمٌ</span>
+                    <span class="form-translit">ʿālim</span>
+                    <span class="cat-badge">Active Participle (Singular)</span>
+                </div>
+                <div class="form-occ-badge">13 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Knower</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>عَـٰلِمُ</span> ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ ٱلْكَبِيرُ ٱلْمُتَعَالِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ar-Raʿd 13:9</span>
+                </div>
+                <p class="verse-en">[He is] Knower of the unseen and the witnessed, the Grand, the Exalted.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-8" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَـٰلِمُونَ</span>
+                    <span class="form-translit">ʿālimūn</span>
+                    <span class="cat-badge">Active Participle (Plural)</span>
+                </div>
+                <div class="form-occ-badge">7 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Those who know / have understanding</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَمَا يَعْقِلُهَآ إِلَّا <span class='hl'>ٱلْعَـٰلِمُونَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-ʿAnkabūt 29:43</span>
+                </div>
+                <p class="verse-en">And none will grasp them except those of knowledge.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-9" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَعْلُومٌ</span>
+                    <span class="form-translit">maʿlūm</span>
+                    <span class="cat-badge">Passive Participle (Singular)</span>
+                </div>
+                <div class="form-occ-badge">9 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Known, appointed, fixed</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ٱلْحَجُّ أَشْهُرٌ <span class='hl'>مَّعْلُومَـٰتٌ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:197</span>
+                </div>
+                <p class="verse-en">Hajj is [during] well-known months.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-10" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَعْلُومُونَ</span>
+                    <span class="form-translit">maʿlūmūn</span>
+                    <span class="cat-badge">Passive Participle (Plural)</span>
+                </div>
+                <div class="form-occ-badge">4 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Known / assembled ones</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">لَمَجْمُوعُونَ إِلَىٰ مِيقَـٰتِ يَوْمٍ <span class='hl'>مَّعْلُومٍ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Wāqiʿah 56:50</span>
+                </div>
+                <p class="verse-en">Will indeed be gathered for the appointment of a known Day.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-11" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُعَلَّمٌ</span>
+                    <span class="form-translit">muʿallam</span>
+                    <span class="cat-badge">Passive Participle (Form II)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Tutored, taught (by others)</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ثُمَّ تَوَلَّوْا۟ عَنْهُ وَقَالُوا۟ <span class='hl'>مُعَلَّمٌ</span> مَّجْنُونٌ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ad-Dukhān 44:14</span>
+                </div>
+                <p class="verse-en">Then they turned away from him and said, '[He was] taught [by others], a madman.'</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-12" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَلِمَ</span>
+                    <span class="form-translit">ʿalima</span>
+                    <span class="cat-badge">Form I Verb (فَعِلَ)</span>
+                </div>
+                <div class="form-occ-badge">382 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To know, be aware, recognize</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ٱللَّهُ <span class='hl'>يَعْلَمُ</span> وَأَنتُمْ لَا <span class='hl'>تَعْلَمُونَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:216</span>
+                </div>
+                <p class="verse-en">Allah knows, while you know not.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">قَدْ <span class='hl'>عَلِمَ</span> كُلُّ أُنَاسٍ مَّشْرَبَهُمْ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:60</span>
+                </div>
+                <p class="verse-en">Each people knew its watering place.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-13" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَلَّمَ</span>
+                    <span class="form-translit">ʿallama</span>
+                    <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+                </div>
+                <div class="form-occ-badge">42 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To teach, instruct</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>عَلَّمَ</span> ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-ʿAlaq 96:5</span>
+                </div>
+                <p class="verse-en">Taught man that which he knew not.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alm-14" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">تَعَلَّمَ</span>
+                    <span class="form-translit">taʿallama</span>
+                    <span class="cat-badge">Form V Verb (تَفَعَّلَ)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To learn</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>فَيَتَعَلَّمُونَ</span> مِنْهُمَا مَا يُفَرِّقُونَ بِهِۦ بَيْنَ ٱلْمَرْءِ وَزَوْجِهِۦ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:102</span>
+                </div>
+                <p class="verse-en">And [yet] they learn from them that by which they cause separation between a man and his wife.</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

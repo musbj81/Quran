@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ض ل ل — Ḍ-L-L</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ض ل ل</span> — Ḍ-L-L</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Going astray, losing one's way, error, misguidance, wandering</p>
+    <span class="stats-pill">191 Qur'anic Occurrences across 11 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (11)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (8)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (3)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('dll-1')" dir="rtl" lang="ar"><span>ضَلَالٌ</span><span class="chip-count" dir="ltr">(19)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('dll-2')" dir="rtl" lang="ar"><span>ضَلَالَةٌ</span><span class="chip-count" dir="ltr">(18)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('dll-3')" dir="rtl" lang="ar"><span>ضَآلٌّ</span><span class="chip-count" dir="ltr">(7)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('dll-4')" dir="rtl" lang="ar"><span>ضَآلُّونَ</span><span class="chip-count" dir="ltr">(11)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('dll-5')" dir="rtl" lang="ar"><span>ضَآلِّينَ</span><span class="chip-count" dir="ltr">(10)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('dll-6')" dir="rtl" lang="ar"><span>تَضْلِيلٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('dll-7')" dir="rtl" lang="ar"><span>مُضِلٌّ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('dll-8')" dir="rtl" lang="ar"><span>مُضِلُّونَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('dll-9')" dir="rtl" lang="ar"><span>ضَلَّ</span><span class="chip-count" dir="ltr">(58)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('dll-10')" dir="rtl" lang="ar"><span>أَضَلَّ</span><span class="chip-count" dir="ltr">(64)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('dll-11')" dir="rtl" lang="ar"><span>ضَلَّلَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('dll-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ضَلَالٌ</td>
+          <td class="translit-col">ḍalāl</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+          <td>Straying, error, misguidance</td>
+          <td class="count-col">19</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('dll-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ضَلَالَةٌ</td>
+          <td class="translit-col">ḍalālah</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Feminine Singular)</span></td>
+          <td>Going astray, false way, error</td>
+          <td class="count-col">18</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('dll-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ضَآلٌّ</td>
+          <td class="translit-col">ḍāll</td>
+          <td><span class="cat-badge">Active Participle Form I (Singular)</span></td>
+          <td>Astray, one who has lost the way</td>
+          <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('dll-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ضَآلُّونَ</td>
+          <td class="translit-col">ḍāllūn</td>
+          <td><span class="cat-badge">Active Participle Form I (Nominative Plural)</span></td>
+          <td>Those who are astray</td>
+          <td class="count-col">11</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('dll-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ضَآلِّينَ</td>
+          <td class="translit-col">ḍāllīn</td>
+          <td><span class="cat-badge">Active Participle Form I (Oblique Plural)</span></td>
+          <td>Those who are astray</td>
+          <td class="count-col">10</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('dll-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">تَضْلِيلٌ</td>
+          <td class="translit-col">taḍlīl</td>
+          <td><span class="cat-badge">Verbal Noun / Maṣdar Form II</span></td>
+          <td>Leading astray, causing to err</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('dll-7')">
+          <td class="num-col">7</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُضِلٌّ</td>
+          <td class="translit-col">muḍill</td>
+          <td><span class="cat-badge">Active Participle Form IV (Singular)</span></td>
+          <td>One who leads astray / misleads</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('dll-8')">
+          <td class="num-col">8</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُضِلُّونَ</td>
+          <td class="translit-col">muḍillūn</td>
+          <td><span class="cat-badge">Active Participle Form IV (Plural)</span></td>
+          <td>Misleaders, those who lead others astray</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('dll-9')">
+          <td class="num-col">9</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ضَلَّ</td>
+          <td class="translit-col">ḍalla</td>
+          <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+          <td>To go astray, lose one's way, err</td>
+          <td class="count-col">58</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('dll-10')">
+          <td class="num-col">10</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَضَلَّ</td>
+          <td class="translit-col">aḍalla</td>
+          <td><span class="cat-badge">Form IV Verb (أَفْعَلَ)</span></td>
+          <td>To let go astray, cause to stray</td>
+          <td class="count-col">64</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('dll-11')">
+          <td class="num-col">11</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ضَلَّلَ</td>
+          <td class="translit-col">ḍallala</td>
+          <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+          <td>To deem astray / declare lost</td>
+          <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">191</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="dll-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ضَلَالٌ</span>
+          <span class="form-translit">ḍalāl</span>
+          <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+        </div>
+        <div class="form-occ-badge">19 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Straying, error, misguidance</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">قَالُوا۟ تَٱللَّهِ إِنَّكُمْ لَفِى <span class="hl">ضَلَـٰلِكُمُ</span> ٱلْقَدِيمِ</p>
+          <div class="verse-meta"><span class="verse-ref">Yūsuf 12:95</span></div>
+          <p class="verse-en">They said, 'By Allah, indeed you are in your ancient error.'</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">قُلْ هَلْ نُنَبِّئُكُم بِٱلْأَخْسَرِينَ أَعْمَـٰلًا ۝ ٱلَّذِينَ <span class="hl">ضَلَّ</span> سَعْيُهُمْ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ... وَهُمْ يَحْسَبُونَ أَنَّهُمْ يُحْسِنُونَ صُنْعًا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Kahf 18:103–104</span></div>
+          <p class="verse-en">Say, 'Shall We [believers] inform you of the greatest losers as to [their] deeds? [They are] those whose effort is lost in worldly life...'</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ضَلَالَةٌ</span>
+          <span class="form-translit">ḍalālah</span>
+          <span class="cat-badge">Noun / Maṣdar (Feminine Singular)</span>
+        </div>
+        <div class="form-occ-badge">18 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Going astray, false way, error</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">أُو۟لَـٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ <span class="hl">ٱلضَّلَـٰلَةَ</span> بِٱلْهُدَىٰ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:16</span></div>
+          <p class="verse-en">Those are the ones who have purchased error [in exchange] for guidance.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَوَجَدَكَ <span class="hl">ضَآلًّا</span> فَهَدَىٰ</p>
+          <div class="verse-meta"><span class="verse-ref">Aḍ-Ḍuḥā 93:7</span></div>
+          <p class="verse-en">And He found you lost [unaware of revealed guidance] and guided [you].</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ضَآلٌّ</span>
+          <span class="form-translit">ḍāll</span>
+          <span class="cat-badge">Active Participle Form I (Singular)</span>
+        </div>
+        <div class="form-occ-badge">7 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Astray, one who has lost the way</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَوَجَدَكَ <span class="hl">ضَآلًّا</span> فَهَدَىٰ</p>
+          <div class="verse-meta"><span class="verse-ref">Aḍ-Ḍuḥā 93:7</span></div>
+          <p class="verse-en">And He found you lost [unaware] and guided [you].</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ضَآلُّونَ</span>
+          <span class="form-translit">ḍāllūn</span>
+          <span class="cat-badge">Active Participle Form I (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">11 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Those who are astray</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ثُمَّ إِنَّكُمْ أَيُّهَا <span class="hl">ٱلضَّآلُّونَ</span> ٱلْمُكَذِّبُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Wāqiʿah 56:51</span></div>
+          <p class="verse-en">Then indeed you, O those who are astray [and] who deny [recompense]...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-5" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ضَآلِّينَ</span>
+          <span class="form-translit">ḍāllīn</span>
+          <span class="cat-badge">Active Participle Form I (Oblique Plural)</span>
+        </div>
+        <div class="form-occ-badge">10 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Those who are astray</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا <span class="hl">ٱلضَّآلِّينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Fātiḥah 1:7</span></div>
+          <p class="verse-en">Not of those who have evoked [Your] anger or of those who are astray.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">قَالَ مَن يُّحْىِ ٱلْعِظَـٰمَ وَهِىَ رَمِيمٌ ... وَإِنَّا لَفِى ضَلَـٰلٍ مُّبِينٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Yā-Sīn 36:78</span></div>
+          <p class="verse-en">He says, 'Who will give life to bones while they are disintegrated?'</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-6" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">تَضْلِيلٌ</span>
+          <span class="form-translit">taḍlīl</span>
+          <span class="cat-badge">Verbal Noun / Maṣdar Form II</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Leading astray, causing to err</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى <span class="hl">تَضْلِيلٍ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Fīl 105:2</span></div>
+          <p class="verse-en">Did He not make their plan into misguidance [futility]?</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-7" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُضِلٌّ</span>
+          <span class="form-translit">muḍill</span>
+          <span class="cat-badge">Active Participle Form IV (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> One who leads astray / misleads</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَا كُنتُ مُتَّخِذَ <span class="hl">ٱلْمُضِلِّينَ</span> عَضُدًا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Kahf 18:51</span></div>
+          <p class="verse-en">And I would not have taken the misleaders as assistants.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-8" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُضِلُّونَ</span>
+          <span class="form-translit">muḍillūn</span>
+          <span class="cat-badge">Active Participle Form IV (Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Misleaders, those who lead others astray</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَا كُنتُ مُتَّخِذَ <span class="hl">ٱلْمُضِلِّينَ</span> عَضُدًا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Kahf 18:51</span></div>
+          <p class="verse-en">And I would not have taken the misleaders as assistants.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-9" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ضَلَّ</span>
+          <span class="form-translit">ḍalla</span>
+          <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">58 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To go astray, lose one's way, err</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَن يَتَبَدَّلِ ٱلْكُفْرَ بِٱلْإِيمَـٰنِ فَقَدْ <span class="hl">ضَلَّ</span> سَوَآءَ ٱلسَّبِيلِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:108</span></div>
+          <p class="verse-en">And whoever exchanges faith for disbelief has certainly strayed from the soundness of the way.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">قُلْ إِن <span class="hl">ضَلَلْتُ</span> فَإِنَّمَآ أَضِلُّ عَلَىٰ نَفْسِى</p>
+          <div class="verse-meta"><span class="verse-ref">Sabaʾ 34:50</span></div>
+          <p class="verse-en">Say, 'If I should err, I only err against myself.'</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-10" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَضَلَّ</span>
+          <span class="form-translit">aḍalla</span>
+          <span class="cat-badge">Form IV Verb (أَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">64 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To let go astray, cause to stray</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">كَذَٰلِكَ <span class="hl">يُضِلُّ</span> ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Muddaththir 74:31</span></div>
+          <p class="verse-en">Thus does Allah leave astray whom He wills and guide whom He wills.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">رَبَّنَآ إِنَّهُمْ <span class="hl">أَضَلُّونَا</span> فَـَٔاتِهِمْ عَذَابًا ضِعْفًا مِّنَ ٱلنَّارِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aḥzāb 33:67</span></div>
+          <p class="verse-en">Our Lord, indeed they misled us, so give them double punishment from the Fire.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dll-11" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ضَلَّلَ</span>
+          <span class="form-translit">ḍallala</span>
+          <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To deem astray / declare lost</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَقَالُوا۟ أَءِذَا <span class="hl">ضَلَلْنَا</span> فِى ٱلْأَرْضِ أَءِنَّا لَفِى خَلْقٍ جَدِيدٍ</p>
+          <div class="verse-meta"><span class="verse-ref">As-Sajdah 32:10</span></div>
+          <p class="verse-en">And they say, 'When we are lost within the earth, will we indeed be [recreated] in a new creation?'</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: م ل ك — M-L-K</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">م ل ك</span> — M-L-K</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Sovereignty, dominion, kingship, possession, angel/messenger</p>
+    <span class="stats-pill">206 Qur'anic Occurrences across 10 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (10)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (9)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (1)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-1')" dir="rtl" lang="ar">
+            <span>مُلْكٌ</span>
+            <span class="chip-count" dir="ltr">(48)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-2')" dir="rtl" lang="ar">
+            <span>مَلِكٌ</span>
+            <span class="chip-count" dir="ltr">(13)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-3')" dir="rtl" lang="ar">
+            <span>مُلُوكٌ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-4')" dir="rtl" lang="ar">
+            <span>مَلَكٌ</span>
+            <span class="chip-count" dir="ltr">(13)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-5')" dir="rtl" lang="ar">
+            <span>مَلَـٰٓئِكَةٌ</span>
+            <span class="chip-count" dir="ltr">(75)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-6')" dir="rtl" lang="ar">
+            <span>مَلَكُوتٌ</span>
+            <span class="chip-count" dir="ltr">(4)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-7')" dir="rtl" lang="ar">
+            <span>مَـٰلِكٌ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-8')" dir="rtl" lang="ar">
+            <span>مَـٰلِكُونَ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('mlk-9')" dir="rtl" lang="ar">
+            <span>مَمْلُوكٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('mlk-10')" dir="rtl" lang="ar">
+            <span>مَلَكَ</span>
+            <span class="chip-count" dir="ltr">(47)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('mlk-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُلْكٌ</td>
+            <td class="translit-col">mulk</td>
+            <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+            <td>Sovereignty, dominion, kingdom</td>
+            <td class="count-col">48</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('mlk-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَلِكٌ</td>
+            <td class="translit-col">malik</td>
+            <td><span class="cat-badge">Noun / Adjective (Singular)</span></td>
+            <td>King, Sovereign</td>
+            <td class="count-col">13</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('mlk-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُلُوكٌ</td>
+            <td class="translit-col">mulūk</td>
+            <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+            <td>Kings</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('mlk-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَلَكٌ</td>
+            <td class="translit-col">malak</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Angel</td>
+            <td class="count-col">13</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('mlk-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَلَـٰٓئِكَةٌ</td>
+            <td class="translit-col">malāʾikah</td>
+            <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+            <td>Angels</td>
+            <td class="count-col">75</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('mlk-6')">
+            <td class="num-col">6</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَلَكُوتٌ</td>
+            <td class="translit-col">malakūt</td>
+            <td><span class="cat-badge">Intensive Noun (Faʿalūt)</span></td>
+            <td>Supreme dominion, realm</td>
+            <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('mlk-7')">
+            <td class="num-col">7</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَـٰلِكٌ</td>
+            <td class="translit-col">mālik</td>
+            <td><span class="cat-badge">Active Participle (Singular)</span></td>
+            <td>Owner, Master, Sovereign</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('mlk-8')">
+            <td class="num-col">8</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَـٰلِكُونَ</td>
+            <td class="translit-col">mālikūn</td>
+            <td><span class="cat-badge">Active Participle (Plural)</span></td>
+            <td>Owners, possessors</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('mlk-9')">
+            <td class="num-col">9</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَمْلُوكٌ</td>
+            <td class="translit-col">mamlūk</td>
+            <td><span class="cat-badge">Passive Participle (Form I)</span></td>
+            <td>Owned, enslaved</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('mlk-10')">
+            <td class="num-col">10</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَلَكَ</td>
+            <td class="translit-col">malaka</td>
+            <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+            <td>To possess, own, have power over</td>
+            <td class="count-col">47</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">206</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="mlk-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُلْكٌ</span>
+                    <span class="form-translit">mulk</span>
+                    <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+                </div>
+                <div class="form-occ-badge">48 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Sovereignty, dominion, kingdom</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">تَبَـٰرَكَ ٱلَّذِى بِيَدِهِ <span class='hl'>ٱلْمُلْكُ</span> وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Mulk 67:1</span>
+                </div>
+                <p class="verse-en">Blessed is He in whose hand is dominion, and He is over all things competent.</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَلِكٌ</span>
+                    <span class="form-translit">malik</span>
+                    <span class="cat-badge">Noun / Adjective (Singular)</span>
+                </div>
+                <div class="form-occ-badge">13 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> King, Sovereign</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">فَتَعَـٰلَى ٱللَّهُ <span class='hl'>ٱلْمَلِكُ</span> ٱلْحَقُّ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ṭā-Hā 20:114</span>
+                </div>
+                <p class="verse-en">So high [above all] is Allah, the Sovereign, the Truth.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>مَلِكِ</span> ٱلنَّاسِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">An-Nās 114:2</span>
+                </div>
+                <p class="verse-en">The Sovereign of mankind.</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُلُوكٌ</span>
+                    <span class="form-translit">mulūk</span>
+                    <span class="cat-badge">Noun (Broken Plural)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Kings</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّ <span class='hl'>ٱلْمُلُوكَ</span> إِذَا دَخَلُوا۟ قَرْيَةً أَفْسَدُوهَا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">An-Naml 27:34</span>
+                </div>
+                <p class="verse-en">Indeed kings — when they enter a city, they ruin it.</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-4" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَلَكٌ</span>
+                    <span class="form-translit">malak</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">13 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Angel</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">مَا هَـٰذَا بَشَرًا إِنْ هَـٰذَآ إِلَّا <span class='hl'>مَلَكٌ</span> كَرِيمٌ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Yūsuf 12:31</span>
+                </div>
+                <p class="verse-en">This is not a human being; this is none but a noble angel.</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-5" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَلَـٰٓئِكَةٌ</span>
+                    <span class="form-translit">malāʾikah</span>
+                    <span class="cat-badge">Noun (Broken Plural)</span>
+                </div>
+                <div class="form-occ-badge">75 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Angels</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَإِذْ قُلْنَا <span class='hl'>لِلْمَلَـٰٓئِكَةِ</span> ٱسْجُدُوا۟ لِـَٔادَمَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:34</span>
+                </div>
+                <p class="verse-en">And [mention] when We said to the angels, 'Prostrate before Adam.'</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-6" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَلَكُوتٌ</span>
+                    <span class="form-translit">malakūt</span>
+                    <span class="cat-badge">Intensive Noun (Faʿalūt)</span>
+                </div>
+                <div class="form-occ-badge">4 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Supreme dominion, realm</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">فَسُبْحَـٰنَ ٱلَّذِى بِيَدِهِۦ <span class='hl'>مَلَكُوتُ</span> كُلِّ شَىْءٍ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Yā-Sīn 36:83</span>
+                </div>
+                <p class="verse-en">So exalted is He in whose hand is the realm of all things.</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-7" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَـٰلِكٌ</span>
+                    <span class="form-translit">mālik</span>
+                    <span class="cat-badge">Active Participle (Singular)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Owner, Master, Sovereign</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>مَـٰلِكِ</span> يَوْمِ ٱلدِّينِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:4</span>
+                </div>
+                <p class="verse-en">Sovereign of the Day of Recompense.</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-8" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَـٰلِكُونَ</span>
+                    <span class="form-translit">mālikūn</span>
+                    <span class="cat-badge">Active Participle (Plural)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Owners, possessors</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">فَهُمْ لَهَا <span class='hl'>مَـٰلِكُونَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Yā-Sīn 36:71</span>
+                </div>
+                <p class="verse-en">And they are their owners.</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-9" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَمْلُوكٌ</span>
+                    <span class="form-translit">mamlūk</span>
+                    <span class="cat-badge">Passive Participle (Form I)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Owned, enslaved</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ضَرَبَ ٱللَّهُ مَثَلًا عَبْدًا <span class='hl'>مَّمْلُوكًا</span> لَّا يَقْدِرُ عَلَىٰ شَىْءٍ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">An-Naḥl 16:75</span>
+                </div>
+                <p class="verse-en">Allah presents an example: a slave [who is] owned and unable to do a thing.</p>
+            </div>
+            </div>
+        </section>
+        <section id="mlk-10" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَلَكَ</span>
+                    <span class="form-translit">malaka</span>
+                    <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">47 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To possess, own, have power over</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">قُل لَّآ <span class='hl'>أَمْلِكُ</span> لِنَفْسِى نَفْعًا وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Aʿrāf 7:188</span>
+                </div>
+                <p class="verse-en">Say, 'I hold not for myself [the power of] benefit or harm, except what Allah has willed.'</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

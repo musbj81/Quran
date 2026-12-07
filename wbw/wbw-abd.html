@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ع ب د — ʿ-B-D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah 1:5)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ع ب د</span> — ʿ-B-D</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Worship, servitude, devotion, obedience, servant/slave of Allah</p>
+    <span class="stats-pill">275 Qur'anic Occurrences across 9 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (9)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (7)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (2)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('abd-1')" dir="rtl" lang="ar">
+            <span>عَبْدٌ</span>
+            <span class="chip-count" dir="ltr">(29)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('abd-2')" dir="rtl" lang="ar">
+            <span>عِبَادٌ</span>
+            <span class="chip-count" dir="ltr">(97)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('abd-3')" dir="rtl" lang="ar">
+            <span>عَبِيدٌ</span>
+            <span class="chip-count" dir="ltr">(5)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('abd-4')" dir="rtl" lang="ar">
+            <span>عِبَادَةٌ</span>
+            <span class="chip-count" dir="ltr">(9)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('abd-5')" dir="rtl" lang="ar">
+            <span>عَـٰبِدٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('abd-6')" dir="rtl" lang="ar">
+            <span>عَـٰبِدُونَ</span>
+            <span class="chip-count" dir="ltr">(10)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('abd-7')" dir="rtl" lang="ar">
+            <span>عَـٰبِدَٰتٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('abd-8')" dir="rtl" lang="ar">
+            <span>عَبَدَ</span>
+            <span class="chip-count" dir="ltr">(122)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('abd-9')" dir="rtl" lang="ar">
+            <span>عَبَّدَ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('abd-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَبْدٌ</td>
+            <td class="translit-col">ʿabd</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Servant, worshipper, slave</td>
+            <td class="count-col">29</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('abd-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عِبَادٌ</td>
+            <td class="translit-col">ʿibād</td>
+            <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+            <td>Servants, worshippers (of Allah)</td>
+            <td class="count-col">97</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('abd-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَبِيدٌ</td>
+            <td class="translit-col">ʿabīd</td>
+            <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+            <td>Slaves, servants (used in contexts of absolute divine justice)</td>
+            <td class="count-col">5</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('abd-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عِبَادَةٌ</td>
+            <td class="translit-col">ʿibādah</td>
+            <td><span class="cat-badge">Verbal Noun / Maṣdar</span></td>
+            <td>Worship, servitude, devotion</td>
+            <td class="count-col">9</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('abd-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَـٰبِدٌ</td>
+            <td class="translit-col">ʿābid</td>
+            <td><span class="cat-badge">Active Participle (Singular)</span></td>
+            <td>Worshipper</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('abd-6')">
+            <td class="num-col">6</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَـٰبِدُونَ</td>
+            <td class="translit-col">ʿābidūn</td>
+            <td><span class="cat-badge">Active Participle (Sound Masc. Plural)</span></td>
+            <td>Worshippers</td>
+            <td class="count-col">10</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('abd-7')">
+            <td class="num-col">7</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَـٰبِدَٰتٌ</td>
+            <td class="translit-col">ʿābidāt</td>
+            <td><span class="cat-badge">Active Participle (Sound Fem. Plural)</span></td>
+            <td>Devoutly worshipping women</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('abd-8')">
+            <td class="num-col">8</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَبَدَ</td>
+            <td class="translit-col">ʿabada</td>
+            <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+            <td>To worship, serve</td>
+            <td class="count-col">122</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('abd-9')">
+            <td class="num-col">9</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَبَّدَ</td>
+            <td class="translit-col">ʿabbada</td>
+            <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+            <td>To enslave, subjugate</td>
+            <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">275</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="abd-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَبْدٌ</span>
+                    <span class="form-translit">ʿabd</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">29 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Servant, worshipper, slave</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">سُبْحَـٰنَ ٱلَّذِىٓ أَسْرَىٰ <span class='hl'>بِعَبْدِهِۦ</span> لَيْلًا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Isrāʾ 17:1</span>
+                </div>
+                <p class="verse-en">Exalted is He who took His Servant by night.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ <span class='hl'>عَبْدِنَا</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:23</span>
+                </div>
+                <p class="verse-en">And if you are in doubt about what We have sent down upon Our Servant...</p>
+            </div>
+            </div>
+        </section>
+        <section id="abd-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عِبَادٌ</span>
+                    <span class="form-translit">ʿibād</span>
+                    <span class="cat-badge">Noun (Broken Plural)</span>
+                </div>
+                <div class="form-occ-badge">97 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Servants, worshippers (of Allah)</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَإِذَا سَأَلَكَ <span class='hl'>عِبَادِى</span> عَنِّى فَإِنِّى قَرِيبٌ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:186</span>
+                </div>
+                <p class="verse-en">And when My servants ask you concerning Me — indeed I am near.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>وَعِبَادُ</span> ٱلرَّحْمَـٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Furqān 25:63</span>
+                </div>
+                <p class="verse-en">And the servants of the Most Merciful are those who walk upon the earth easily.</p>
+            </div>
+            </div>
+        </section>
+        <section id="abd-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَبِيدٌ</span>
+                    <span class="form-translit">ʿabīd</span>
+                    <span class="cat-badge">Noun (Broken Plural)</span>
+                </div>
+                <div class="form-occ-badge">5 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Slaves, servants (used in contexts of absolute divine justice)</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَأَنَّ ٱللَّهَ لَيْسَ بِظَلَّامٍ <span class='hl'>لِّلْعَبِيدِ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Āli ʿImrān 3:182</span>
+                </div>
+                <p class="verse-en">And that Allah is not ever unjust to [His] servants.</p>
+            </div>
+            </div>
+        </section>
+        <section id="abd-4" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عِبَادَةٌ</span>
+                    <span class="form-translit">ʿibādah</span>
+                    <span class="cat-badge">Verbal Noun / Maṣdar</span>
+                </div>
+                <div class="form-occ-badge">9 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Worship, servitude, devotion</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">فَٱعْبُدْهُ وَٱصْطَبِرْ <span class='hl'>لِعِبَـٰدَتِهِۦ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Maryam 19:65</span>
+                </div>
+                <p class="verse-en">So worship Him and have patience for His worship.</p>
+            </div>
+            </div>
+        </section>
+        <section id="abd-5" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَـٰبِدٌ</span>
+                    <span class="form-translit">ʿābid</span>
+                    <span class="cat-badge">Active Participle (Singular)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Worshipper</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَلَآ أَنَا۠ <span class='hl'>عَابِدٌ</span> مَّا عَبَدتُّمْ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Kāfirūn 109:4</span>
+                </div>
+                <p class="verse-en">Nor will I be a worshipper of what you worship.</p>
+            </div>
+            </div>
+        </section>
+        <section id="abd-6" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَـٰبِدُونَ</span>
+                    <span class="form-translit">ʿābidūn</span>
+                    <span class="cat-badge">Active Participle (Sound Masc. Plural)</span>
+                </div>
+                <div class="form-occ-badge">10 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Worshippers</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَنَحْنُ لَهُۥ <span class='hl'>عَـٰبِدُونَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:138</span>
+                </div>
+                <p class="verse-en">And we are worshippers of Him.</p>
+            </div>
+            </div>
+        </section>
+        <section id="abd-7" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَـٰبِدَٰتٌ</span>
+                    <span class="form-translit">ʿābidāt</span>
+                    <span class="cat-badge">Active Participle (Sound Fem. Plural)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Devoutly worshipping women</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">مُسْلِمَـٰتٍ مُّؤْمِنَـٰتٍ قَـٰنِتَـٰتٍ تَـٰٓئِبَـٰتٍ <span class='hl'>عَـٰبِدَٰتٍ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">At-Taḥrīm 66:5</span>
+                </div>
+                <p class="verse-en">Muslim, believing, devout, repentant, worshipping...</p>
+            </div>
+            </div>
+        </section>
+        <section id="abd-8" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَبَدَ</span>
+                    <span class="form-translit">ʿabada</span>
+                    <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">122 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To worship, serve</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِيَّاكَ <span class='hl'>نَعْبُدُ</span> وَإِيَّاكَ نَسْتَعِينُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:5</span>
+                </div>
+                <p class="verse-en">It is You we worship and You we ask for help.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا <span class='hl'>لِيَعْبُدُونِ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Adh-Dhāriyāt 51:56</span>
+                </div>
+                <p class="verse-en">And I did not create the jinn and mankind except to worship Me.</p>
+            </div>
+            </div>
+        </section>
+        <section id="abd-9" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَبَّدَ</span>
+                    <span class="form-translit">ʿabbada</span>
+                    <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To enslave, subjugate</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَتِلْكَ نِعْمَةٌ تَمُنُّهَا عَلَىَّ أَنْ <span class='hl'>عَبَّدتَّ</span> بَنِىٓ إِسْرَٰٓءِيلَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ash-Shuʿarāʾ 26:22</span>
+                </div>
+                <p class="verse-en">And is this a favor of which you remind me — that you have enslaved the Children of Israel?</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ك ت ب — K-T-B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ك ت ب</span> — K-T-B</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Writing, recording, prescribing, decreeing, book/scripture, scribe</p>
+    <span class="stats-pill">319 Qur'anic Occurrences across 7 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (7)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (5)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (2)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('ktb-1')" dir="rtl" lang="ar"><span>كِتَـٰبٌ</span><span class="chip-count" dir="ltr">(230)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('ktb-2')" dir="rtl" lang="ar"><span>كُتُبٌ</span><span class="chip-count" dir="ltr">(26)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('ktb-3')" dir="rtl" lang="ar"><span>كِتَـٰبَـٰتٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('ktb-4')" dir="rtl" lang="ar"><span>كَاتِبٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('ktb-5')" dir="rtl" lang="ar"><span>كَاتِبِينَ</span><span class="chip-count" dir="ltr">(3)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('ktb-6')" dir="rtl" lang="ar"><span>كَتَبَ</span><span class="chip-count" dir="ltr">(57)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('ktb-7')" dir="rtl" lang="ar"><span>ٱكْتَتَبَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('ktb-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">كِتَـٰبٌ</td>
+          <td class="translit-col">kitāb</td>
+          <td><span class="cat-badge">Noun (Singular)</span></td>
+          <td>Book, scripture, record, prescribed term</td>
+          <td class="count-col">230</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('ktb-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">كُتُبٌ</td>
+          <td class="translit-col">kutub</td>
+          <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+          <td>Books, scriptures, written records</td>
+          <td class="count-col">26</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('ktb-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">كِتَـٰبَـٰتٌ</td>
+          <td class="translit-col">kitābāt</td>
+          <td><span class="cat-badge">Noun (Sound Feminine Plural)</span></td>
+          <td>Writings, recorded accounts</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('ktb-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">كَاتِبٌ</td>
+          <td class="translit-col">kātib</td>
+          <td><span class="cat-badge">Active Participle Form I (Singular)</span></td>
+          <td>Writer, scribe</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('ktb-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">كَاتِبِينَ</td>
+          <td class="translit-col">kātibīn</td>
+          <td><span class="cat-badge">Active Participle Form I (Oblique Plural)</span></td>
+          <td>Writers, scribes, recorders</td>
+          <td class="count-col">3</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('ktb-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">كَتَبَ</td>
+          <td class="translit-col">kataba</td>
+          <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+          <td>To write, record, prescribe, decree</td>
+          <td class="count-col">57</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('ktb-7')">
+          <td class="num-col">7</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ٱكْتَتَبَ</td>
+          <td class="translit-col">iktataba</td>
+          <td><span class="cat-badge">Form VIII Verb (ٱفْتَعَلَ)</span></td>
+          <td>To have written down / copy out</td>
+          <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">319</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="ktb-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">كِتَـٰبٌ</span>
+          <span class="form-translit">kitāb</span>
+          <span class="cat-badge">Noun (Singular)</span>
+        </div>
+        <div class="form-occ-badge">230 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Book, scripture, record, prescribed term</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ذَٰلِكَ <span class="hl">ٱلْكِتَـٰبُ</span> لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:2</span></div>
+          <p class="verse-en">This is the Book about which there is no doubt, a guidance for those conscious of Allah.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَيُعَلِّمُهُ <span class="hl">ٱلْكِتَـٰبَ</span> وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ</p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:48</span></div>
+          <p class="verse-en">And He will teach him writing and wisdom and the Torah and the Gospel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ktb-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">كُتُبٌ</span>
+          <span class="form-translit">kutub</span>
+          <span class="cat-badge">Noun (Broken Plural)</span>
+        </div>
+        <div class="form-occ-badge">26 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Books, scriptures, written records</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَـٰٓئِكَتِهِۦ <span class="hl">وَكُتُبِهِۦ</span> وَرُسُلِهِۦ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:285</span></div>
+          <p class="verse-en">All of them have believed in Allah and His angels and His books and His messengers.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فِيهَا <span class="hl">كُتُبٌ</span> قَيِّمَةٌ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Bayyinah 98:3</span></div>
+          <p class="verse-en">Within which are correct [and upright] scriptures.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ktb-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">كِتَـٰبَـٰتٌ</span>
+          <span class="form-translit">kitābāt</span>
+          <span class="cat-badge">Noun (Sound Feminine Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Writings, recorded accounts</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">مَا لِهَـٰذَا <span class="hl">ٱلْكِتَـٰبِ</span> لَا يُغَادِرُ صَغِيرَةً وَلَا كَبِيرَةً إِلَّآ أَحْصَىٰهَا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Kahf 18:49</span></div>
+          <p class="verse-en">What is [the matter] with this book that it leaves neither small nor great except that it has enumerated it?</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ktb-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">كَاتِبٌ</span>
+          <span class="form-translit">kātib</span>
+          <span class="cat-badge">Active Participle Form I (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Writer, scribe</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَا يَأْبَ <span class="hl">كَاتِبٌ</span> أَن يَكْتُبَ كَمَا عَلَّمَهُ ٱللَّهُ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:282</span></div>
+          <p class="verse-en">And let not a writer refuse to write as Allah has taught him.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ktb-5" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">كَاتِبِينَ</span>
+          <span class="form-translit">kātibīn</span>
+          <span class="cat-badge">Active Participle Form I (Oblique Plural)</span>
+        </div>
+        <div class="form-occ-badge">3 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Writers, scribes, recorders</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">كِرَامًا <span class="hl">كَـٰتِبِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Infiṭār 82:11</span></div>
+          <p class="verse-en">Noble recorders.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ktb-6" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">كَتَبَ</span>
+          <span class="form-translit">kataba</span>
+          <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">57 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To write, record, prescribe, decree</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ <span class="hl">كُتِبَ</span> عَلَيْكُمُ ٱلصِّيَامُ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:183</span></div>
+          <p class="verse-en">O you who have believed, decreed upon you is fasting.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar"><span class="hl">كَتَبَ</span> رَبُّكُمْ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anʿām 6:54</span></div>
+          <p class="verse-en">Your Lord has decreed upon Himself mercy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ktb-7" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ٱكْتَتَبَ</span>
+          <span class="form-translit">iktataba</span>
+          <span class="cat-badge">Form VIII Verb (ٱفْتَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To have written down / copy out</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَهِىَ <span class="hl">تُكْتَتَبُ</span> بُكْرَةً وَأَصِيلًا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Furqān 25:5</span></div>
+          <p class="verse-en">And it is written down for him morning and evening.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

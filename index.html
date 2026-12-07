@@ -3,86 +3,208 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Qur'anic WBW &amp; Surah Study Library</title>
+<title>Qur'an Word-by-Word &amp; Root Study Index</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FADADA;
+    --surface: #FFFDF9;
+    --surface-2: #F3ECE0;
+    --text: #1F1B16;
+    --text-muted: #5C5346;
+    --accent: #7C4D25;
+    --accent-soft: rgba(124, 77, 37, 0.12);
+    --border: #E0D5C3;
+  }
+  [data-theme="dark"] {
+    --bg: #3B1014;
+    --surface: #1A1F27;
+    --surface-2: #222832;
+    --text: #F1EDE4;
+    --text-muted: #A7A094;
+    --accent: #E2A86B;
+    --accent-soft: rgba(226, 168, 107, 0.16);
+    --border: #2F3744;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 24px 16px 64px;
+  }
+  .container { max-width: 1080px; margin: 0 auto; }
+  .header-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .title-ar {
+    font-family: 'Scheherazade New', serif;
+    font-size: 2.3rem;
+    line-height: 1.8;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .title-en { font-size: 1.75rem; font-weight: 700; margin-bottom: 6px; }
+  .subtitle { color: var(--text-muted); font-size: 0.98rem; }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 8px 15px;
+    border-radius: 9px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn:hover, .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.primary { color: #12151A; }
+  .section-heading { font-size: 1.15rem; font-weight: 700; margin: 24px 0 12px; }
+  .pages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .page-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 18px 20px;
+    text-decoration: none;
+    color: var(--text);
+    transition: all 0.15s;
+  }
+  .page-card:hover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-2px); }
+  .card-ar {
+    font-family: 'Scheherazade New', serif;
+    font-size: 1.85rem;
+    line-height: 1.85;
+    font-weight: 700;
+    color: var(--accent);
+    text-align: right;
+  }
+  .card-title { font-size: 1.02rem; font-weight: 700; margin-top: 4px; }
+  .card-meta { font-size: 0.84rem; color: var(--text-muted); margin-top: 4px; }
+  .roots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .root-card {
+    text-decoration: none;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .root-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .root-ar {
+    font-family: 'Scheherazade New', serif;
+    font-size: 1.7rem;
+    line-height: 1.85;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .root-en { font-size: 0.82rem; font-weight: 700; }
+</style>
 </head>
 <body>
-<header>
-  <div class="container header-flex">
-    <div class="title-block">
-      <h1>Qur'anic WBW &amp; Surah Study Library</h1>
-      <p>Complete flat study library covering Surah Al-Fatihah, Surah Al-Baqarah, Surah Ali 'Imran &amp; 20 WBW roots</p>
+<div class="container">
+  <header class="header-card">
+    <div>
+      <div class="title-ar" dir="rtl" lang="ar">فِهْرِسُ ٱلْقُرْءَانِ ٱلْكَرِيمِ</div>
+      <h1 class="title-en">Mushaf Pages, WBW Roots &amp; Vocabulary Index</h1>
+      <p class="subtitle">Complete study directory with Mushaf pages, 26 linked root/stem analysis pages, and sortable vocabulary list.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+        <a href="vocab-list.html" class="btn primary">Open Sortable Vocab List ↗</a>
+      </div>
     </div>
-    <div class="nav-actions">
-      <a href="surah/surah-fatihah.html" class="btn">Al-Fatihah (1:1–1:7)</a>
-      <a href="surah/baqarah-pages.html" class="btn">Al-Baqarah (Pages 2–49)</a>
-      <a href="surah/imran-pages.html" class="btn">Ali 'Imran (Pages 50–76)</a>
-      <a href="vocab-directory.html" class="btn btn-primary">Vocab Directory</a>
-      <button type="button" class="btn" id="themeToggle">Dark Mode</button>
-    </div>
+    <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+  </header>
+
+  <div class="section-heading">Mushaf Pages</div>
+  <div class="pages-grid">
+    <a href="pages/page1.html" class="page-card">
+      <div class="card-ar" dir="rtl" lang="ar">سُورَةُ ٱلْفَاتِحَةِ</div>
+      <div class="card-title">Surah Al-Fatihah - Juz 1 - Page 1</div>
+      <div class="card-meta">1:1–1:7 • English &amp; Malay toggle</div>
+    </a>
+    <a href="pages/page2.html" class="page-card">
+      <div class="card-ar" dir="rtl" lang="ar">سُورَةُ ٱلْبَقَرَةِ</div>
+      <div class="card-title">Surah Al-Baqarah - Juz 1 - Page 2</div>
+      <div class="card-meta">2:1–2:5 • English &amp; Malay toggle</div>
+    </a>
+    <a href="pages/page3.html" class="page-card">
+      <div class="card-ar" dir="rtl" lang="ar">سُورَةُ ٱلْبَقَرَةِ</div>
+      <div class="card-title">Surah Al-Baqarah - Juz 1 - Page 3</div>
+      <div class="card-meta">2:6–2:16</div>
+    </a>
+    <a href="pages/page4.html" class="page-card">
+      <div class="card-ar" dir="rtl" lang="ar">سُورَةُ ٱلْبَقَرَةِ</div>
+      <div class="card-title">Surah Al-Baqarah - Juz 1 - Page 4</div>
+      <div class="card-meta">2:17–2:24</div>
+    </a>
   </div>
-</header>
-<main class="container">
-  <section class="surah-hub" aria-label="Surah Study Pages">
-    <a href="surah/surah-fatihah.html" class="surah-card">
-      <div>
-        <div class="surah-card-top">
-          <span class="surah-ar-title ar">سُورَةُ الْفَاتِحَةِ</span>
-          <span class="surah-pill">Page 1 &middot; 7 Ayat</span>
-        </div>
-        <h2>Surah Al-Fatihah — Word-by-Word</h2>
-        <p>All 7 verses (1:1–1:7) with English &amp; Malay word meanings and links to WBW root pages.</p>
-      </div>
-      <div class="surah-cta">Open Surah Al-Fatihah &rarr;</div>
-    </a>
 
-    <a href="surah/baqarah-pages.html" class="surah-card">
-      <div>
-        <div class="surah-card-top">
-          <span class="surah-ar-title ar">سُورَةُ الْبَقَرَةِ</span>
-          <span class="surah-pill">Pages 2–49 (48 Pages)</span>
-        </div>
-        <h2>Surah Al-Baqarah — Mushaf Pages</h2>
-        <p>Browse all 48 Mushaf pages (Ayat 2:1–2:286) with previous and next page navigation.</p>
-      </div>
-      <div class="surah-cta">Open Al-Baqarah Pages &rarr;</div>
-    </a>
-
-    <a href="surah/imran-pages.html" class="surah-card">
-      <div>
-        <div class="surah-card-top">
-          <span class="surah-ar-title ar">سُورَةُ آلِ عِمْرَانَ</span>
-          <span class="surah-pill">Pages 50–76 (27 Pages)</span>
-        </div>
-        <h2>Surah Ali 'Imran — Mushaf Pages</h2>
-        <p>Browse all 27 Mushaf pages (Ayat 3:1–3:200) with previous and next page navigation.</p>
-      </div>
-      <div class="surah-cta">Open Ali 'Imran Pages &rarr;</div>
-    </a>
-  </section>
-
-  <div class="stats-grid">
-    <div class="stat-card">
-      <div class="val">1 Surah</div>
-      <div class="lbl">Al-Fatihah (1:1–1:7)</div>
-    </div>
-    <div class="stat-card">
-      <div class="val">48 Pages</div>
-      <div class="lbl">Al-Baqarah (2–49)</div>
-    </div>
-    <div class="stat-card">
-      <div class="val">27 Pages</div>
-      <div class="lbl">Ali 'Imran (50–76)</div>
-    </div>
-    <div class="stat-card">
-      <div class="val">20 Pages</div>
-      <div class="lbl">WBW Root Concordance</div>
-    </div>
+  <div class="section-heading">WBW Root &amp; Stem Pages (26)</div>
+  <div class="roots-grid">
+    <a href="wbw/wbw-alh.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">أ ل ه</span><span class="root-en">A-L-H (2,851)</span></a>
+    <a href="wbw/wbw-akr.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">أ خ ر</span><span class="root-en">A-Kh-R (250)</span></a>
+    <a href="wbw/wbw-rbb.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ر ب ب</span><span class="root-en">R-B-B (980)</span></a>
+    <a href="wbw/wbw-rzq.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ر ز ق</span><span class="root-en">R-Z-Q (123)</span></a>
+    <a href="wbw/wbw-rhm.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ر ح م</span><span class="root-en">R-Ḥ-M (339)</span></a>
+    <a href="wbw/wbw-smw.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">س م و</span><span class="root-en">S-M-W (381)</span></a>
+    <a href="wbw/wbw-srt.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ص ر ط</span><span class="root-en">Ṣ-R-Ṭ (45)</span></a>
+    <a href="wbw/wbw-slw.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ص ل و</span><span class="root-en">Ṣ-L-W (99)</span></a>
+    <a href="wbw/wbw-dll.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ض ل ل</span><span class="root-en">Ḍ-L-L (191)</span></a>
+    <a href="wbw/wbw-alm.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ع ل م</span><span class="root-en">ʿ-L-M (854)</span></a>
+    <a href="wbw/wbw-abd.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ع ب د</span><span class="root-en">ʿ-B-D (275)</span></a>
+    <a href="wbw/wbw-awn.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ع و ن</span><span class="root-en">ʿ-W-N (12)</span></a>
+    <a href="wbw/wbw-gyr.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">غ ي ر</span><span class="root-en">Gh-Y-R (154)</span></a>
+    <a href="wbw/wbw-gdb.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">غ ض ب</span><span class="root-en">Gh-Ḍ-B (24)</span></a>
+    <a href="wbw/wbw-gyb.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">غ ي ب</span><span class="root-en">Gh-Y-B (60)</span></a>
+    <a href="wbw/wbw-flh.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ف ل ح</span><span class="root-en">F-L-Ḥ (40)</span></a>
+    <a href="wbw/wbw-qwm.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ق و م</span><span class="root-en">Q-W-M (660)</span></a>
+    <a href="wbw/wbw-qbl.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ق ب ل</span><span class="root-en">Q-B-L (294)</span></a>
+    <a href="wbw/wbw-mlk.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">م ل ك</span><span class="root-en">M-L-K (206)</span></a>
+    <a href="wbw/wbw-nam.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ن ع م</span><span class="root-en">N-ʿ-M (140)</span></a>
+    <a href="wbw/wbw-nfq.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ن ف ق</span><span class="root-en">N-F-Q (74)</span></a>
+    <a href="wbw/wbw-nzl.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ن ز ل</span><span class="root-en">N-Z-L (293)</span></a>
+    <a href="wbw/wbw-hdy.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ه د ي</span><span class="root-en">H-D-Y (316)</span></a>
+    <a href="wbw/wbw-ywm.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ي و م</span><span class="root-en">Y-W-M (475)</span></a>
+    <a href="wbw/wbw-yqn.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">ي ق ن</span><span class="root-en">Y-Q-N (26)</span></a>
+    <a href="wbw/wbw-iyya.html" class="root-card"><span class="root-ar" dir="rtl" lang="ar">إ ي ي ا</span><span class="root-en">Iyyā (24)</span></a>
   </div>
-</main>
-<script src="assets/app.js"></script>
+</div>
+<script>
+  function toggleTheme() {
+    const isDark = document.body.getAttribute('data-theme') === 'dark';
+    document.body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    document.getElementById('themeBtn').textContent = isDark ? 'Dark Mode' : 'Light Mode';
+  }
+</script>
 </body>
 </html>

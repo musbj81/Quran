@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: غ ي ر — Gh-Y-R</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">غ ي ر</span> — Gh-Y-R</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Other than, different, alteration, change, non-/without</p>
+    <span class="stats-pill">154 Qur'anic Occurrences across 4 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (4)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (2)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (2)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('gyr-1')" dir="rtl" lang="ar"><span>غَيْرٌ</span><span class="chip-count" dir="ltr">(147)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('gyr-2')" dir="rtl" lang="ar"><span>مُغَيِّرِينَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('gyr-3')" dir="rtl" lang="ar"><span>غَيَّرَ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('gyr-4')" dir="rtl" lang="ar"><span>يُغَيِّرُ</span><span class="chip-count" dir="ltr">(4)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('gyr-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَيْرٌ</td>
+          <td class="translit-col">ghayr</td>
+          <td><span class="cat-badge">Noun / Particle of Difference</span></td>
+          <td>Other than, different, not, without</td>
+          <td class="count-col">147</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('gyr-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُغَيِّرِينَ</td>
+          <td class="translit-col">mughayyirīn</td>
+          <td><span class="cat-badge">Active Participle Form II (Plural)</span></td>
+          <td>Those who alter / change</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('gyr-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">غَيَّرَ</td>
+          <td class="translit-col">ghayyara</td>
+          <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+          <td>To change, alter (past/perfect)</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('gyr-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">يُغَيِّرُ</td>
+          <td class="translit-col">yughayyiru</td>
+          <td><span class="cat-badge">Form II Verb (يُفَعِّلُ)</span></td>
+          <td>To change, alter (imperfect)</td>
+          <td class="count-col">4</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">154</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="gyr-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَيْرٌ</span>
+          <span class="form-translit">ghayr</span>
+          <span class="cat-badge">Noun / Particle of Difference</span>
+        </div>
+        <div class="form-occ-badge">147 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Other than, different, not, without</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ <span class="hl">غَيْرِ</span> ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Fātiḥah 1:7</span></div>
+          <p class="verse-en">The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌ ۚ بَلْ أَحْيَآءٌ وَلَـٰكِن لَّا تَشْعُرُونَ ... <span class="hl">غَيْرَ</span> مَأْسُوفٍ عَلَيْهِمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:154</span></div>
+          <p class="verse-en">And do not say about those who are killed in the way of Allah, 'They are dead.' Rather, they are alive, but you perceive [it] not.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gyr-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُغَيِّرِينَ</span>
+          <span class="form-translit">mughayyirīn</span>
+          <span class="cat-badge">Active Participle Form II (Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Those who alter / change</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَا تَهِنُوا۟ وَلَا تَحْزَنُوا۟ وَأَنتُمُ ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ ... غَيْرَ <span class="hl">مُغَيِّرِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anfāl 8:53</span></div>
+          <p class="verse-en">That is because Allah would not change a favor which He had bestowed upon a people until they change what is within themselves.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gyr-3" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">غَيَّرَ</span>
+          <span class="form-translit">ghayyara</span>
+          <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To change, alter (past / perfect)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَمَنۢ بَدَّلَهُۥ بَعْدَمَا سَمِعَهُۥ فَإِنَّمَآ إِثْمُهُۥ عَلَى ٱلَّذِينَ <span class="hl">يُبَدِّلُونَهُۥ</span> ... حَتَّىٰ <span class="hl">يُغَيِّرُوا۟</span> مَا بِأَنفُسِهِمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Ar-Raʿd 13:11</span></div>
+          <p class="verse-en">Indeed, Allah will not change the condition of a people until they change what is in themselves.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gyr-4" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">يُغَيِّرُ</span>
+          <span class="form-translit">yughayyiru</span>
+          <span class="cat-badge">Form II Verb (يُفَعِّلُ)</span>
+        </div>
+        <div class="form-occ-badge">4 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To change, alter (imperfect)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ذَٰلِكَ بِأَنَّ ٱللَّهَ لَمْ يَكُ <span class="hl">مُغَيِّرًا</span> نِّعْمَةً أَنْعَمَهَا عَلَىٰ قَوْمٍ حَتَّىٰ <span class="hl">يُغَيِّرُوا۟</span> مَا بِأَنفُسِهِمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Anfāl 8:53</span></div>
+          <p class="verse-en">That is because Allah would not change a favor which He had bestowed upon a people until they change what is within themselves.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَلَأٓمُرَنَّهُمْ فَلَـ<span class="hl">يُغَيِّرُنَّ</span> خَلْقَ ٱللَّهِ</p>
+          <div class="verse-meta"><span class="verse-ref">An-Nisāʾ 4:119</span></div>
+          <p class="verse-en">And I will command them so they will change the creation of Allah.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

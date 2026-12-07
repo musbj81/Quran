@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ق ب ل — Q-B-L</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Page 2 (Al-Baqarah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ق ب ل</span> — Q-B-L</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Before/prior, front/direction (*qiblah*), accepting/receiving, approaching, meeting</p>
+    <span class="stats-pill">294 Qur'anic Occurrences across 13 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (13)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (8)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (5)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('qbl-1')" dir="rtl" lang="ar"><span>قَبْلٌ</span><span class="chip-count" dir="ltr">(190)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('qbl-2')" dir="rtl" lang="ar"><span>قِبْلَةٌ</span><span class="chip-count" dir="ltr">(7)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('qbl-3')" dir="rtl" lang="ar"><span>قُبُلٌ</span><span class="chip-count" dir="ltr">(5)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('qbl-4')" dir="rtl" lang="ar"><span>مُسْتَقْبِلٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('qbl-5')" dir="rtl" lang="ar"><span>مُقْبِلٌ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('qbl-6')" dir="rtl" lang="ar"><span>مُتَقَابِلُونَ</span><span class="chip-count" dir="ltr">(3)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('qbl-7')" dir="rtl" lang="ar"><span>قَبِيلٌ</span><span class="chip-count" dir="ltr">(6)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('qbl-8')" dir="rtl" lang="ar"><span>قَبِيلًا</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('qbl-9')" dir="rtl" lang="ar"><span>قَبِلَ</span><span class="chip-count" dir="ltr">(46)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('qbl-10')" dir="rtl" lang="ar"><span>أَقْبَلَ</span><span class="chip-count" dir="ltr">(11)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('qbl-11')" dir="rtl" lang="ar"><span>تَقَبَّلَ</span><span class="chip-count" dir="ltr">(19)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('qbl-12')" dir="rtl" lang="ar"><span>تَقَابَلَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('qbl-13')" dir="rtl" lang="ar"><span>ٱسْتَقْبَلَ</span><span class="chip-count" dir="ltr">(2)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('qbl-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">قَبْلٌ</td>
+          <td class="translit-col">qabl</td>
+          <td><span class="cat-badge">Noun / Adverb (Singular)</span></td>
+          <td>Before, prior to, in front of</td>
+          <td class="count-col">190</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('qbl-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">قِبْلَةٌ</td>
+          <td class="translit-col">qiblah</td>
+          <td><span class="cat-badge">Noun (Singular)</span></td>
+          <td>Direction of prayer, facing point</td>
+          <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('qbl-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">قُبُلٌ</td>
+          <td class="translit-col">qubul</td>
+          <td><span class="cat-badge">Noun (Plural / Direction)</span></td>
+          <td>Front, in full view, straight ahead</td>
+          <td class="count-col">5</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('qbl-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُسْتَقْبِلٌ</td>
+          <td class="translit-col">mustaqbil</td>
+          <td><span class="cat-badge">Active Participle Form X (Singular)</span></td>
+          <td>Approaching, advancing toward</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('qbl-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُقْبِلٌ</td>
+          <td class="translit-col">muqbil</td>
+          <td><span class="cat-badge">Active Participle Form IV (Singular)</span></td>
+          <td>Coming forward, turning back/toward</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('qbl-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُتَقَابِلُونَ</td>
+          <td class="translit-col">mutaqābilūn</td>
+          <td><span class="cat-badge">Active Participle Form VI (Nominative Plural)</span></td>
+          <td>Facing one another (in bliss)</td>
+          <td class="count-col">3</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('qbl-7')">
+          <td class="num-col">7</td>
+          <td class="ar-cell" dir="rtl" lang="ar">قَبِيلٌ</td>
+          <td class="translit-col">qabīl</td>
+          <td><span class="cat-badge">Noun (Singular)</span></td>
+          <td>Tribe, clan, group, kind</td>
+          <td class="count-col">6</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('qbl-8')">
+          <td class="num-col">8</td>
+          <td class="ar-cell" dir="rtl" lang="ar">قَبِيلًا</td>
+          <td class="translit-col">qabīlan</td>
+          <td><span class="cat-badge">Noun / Adverbial (Singular)</span></td>
+          <td>Face-to-face / in sight</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('qbl-9')">
+          <td class="num-col">9</td>
+          <td class="ar-cell" dir="rtl" lang="ar">قَبِلَ</td>
+          <td class="translit-col">qabila</td>
+          <td><span class="cat-badge">Form I Verb (فَعِلَ)</span></td>
+          <td>To accept, receive, welcome</td>
+          <td class="count-col">46</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('qbl-10')">
+          <td class="num-col">10</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَقْبَلَ</td>
+          <td class="translit-col">aqbala</td>
+          <td><span class="cat-badge">Form IV Verb (أَفْعَلَ)</span></td>
+          <td>To come forward, turn toward</td>
+          <td class="count-col">11</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('qbl-11')">
+          <td class="num-col">11</td>
+          <td class="ar-cell" dir="rtl" lang="ar">تَقَبَّلَ</td>
+          <td class="translit-col">taqabbala</td>
+          <td><span class="cat-badge">Form V Verb (تَفَعَّلَ)</span></td>
+          <td>To accept favorably, receive</td>
+          <td class="count-col">19</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('qbl-12')">
+          <td class="num-col">12</td>
+          <td class="ar-cell" dir="rtl" lang="ar">تَقَابَلَ</td>
+          <td class="translit-col">taqābala</td>
+          <td><span class="cat-badge">Form VI Verb (تَفَاعَلَ)</span></td>
+          <td>To recline facing one another</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('qbl-13')">
+          <td class="num-col">13</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ٱسْتَقْبَلَ</td>
+          <td class="translit-col">istaqbala</td>
+          <td><span class="cat-badge">Form X Verb (ٱسْتَفْعَلَ)</span></td>
+          <td>To confront / encounter coming toward</td>
+          <td class="count-col">2</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">294</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="qbl-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">قَبْلٌ</span>
+          <span class="form-translit">qabl</span>
+          <span class="cat-badge">Noun / Adverb (Singular)</span>
+        </div>
+        <div class="form-occ-badge">190 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Before, prior to, in front of</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَآ أُنزِلَ <span class="hl">مِن قَبْلِكَ</span> وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:4</span></div>
+          <p class="verse-en">And what was revealed before you, and of the Hereafter they are certain [in faith].</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">كَمَا كُتِبَ عَلَى ٱلَّذِينَ <span class="hl">مِن قَبْلِكُمْ</span> لَعَلَّكُمْ تَتَّقُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:183</span></div>
+          <p class="verse-en">As it was decreed upon those before you that you may become righteous.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">قِبْلَةٌ</span>
+          <span class="form-translit">qiblah</span>
+          <span class="cat-badge">Noun (Singular)</span>
+        </div>
+        <div class="form-occ-badge">7 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Direction of prayer, facing point</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَا جَعَلْنَا <span class="hl">ٱلْقِبْلَةَ</span> ٱلَّتِى كُنتَ عَلَيْهَآ إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:143</span></div>
+          <p class="verse-en">And We did not make the qiblah which you used to face except that We might make evident who would follow the Messenger...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">قُبُلٌ</span>
+          <span class="form-translit">qubul</span>
+          <span class="cat-badge">Noun (Plural / Direction)</span>
+        </div>
+        <div class="form-occ-badge">5 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Front, in full view, straight ahead</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِن كَانَ قَمِيصُهُۥ قُدَّ <span class="hl">مِن قُبُلٍ</span> فَصَدَقَتْ</p>
+          <div class="verse-meta"><span class="verse-ref">Yūsuf 12:26</span></div>
+          <p class="verse-en">If his shirt is torn from the front, then she has spoken the truth.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُسْتَقْبِلٌ</span>
+          <span class="form-translit">mustaqbil</span>
+          <span class="cat-badge">Active Participle Form X (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Approaching, advancing toward</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَلَمَّا رَأَوْهُ عَارِضًا <span class="hl">مُّسْتَقْبِلَ</span> أَوْدِيَتِهِمْ قَالُوا۟ هَـٰذَا عَارِضٌ مُّمْطِرُنَا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aḥqāf 46:24</span></div>
+          <p class="verse-en">And when they saw it as a cloud approaching their valleys, they said, 'This is a cloud bringing us rain!'</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-5" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُقْبِلٌ</span>
+          <span class="form-translit">muqbil</span>
+          <span class="cat-badge">Active Participle Form IV (Singular)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Coming forward, turning back / toward</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَسَآءَلُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Aṣ-Ṣāffāt 37:27</span></div>
+          <p class="verse-en">And they will approach one another, questioning each other.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-6" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُتَقَابِلُونَ</span>
+          <span class="form-translit">mutaqābilūn</span>
+          <span class="cat-badge">Active Participle Form VI (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">3 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Facing one another (in bliss)</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">عَلَىٰ سُرُرٍ <span class="hl">مُّتَقَـٰبِلِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Aṣ-Ṣāffāt 37:44</span></div>
+          <p class="verse-en">On thrones facing one another.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-7" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">قَبِيلٌ</span>
+          <span class="form-translit">qabīl</span>
+          <span class="cat-badge">Noun (Singular)</span>
+        </div>
+        <div class="form-occ-badge">6 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Tribe, clan, group, kind</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّهُۥ يَرَاكُمْ هُوَ <span class="hl">وَقَبِيلُهُۥ</span> مِنْ حَيْثُ لَا تَرَوْنَهُمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aʿrāf 7:27</span></div>
+          <p class="verse-en">Indeed, he sees you, he and his tribe, from where you do not see them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-8" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">قَبِيلًا</span>
+          <span class="form-translit">qabīlan</span>
+          <span class="cat-badge">Noun / Adverbial (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Face-to-face / in sight</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةً</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:55</span></div>
+          <p class="verse-en">Until we see Allah openly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-9" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">قَبِلَ</span>
+          <span class="form-translit">qabila</span>
+          <span class="cat-badge">Form I Verb (فَعِلَ)</span>
+        </div>
+        <div class="form-occ-badge">46 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To accept, receive, welcome</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَمَن تَابَ مِنۢ بَعْدِ ظُلْمِهِۦ وَأَصْلَحَ فَإِنَّ ٱللَّهَ <span class="hl">يَتُوبُ</span> عَلَيْهِ ... وَٱللَّهُ غَفُورٌ رَّحِيمٌ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Māʾidah 5:39</span></div>
+          <p class="verse-en">But whoever repents after his wrongdoing and reforms, indeed, Allah will turn to him in forgiveness.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-10" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَقْبَلَ</span>
+          <span class="form-translit">aqbala</span>
+          <span class="cat-badge">Form IV Verb (أَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">11 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To come forward, turn toward</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar"><span class="hl">فَأَقْبَلَتِ</span> ٱمْرَأَتُهُۥ فِى صَرَّةٍ فَصَكَّتْ وَجْهَهَا</p>
+          <div class="verse-meta"><span class="verse-ref">Adh-Dhāriyāt 51:29</span></div>
+          <p class="verse-en">Then his wife approached with a cry [of dismay] and struck her face...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-11" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">تَقَبَّلَ</span>
+          <span class="form-translit">taqabbala</span>
+          <span class="cat-badge">Form V Verb (تَفَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">19 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To accept favorably, receive</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">رَبَّنَا <span class="hl">تَقَبَّلْ</span> مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:127</span></div>
+          <p class="verse-en">Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-12" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">تَقَابَلَ</span>
+          <span class="form-translit">taqābala</span>
+          <span class="cat-badge">Form VI Verb (تَفَاعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To recline facing one another</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">عَلَىٰ سُرُرٍ <span class="hl">مُّتَقَـٰبِلِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ḥijr 15:47</span></div>
+          <p class="verse-en">On thrones facing one another.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qbl-13" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ٱسْتَقْبَلَ</span>
+          <span class="form-translit">istaqbala</span>
+          <span class="cat-badge">Form X Verb (ٱسْتَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To confront / encounter coming toward</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَلَمَّا رَأَوْهُ عَارِضًا <span class="hl">مُّسْتَقْبِلَ</span> أَوْدِيَتِهِمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Aḥqāf 46:24</span></div>
+          <p class="verse-en">And when they saw it as a cloud approaching their valleys...</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

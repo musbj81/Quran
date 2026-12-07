@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ع و ن — ʿ-W-N</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah 1:5)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ع و ن</span> — ʿ-W-N</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Help, assistance, mutual aid, middle-aged (neither old nor young)</p>
+    <span class="stats-pill">12 Qur'anic Occurrences across 6 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (6)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (3)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (3)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('awn-1')" dir="rtl" lang="ar">
+            <span>عَوَانٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('awn-2')" dir="rtl" lang="ar">
+            <span>مَاعُونٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('awn-3')" dir="rtl" lang="ar">
+            <span>مُسْتَعَانٌ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('awn-4')" dir="rtl" lang="ar">
+            <span>أَعَانَ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('awn-5')" dir="rtl" lang="ar">
+            <span>تَعَاوَنُوا۟</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('awn-6')" dir="rtl" lang="ar">
+            <span>ٱسْتَعَانَ</span>
+            <span class="chip-count" dir="ltr">(4)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('awn-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">عَوَانٌ</td>
+            <td class="translit-col">ʿawān</td>
+            <td><span class="cat-badge">Noun / Adjective (Singular)</span></td>
+            <td>Middle-aged (cow, neither old nor virgin)</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('awn-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مَاعُونٌ</td>
+            <td class="translit-col">māʿūn</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Small kindnesses, household aid / necessities</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('awn-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُسْتَعَانٌ</td>
+            <td class="translit-col">mustaʿān</td>
+            <td><span class="cat-badge">Passive Participle (Form X)</span></td>
+            <td>The One whose help is sought</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('awn-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">أَعَانَ</td>
+            <td class="translit-col">aʿāna</td>
+            <td><span class="cat-badge">Form IV Verb (أَفْعَلَ)</span></td>
+            <td>To help, assist</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('awn-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">تَعَاوَنُوا۟</td>
+            <td class="translit-col">taʿāwanū</td>
+            <td><span class="cat-badge">Form VI Verb (تَفَاعَلَ)</span></td>
+            <td>To cooperate, help one another</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('awn-6')">
+            <td class="num-col">6</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱسْتَعَانَ</td>
+            <td class="translit-col">istaʿāna</td>
+            <td><span class="cat-badge">Form X Verb (ٱسْتَفْعَلَ)</span></td>
+            <td>To seek help, ask for aid</td>
+            <td class="count-col">4</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">12</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="awn-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">عَوَانٌ</span>
+                    <span class="form-translit">ʿawān</span>
+                    <span class="cat-badge">Noun / Adjective (Singular)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Middle-aged (cow, neither old nor virgin)</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">لَّا فَارِضٌ وَلَا بِكْرٌ <span class='hl'>عَوَانٌۢ</span> بَيْنَ ذَٰلِكَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:68</span>
+                </div>
+                <p class="verse-en">Neither old nor virgin, but of middle age between that.</p>
+            </div>
+            </div>
+        </section>
+        <section id="awn-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مَاعُونٌ</span>
+                    <span class="form-translit">māʿūn</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Small kindnesses, household aid / necessities</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَيَمْنَعُونَ <span class='hl'>ٱلْمَاعُونَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Māʿūn 107:7</span>
+                </div>
+                <p class="verse-en">And withhold [simple] assistance.</p>
+            </div>
+            </div>
+        </section>
+        <section id="awn-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُسْتَعَانٌ</span>
+                    <span class="form-translit">mustaʿān</span>
+                    <span class="cat-badge">Passive Participle (Form X)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> The One whose help is sought</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">فَصَبْرٌ جَمِيلٌ ۖ وَٱللَّهُ <span class='hl'>ٱلْمُسْتَعَانُ</span> عَلَىٰ مَا تَصِفُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Yūsuf 12:18</span>
+                </div>
+                <p class="verse-en">So patience is most fitting. And Allah is the one sought for help against that which you describe.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَرَبُّنَا ٱلرَّحْمَـٰنُ <span class='hl'>ٱلْمُسْتَعَانُ</span> عَلَىٰ مَا تَصِفُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Anbiyāʾ 21:112</span>
+                </div>
+                <p class="verse-en">And our Lord is the Most Merciful, the One whose help is sought against that which you describe.</p>
+            </div>
+            </div>
+        </section>
+        <section id="awn-4" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">أَعَانَ</span>
+                    <span class="form-translit">aʿāna</span>
+                    <span class="cat-badge">Form IV Verb (أَفْعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To help, assist</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>وَأَعَانَهُۥ</span> عَلَيْهِ قَوْمٌ ءَاخَرُونَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Furqān 25:4</span>
+                </div>
+                <p class="verse-en">And other people have assisted him in it.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>فَأَعِينُونِى</span> بِقُوَّةٍ أَجْعَلْ بَيْنَكُمْ وَبَيْنَهُمْ رَدْمًا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Kahf 18:95</span>
+                </div>
+                <p class="verse-en">So assist me with strength; I will make between you and them a dam.</p>
+            </div>
+            </div>
+        </section>
+        <section id="awn-5" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">تَعَاوَنُوا۟</span>
+                    <span class="form-translit">taʿāwanū</span>
+                    <span class="cat-badge">Form VI Verb (تَفَاعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To cooperate, help one another</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>وَتَعَاوَنُوا۟</span> عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا <span class='hl'>تَعَاوَنُوا۟</span> عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Māʾidah 5:2</span>
+                </div>
+                <p class="verse-en">And cooperate in righteousness and piety, but do not cooperate in sin and aggression.</p>
+            </div>
+            </div>
+        </section>
+        <section id="awn-6" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱسْتَعَانَ</span>
+                    <span class="form-translit">istaʿāna</span>
+                    <span class="cat-badge">Form X Verb (ٱسْتَفْعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">4 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To seek help, ask for aid</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ <span class='hl'>نَسْتَعِينُ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:5</span>
+                </div>
+                <p class="verse-en">It is You we worship and You we ask for help.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>وَٱسْتَعِينُوا۟</span> بِٱلصَّبْرِ وَٱلصَّلَوٰةِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:45</span>
+                </div>
+                <p class="verse-en">And seek help through patience and prayer.</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

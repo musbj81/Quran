@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ن ع م — N-ʿ-M</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ن ع م</span> — N-ʿ-M</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Favor, blessing, grace, ease, comfort, bliss</p>
+    <span class="stats-pill">140 Qur'anic Occurrences across 12 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (12)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (9)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (3)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-1')" dir="rtl" lang="ar"><span>نِعْمَةٌ</span><span class="chip-count" dir="ltr">(38)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-2')" dir="rtl" lang="ar"><span>نِعَمٌ</span><span class="chip-count" dir="ltr">(11)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-3')" dir="rtl" lang="ar"><span>نَعِيمٌ</span><span class="chip-count" dir="ltr">(24)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-4')" dir="rtl" lang="ar"><span>مَنْعَمَةٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-5')" dir="rtl" lang="ar"><span>مُنْعَمٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-6')" dir="rtl" lang="ar"><span>مُنْعَمُونَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-7')" dir="rtl" lang="ar"><span>نَاعِمَةٌ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-8')" dir="rtl" lang="ar"><span>نَاعِمُونَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('nam-9')" dir="rtl" lang="ar"><span>نَوَاعِمُ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('nam-10')" dir="rtl" lang="ar"><span>أَنْعَمَ</span><span class="chip-count" dir="ltr">(54)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('nam-11')" dir="rtl" lang="ar"><span>نَعَّمَ</span><span class="chip-count" dir="ltr">(4)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('nam-12')" dir="rtl" lang="ar"><span>تَنَعَّمَ</span><span class="chip-count" dir="ltr">(2)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('nam-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نِعْمَةٌ</td>
+          <td class="translit-col">niʿmah</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+          <td>Favor, blessing, grace</td>
+          <td class="count-col">38</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('nam-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نِعَمٌ</td>
+          <td class="translit-col">niʿam</td>
+          <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+          <td>Blessings, favors</td>
+          <td class="count-col">11</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('nam-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نَعِيمٌ</td>
+          <td class="translit-col">naʿīm</td>
+          <td><span class="cat-badge">Intensive Noun / Adjective (Singular)</span></td>
+          <td>Bliss, delight, garden of bliss</td>
+          <td class="count-col">24</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('nam-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مَنْعَمَةٌ</td>
+          <td class="translit-col">manʿamah</td>
+          <td><span class="cat-badge">Noun of Ease / Bliss (Singular)</span></td>
+          <td>Ease, comfort, joyful state</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('nam-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُنْعَمٌ</td>
+          <td class="translit-col">munʿam</td>
+          <td><span class="cat-badge">Passive Participle Form IV (Singular)</span></td>
+          <td>One favored / blessed</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('nam-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُنْعَمُونَ</td>
+          <td class="translit-col">munʿamūn</td>
+          <td><span class="cat-badge">Passive Participle Form IV (Plural)</span></td>
+          <td>Those favored / blessed</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('nam-7')">
+          <td class="num-col">7</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نَاعِمَةٌ</td>
+          <td class="translit-col">nāʿimah</td>
+          <td><span class="cat-badge">Active Participle Form I (Fem. Sing.)</span></td>
+          <td>Joyful, radiant with bliss</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('nam-8')">
+          <td class="num-col">8</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نَاعِمُونَ</td>
+          <td class="translit-col">nāʿimūn</td>
+          <td><span class="cat-badge">Active Participle Form I (Masc. Pl.)</span></td>
+          <td>Living in ease / luxury</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('nam-9')">
+          <td class="num-col">9</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نَوَاعِمُ</td>
+          <td class="translit-col">nawāʿim</td>
+          <td><span class="cat-badge">Active Participle (Broken Plural)</span></td>
+          <td>Soft, delicate, pleasant</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('nam-10')">
+          <td class="num-col">10</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَنْعَمَ</td>
+          <td class="translit-col">anʿama</td>
+          <td><span class="cat-badge">Form IV Verb (أَفْعَلَ)</span></td>
+          <td>To bestow favor, bless, grant grace</td>
+          <td class="count-col">54</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('nam-11')">
+          <td class="num-col">11</td>
+          <td class="ar-cell" dir="rtl" lang="ar">نَعَّمَ</td>
+          <td class="translit-col">naʿʿama</td>
+          <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+          <td>To grant comfort / enjoyment</td>
+          <td class="count-col">4</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('nam-12')">
+          <td class="num-col">12</td>
+          <td class="ar-cell" dir="rtl" lang="ar">تَنَعَّمَ</td>
+          <td class="translit-col">tanaʿʿama</td>
+          <td><span class="cat-badge">Form V Verb (تَفَعَّلَ)</span></td>
+          <td>To enjoy ease / comfort</td>
+          <td class="count-col">2</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">140</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="nam-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نِعْمَةٌ</span>
+          <span class="form-translit">niʿmah</span>
+          <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+        </div>
+        <div class="form-occ-badge">38 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Favor, blessing, grace</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَٱذْكُرُوا۟ <span class="hl">نِعْمَتَ</span> ٱللَّهِ عَلَيْكُمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:231</span></div>
+          <p class="verse-en">And remember the favor of Allah upon you.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فَأَصْبَحْتُم <span class="hl">بِنِعْمَتِهِۦٓ</span> إِخْوَٰنًا</p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:103</span></div>
+          <p class="verse-en">And by His favor you became brothers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نِعَمٌ</span>
+          <span class="form-translit">niʿam</span>
+          <span class="cat-badge">Noun (Broken Plural)</span>
+        </div>
+        <div class="form-occ-badge">11 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Blessings, favors</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَإِن تَعُدُّوا۟ <span class="hl">نِعْمَتَ</span> ٱللَّهِ لَا تُحْصُوهَا ... وَءَاتَاكُم مِّن كُلِّ مَا سَأَلْتُمُوهُ ۚ وَإِن تَعُدُّوا۟ <span class="hl">نِعْمَتَ</span> ٱللَّهِ لَا تُحْصُوهَا</p>
+          <div class="verse-meta"><span class="verse-ref">Ibrāhīm 14:34</span></div>
+          <p class="verse-en">And if you should count the favors of Allah, you could not enumerate them.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">يَعْرِفُونَ <span class="hl">نِعْمَتَ</span> ٱللَّهِ ثُمَّ يُنكِرُونَهَا</p>
+          <div class="verse-meta"><span class="verse-ref">An-Naḥl 16:83</span></div>
+          <p class="verse-en">They recognize the favor of Allah and then they deny it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نَعِيمٌ</span>
+          <span class="form-translit">naʿīm</span>
+          <span class="cat-badge">Intensive Noun / Adjective (Singular)</span>
+        </div>
+        <div class="form-occ-badge">24 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Bliss, delight, garden of bliss</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ لَهُمْ جَنَّـٰتُ <span class="hl">ٱلنَّعِيمِ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Luqmān 31:8</span></div>
+          <p class="verse-en">Indeed, those who have believed and done righteous deeds — for them are the Gardens of Pleasure.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ <span class="hl">ٱلنَّعِيمِ</span></p>
+          <div class="verse-meta"><span class="verse-ref">At-Takāthur 102:8</span></div>
+          <p class="verse-en">Then you will surely be asked that Day about pleasure.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مَنْعَمَةٌ</span>
+          <span class="form-translit">manʿamah</span>
+          <span class="cat-badge">Noun of Ease / Bliss (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Ease, comfort, joyful state</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وُجُوهٌ يَوْمَئِذٍ <span class="hl">نَّاعِمَةٌ</span> ... وَفِى جَنَّةٍ عَالِيَةٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ghāshiyah 88:8–10</span></div>
+          <p class="verse-en">[Other] faces, that Day, will show pleasure... in an elevated garden.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-5" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُنْعَمٌ</span>
+          <span class="form-translit">munʿam</span>
+          <span class="cat-badge">Passive Participle Form IV (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> One favored / blessed</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَإِذَآ أَنْعَمْنَا عَلَى ٱلْإِنسَـٰنِ أَعْرَضَ وَنَـَٔا بِجَانِبِهِۦ ۖ وَإِذَا مَسَّهُ ٱلشَّرُّ فَذُو دُعَآءٍ عَرِيضٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Fuṣṣilat 41:51</span></div>
+          <p class="verse-en">And when We bestow favor upon man, he turns away and distances himself...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-6" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُنْعَمُونَ</span>
+          <span class="form-translit">munʿamūn</span>
+          <span class="cat-badge">Passive Participle Form IV (Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Those favored / blessed</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Fātiḥah 1:7</span></div>
+          <p class="verse-en">The path of those upon whom You have bestowed favor.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-7" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نَاعِمَةٌ</span>
+          <span class="form-translit">nāʿimah</span>
+          <span class="cat-badge">Active Participle Form I (Fem. Sing.)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Joyful, radiant with bliss</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وُجُوهٌ يَوْمَئِذٍ <span class="hl">نَّاعِمَةٌ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ghāshiyah 88:8</span></div>
+          <p class="verse-en">[Other] faces, that Day, will show pleasure.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-8" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نَاعِمُونَ</span>
+          <span class="form-translit">nāʿimūn</span>
+          <span class="cat-badge">Active Participle Form I (Masc. Pl.)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Living in ease / luxury</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ ٱلْأَبْرَارَ لَفِى <span class="hl">نَعِيمٍ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Infiṭār 82:13</span></div>
+          <p class="verse-en">Indeed, the righteous will be in pleasure.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-9" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نَوَاعِمُ</span>
+          <span class="form-translit">nawāʿim</span>
+          <span class="cat-badge">Active Participle (Broken Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Soft, delicate, pleasant</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">فِيهَا عَيْنٌ جَارِيَةٌ ۝ فِيهَا سُرُرٌ مَّرْفُوعَةٌ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ghāshiyah 88:12–13</span></div>
+          <p class="verse-en">Within it is a flowing spring. Within it are thrones raised high.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-10" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَنْعَمَ</span>
+          <span class="form-translit">anʿama</span>
+          <span class="cat-badge">Form IV Verb (أَفْعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">54 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To bestow favor, bless, grant grace</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">صِرَٰطَ ٱلَّذِينَ <span class="hl">أَنْعَمْتَ</span> عَلَيْهِمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Fātiḥah 1:7</span></div>
+          <p class="verse-en">The path of those upon whom You have bestowed favor.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءً فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم <span class="hl">بِنِعْمَتِهِۦٓ</span> إِخْوَٰنًا</p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:103</span></div>
+          <p class="verse-en">And remember the favor of Allah upon you — when you were enemies and He brought your hearts together...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-11" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">نَعَّمَ</span>
+          <span class="form-translit">naʿʿama</span>
+          <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">4 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To grant comfort / enjoyment</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَتَّعْنَـٰهُمْ إِلَىٰ حِينٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Aṣ-Ṣāffāt 37:174</span></div>
+          <p class="verse-en">And leave them for a time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nam-12" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">تَنَعَّمَ</span>
+          <span class="form-translit">tanaʿʿama</span>
+          <span class="cat-badge">Form V Verb (تَفَعَّلَ)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To enjoy ease / comfort</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّهُ كَانَ فِىٓ أَهْلِهِۦ مَسْرُورًا</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Inshiqāq 84:13</span></div>
+          <p class="verse-en">Indeed, he had been among his people in happiness.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

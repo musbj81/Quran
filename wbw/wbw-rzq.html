@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ر ز ق — R-Z-Q</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Page 2 (Al-Baqarah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ر ز ق</span> — R-Z-Q</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Provision, sustenance, livelihood, bestowing blessing/reward</p>
+    <span class="stats-pill">123 Qur'anic Occurrences across 6 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (6)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (4)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (2)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('rzq-1')" dir="rtl" lang="ar"><span>رِزْقٌ</span><span class="chip-count" dir="ltr">(58)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('rzq-2')" dir="rtl" lang="ar"><span>أَرْزَاقٌ</span><span class="chip-count" dir="ltr">(2)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('rzq-3')" dir="rtl" lang="ar"><span>رَٰزِقٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('rzq-4')" dir="rtl" lang="ar"><span>رَٰزِقُونَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('rzq-5')" dir="rtl" lang="ar"><span>رَزَقَ</span><span class="chip-count" dir="ltr">(60)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('rzq-6')" dir="rtl" lang="ar"><span>يُرْزَقُونَ</span><span class="chip-count" dir="ltr">(1)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('rzq-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">رِزْقٌ</td>
+          <td class="translit-col">rizq</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+          <td>Provision, sustenance, livelihood</td>
+          <td class="count-col">58</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('rzq-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَرْزَاقٌ</td>
+          <td class="translit-col">arzāq</td>
+          <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+          <td>Provisions, means of sustenance</td>
+          <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('rzq-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">رَٰزِقٌ</td>
+          <td class="translit-col">rāziq</td>
+          <td><span class="cat-badge">Active Participle Form I (Singular)</span></td>
+          <td>Provider, Sustainer</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('rzq-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">رَٰزِقُونَ</td>
+          <td class="translit-col">rāziqūn</td>
+          <td><span class="cat-badge">Active Participle Form I (Nominative Plural)</span></td>
+          <td>Providers</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('rzq-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">رَزَقَ</td>
+          <td class="translit-col">razaqa</td>
+          <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+          <td>To provide, grant sustenance</td>
+          <td class="count-col">60</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('rzq-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">يُرْزَقُونَ</td>
+          <td class="translit-col">yurzaqūn</td>
+          <td><span class="cat-badge">Form I Passive Verb</span></td>
+          <td>To be given provision / sustained</td>
+          <td class="count-col">1</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">123</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="rzq-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">رِزْقٌ</span>
+          <span class="form-translit">rizq</span>
+          <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+        </div>
+        <div class="form-occ-badge">58 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Provision, sustenance, livelihood</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمِمَّا <span class="hl">رَزَقْنَـٰهُمْ</span> يُنفِقُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:3</span></div>
+          <p class="verse-en">And spend out of what We have provided for them.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ <span class="hl">رِزْقُهَا</span></p>
+          <div class="verse-meta"><span class="verse-ref">Hūd 11:6</span></div>
+          <p class="verse-en">And there is no creature on earth but that upon Allah is its provision.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rzq-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَرْزَاقٌ</span>
+          <span class="form-translit">arzāq</span>
+          <span class="cat-badge">Noun (Broken Plural)</span>
+        </div>
+        <div class="form-occ-badge">2 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Provisions, means of sustenance</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَفِى ٱلسَّمَآءِ <span class="hl">رِزْقُكُمْ</span> وَمَا تُوعَدُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Adh-Dhāriyāt 51:22</span></div>
+          <p class="verse-en">And in the heaven is your provision and whatever you are promised.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rzq-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">رَٰزِقٌ</span>
+          <span class="form-translit">rāziq</span>
+          <span class="cat-badge">Active Participle Form I (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Provider, Sustainer</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَٱللَّهُ خَيْرُ <span class="hl">ٱلرَّٰزِقِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Jumuʿah 62:11</span></div>
+          <p class="verse-en">And Allah is the best of providers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rzq-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">رَٰزِقُونَ</span>
+          <span class="form-translit">rāziqūn</span>
+          <span class="cat-badge">Active Participle Form I (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Providers</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">نَحْنُ نَرْزُقُهُمْ وَإِيَّاكُمْ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Isrāʾ 17:31</span></div>
+          <p class="verse-en">We will provide for them and for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rzq-5" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">رَزَقَ</span>
+          <span class="form-translit">razaqa</span>
+          <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">60 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To provide, grant sustenance</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمِمَّا <span class="hl">رَزَقْنَـٰهُمْ</span> يُنفِقُونَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:3</span></div>
+          <p class="verse-en">And spend out of what We have provided for them.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا ٱلْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًا ۖ قَالَ يَـٰمَرْيَمُ أَنَّىٰ لَكِ هَـٰذَا ۖ قَالَتْ هُوَ مِنْ عِندِ ٱللَّهِ ۖ إِنَّ ٱللَّهَ <span class="hl">يَرْزُقُ</span> مَن يَشَآءُ بِغَيْرِ حِسَابٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:37</span></div>
+          <p class="verse-en">Indeed, Allah provides for whom He wills without account.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rzq-6" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">يُرْزَقُونَ</span>
+          <span class="form-translit">yurzaqūn</span>
+          <span class="cat-badge">Form I Passive Verb</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To be given provision / sustained</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">بَلْ أَحْيَآءٌ عِندَ رَبِّهِمْ <span class="hl">يُرْزَقُونَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:169</span></div>
+          <p class="verse-en">Rather, [they are] alive with their Lord, receiving provision.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

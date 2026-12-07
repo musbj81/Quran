@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: س م و — S-M-W</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">س م و</span> — S-M-W</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Height, elevation, sky/heaven, name, designation</p>
+    <span class="stats-pill">381 Qur'anic Occurrences across 8 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (8)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (7)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (1)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('smw-1')" dir="rtl" lang="ar">
+            <span>ٱلسَّمَاءُ</span>
+            <span class="chip-count" dir="ltr">(120)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('smw-2')" dir="rtl" lang="ar">
+            <span>ٱلسَّمَـٰوَٰتُ</span>
+            <span class="chip-count" dir="ltr">(190)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('smw-3')" dir="rtl" lang="ar">
+            <span>ٱسْمٌ</span>
+            <span class="chip-count" dir="ltr">(22)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('smw-4')" dir="rtl" lang="ar">
+            <span>أَسْمَآءٌ</span>
+            <span class="chip-count" dir="ltr">(17)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('smw-5')" dir="rtl" lang="ar">
+            <span>سَمِىٌّ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('smw-6')" dir="rtl" lang="ar">
+            <span>مُسَمًّى</span>
+            <span class="chip-count" dir="ltr">(21)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('smw-7')" dir="rtl" lang="ar">
+            <span>تَسْمِيَةٌ</span>
+            <span class="chip-count" dir="ltr">(1)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('smw-8')" dir="rtl" lang="ar">
+            <span>سَمَّىٰ</span>
+            <span class="chip-count" dir="ltr">(8)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('smw-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱلسَّمَاءُ</td>
+            <td class="translit-col">as-samāʾ</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Sky, heaven</td>
+            <td class="count-col">120</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('smw-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱلسَّمَـٰوَٰتُ</td>
+            <td class="translit-col">as-samāwāt</td>
+            <td><span class="cat-badge">Noun (Sound Feminine Plural)</span></td>
+            <td>The heavens, skies</td>
+            <td class="count-col">190</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('smw-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱسْمٌ</td>
+            <td class="translit-col">ism</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Name, designation</td>
+            <td class="count-col">22</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('smw-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">أَسْمَآءٌ</td>
+            <td class="translit-col">asmāʾ</td>
+            <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+            <td>Names</td>
+            <td class="count-col">17</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('smw-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">سَمِىٌّ</td>
+            <td class="translit-col">samiyy</td>
+            <td><span class="cat-badge">Noun / Adjective (Faʿīl)</span></td>
+            <td>Namesake, equal, peer</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('smw-6')">
+            <td class="num-col">6</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُسَمًّى</td>
+            <td class="translit-col">musamman</td>
+            <td><span class="cat-badge">Passive Participle (Form II)</span></td>
+            <td>Named, appointed, specified</td>
+            <td class="count-col">21</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('smw-7')">
+            <td class="num-col">7</td>
+            <td class="ar-cell" dir="rtl" lang="ar">تَسْمِيَةٌ</td>
+            <td class="translit-col">tasmiyah</td>
+            <td><span class="cat-badge">Verbal Noun / Maṣdar (Form II)</span></td>
+            <td>Naming, designation</td>
+            <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('smw-8')">
+            <td class="num-col">8</td>
+            <td class="ar-cell" dir="rtl" lang="ar">سَمَّىٰ</td>
+            <td class="translit-col">sammā</td>
+            <td><span class="cat-badge">Form II Verb (فَعَّلَ)</span></td>
+            <td>To name, designate, call</td>
+            <td class="count-col">8</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">381</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="smw-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱلسَّمَاءُ</span>
+                    <span class="form-translit">as-samāʾ</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">120 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Sky, heaven</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَأَنزَلَ مِنَ <span class='hl'>ٱلسَّمَآءِ</span> مَآءً فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًا لَّكُمْ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:22</span>
+                </div>
+                <p class="verse-en">And sent down rain from the sky and brought forth thereby fruits as provision for you.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">أَلَمْ تَرَ كَيْفَ ضَرَبَ ٱللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِى <span class='hl'>ٱلسَّمَآءِ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ibrāhīm 14:24</span>
+                </div>
+                <p class="verse-en">Have you not considered how Allah presents an example: a good word like a good tree, whose root is firmly fixed and its branches reach into the sky?</p>
+            </div>
+            </div>
+        </section>
+        <section id="smw-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱلسَّمَـٰوَٰتُ</span>
+                    <span class="form-translit">as-samāwāt</span>
+                    <span class="cat-badge">Noun (Sound Feminine Plural)</span>
+                </div>
+                <div class="form-occ-badge">190 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> The heavens, skies</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ٱلْحَمْدُ لِلَّهِ ٱلَّذِى خَلَقَ <span class='hl'>ٱلسَّمَـٰوَٰتِ</span> وَٱلْأَرْضَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Anʿām 6:1</span>
+                </div>
+                <p class="verse-en">All praise is due to Allah, who created the heavens and the earth.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">تُسَبِّحُ لَهُ <span class='hl'>ٱلسَّمَـٰوَٰتُ</span> ٱلسَّبْعُ وَٱلْأَرْضُ وَمَن فِيهِنَّ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Isrāʾ 17:44</span>
+                </div>
+                <p class="verse-en">The seven heavens and the earth and whatever is in them exalt Him.</p>
+            </div>
+            </div>
+        </section>
+        <section id="smw-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱسْمٌ</span>
+                    <span class="form-translit">ism</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">22 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Name, designation</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>بِسْمِ</span> ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:1</span>
+                </div>
+                <p class="verse-en">In the name of Allah, the Entirely Merciful, the Especially Merciful.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">سَبِّحِ <span class='hl'>ٱسْمَ</span> رَبِّكَ ٱلْأَعْلَى</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Aʿlā 87:1</span>
+                </div>
+                <p class="verse-en">Exalt the name of your Lord, the Most High.</p>
+            </div>
+            </div>
+        </section>
+        <section id="smw-4" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">أَسْمَآءٌ</span>
+                    <span class="form-translit">asmāʾ</span>
+                    <span class="cat-badge">Noun (Broken Plural)</span>
+                </div>
+                <div class="form-occ-badge">17 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Names</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَعَلَّمَ ءَادَمَ <span class='hl'>ٱلْأَسْمَآءَ</span> كُلَّهَا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:31</span>
+                </div>
+                <p class="verse-en">And He taught Adam the names — all of them.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَلِلَّهِ <span class='hl'>ٱلْأَسْمَآءُ</span> ٱلْحُسْنَىٰ فَٱدْعُوهُ بِهَا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Aʿrāf 7:180</span>
+                </div>
+                <p class="verse-en">And to Allah belong the best names, so invoke Him by them.</p>
+            </div>
+            </div>
+        </section>
+        <section id="smw-5" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">سَمِىٌّ</span>
+                    <span class="form-translit">samiyy</span>
+                    <span class="cat-badge">Noun / Adjective (Faʿīl)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Namesake, equal, peer</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ <span class='hl'>سَمِيًّا</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Maryam 19:7</span>
+                </div>
+                <p class="verse-en">Indeed, We give you good tidings of a boy whose name will be John; We have not assigned to any before him this name.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">رَّبُّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا فَٱعْبُدْهُ وَٱصْطَبِرْ لِعِبَـٰدَتِهِۦ ۚ هَلْ تَعْلَمُ لَهُۥ <span class='hl'>سَمِيًّا</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Maryam 19:65</span>
+                </div>
+                <p class="verse-en">Lord of the heavens and the earth and whatever is between them — so worship Him and have patience for His worship. Do you know of any similarity to Him?</p>
+            </div>
+            </div>
+        </section>
+        <section id="smw-6" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُسَمًّى</span>
+                    <span class="form-translit">musamman</span>
+                    <span class="cat-badge">Passive Participle (Form II)</span>
+                </div>
+                <div class="form-occ-badge">21 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Named, appointed, specified</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍ <span class='hl'>مُّسَمًّى</span> فَٱكْتُبُوهُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:282</span>
+                </div>
+                <p class="verse-en">O you who have believed, when you contract a debt for a specified term, write it down.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ <span class='hl'>مُّسَمًّى</span> عِندَهُۥ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Anʿām 6:2</span>
+                </div>
+                <p class="verse-en">Then He decreed a term and a specified time known to Him.</p>
+            </div>
+            </div>
+        </section>
+        <section id="smw-7" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">تَسْمِيَةٌ</span>
+                    <span class="form-translit">tasmiyah</span>
+                    <span class="cat-badge">Verbal Noun / Maṣdar (Form II)</span>
+                </div>
+                <div class="form-occ-badge">1 occurrence</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Naming, designation</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ لَيُسَمُّونَ ٱلْمَلَـٰٓئِكَةَ <span class='hl'>تَسْمِيَةَ</span> ٱلْأُنثَىٰ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">An-Najm 53:27</span>
+                </div>
+                <p class="verse-en">Indeed, those who do not believe in the Hereafter name the angels with female names.</p>
+            </div>
+            </div>
+        </section>
+        <section id="smw-8" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">سَمَّىٰ</span>
+                    <span class="form-translit">sammā</span>
+                    <span class="cat-badge">Form II Verb (فَعَّلَ)</span>
+                </div>
+                <div class="form-occ-badge">8 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To name, designate, call</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَإِنِّى <span class='hl'>سَمَّيْتُهَا</span> مَرْيَمَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Āli ʿImrān 3:36</span>
+                </div>
+                <p class="verse-en">And I have named her Mary.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">هُوَ <span class='hl'>سَمَّىٰكُمُ</span> ٱلْمُسْلِمِينَ مِن قَبْلُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Ḥajj 22:78</span>
+                </div>
+                <p class="verse-en">He named you Muslims before [in former scriptures].</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

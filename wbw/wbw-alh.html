@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: أ ل ه — A-L-H</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">أ ل ه</span> — A-L-H</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Divinity, deity, worship, the One True God (Allah)</p>
+    <span class="stats-pill">2,851 Qur'anic Occurrences across 4 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (4)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (4)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (0)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('alh-1')" dir="rtl" lang="ar">
+            <span>ٱللَّهُ</span>
+            <span class="chip-count" dir="ltr">(2699)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alh-2')" dir="rtl" lang="ar">
+            <span>إِلَـٰهٌ</span>
+            <span class="chip-count" dir="ltr">(111)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alh-3')" dir="rtl" lang="ar">
+            <span>ءَالِهَةٌ</span>
+            <span class="chip-count" dir="ltr">(36)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('alh-4')" dir="rtl" lang="ar">
+            <span>ٱللَّهُمَّ</span>
+            <span class="chip-count" dir="ltr">(5)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('alh-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱللَّهُ</td>
+            <td class="translit-col">Allāh</td>
+            <td><span class="cat-badge">Proper Noun (Divine Name)</span></td>
+            <td>Allah, the One True God</td>
+            <td class="count-col">2,699</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('alh-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">إِلَـٰهٌ</td>
+            <td class="translit-col">ilāh</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Deity, god, object of worship</td>
+            <td class="count-col">111</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('alh-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ءَالِهَةٌ</td>
+            <td class="translit-col">ālihah</td>
+            <td><span class="cat-badge">Noun (Broken Plural)</span></td>
+            <td>Gods, deities</td>
+            <td class="count-col">36</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('alh-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱللَّهُمَّ</td>
+            <td class="translit-col">Allāhumma</td>
+            <td><span class="cat-badge">Vocative Divine Noun</span></td>
+            <td>O Allah!</td>
+            <td class="count-col">5</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">2,851</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="alh-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱللَّهُ</span>
+                    <span class="form-translit">Allāh</span>
+                    <span class="cat-badge">Proper Noun (Divine Name)</span>
+                </div>
+                <div class="form-occ-badge">2,699 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Allah, the One True God</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">بِسْمِ <span class='hl'>ٱللَّهِ</span> ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:1</span>
+                </div>
+                <p class="verse-en">In the name of Allah, the Entirely Merciful, the Especially Merciful.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">قُلْ هُوَ <span class='hl'>ٱللَّهُ</span> أَحَدٌ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Ikhlāṣ 112:1</span>
+                </div>
+                <p class="verse-en">Say, 'He is Allah, [who is] One.'</p>
+            </div>
+            </div>
+        </section>
+        <section id="alh-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">إِلَـٰهٌ</span>
+                    <span class="form-translit">ilāh</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">111 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Deity, god, object of worship</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَإِلَـٰهُكُمْ <span class='hl'>إِلَـٰهٌ</span> وَٰحِدٌ ۖ لَّآ <span class='hl'>إِلَـٰهَ</span> إِلَّا هُوَ ٱلرَّحْمَـٰنُ ٱلرَّحِيمُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:163</span>
+                </div>
+                <p class="verse-en">And your god is one God. There is no deity [worthy of worship] except Him, the Entirely Merciful, the Especially Merciful.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">فَٱعْلَمْ أَنَّهُۥ لَآ <span class='hl'>إِلَـٰهَ</span> إِلَّا ٱللَّهُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Muḥammad 47:19</span>
+                </div>
+                <p class="verse-en">So know that there is no deity except Allah.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alh-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ءَالِهَةٌ</span>
+                    <span class="form-translit">ālihah</span>
+                    <span class="cat-badge">Noun (Broken Plural)</span>
+                </div>
+                <div class="form-occ-badge">36 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Gods, deities</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">أَجَعَلَ <span class='hl'>ٱلْـَٔالِهَةَ</span> إِلَـٰهًا وَٰحِدًا ۖ إِنَّ هَـٰذَا لَشَىْءٌ عُجَابٌ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ṣād 38:5</span>
+                </div>
+                <p class="verse-en">Has he made the gods [only] one God? Indeed, this is a curious thing.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">لَوْ كَانَ فِيهِمَآ <span class='hl'>ءَالِهَةٌ</span> إِلَّا ٱللَّهُ لَفَسَدَتَا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Anbiyāʾ 21:22</span>
+                </div>
+                <p class="verse-en">Had there been within the heavens and earth gods besides Allah, they both would have been ruined.</p>
+            </div>
+            </div>
+        </section>
+        <section id="alh-4" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱللَّهُمَّ</span>
+                    <span class="form-translit">Allāhumma</span>
+                    <span class="cat-badge">Vocative Divine Noun</span>
+                </div>
+                <div class="form-occ-badge">5 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> O Allah!</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">قُلِ <span class='hl'>ٱللَّهُمَّ</span> مَـٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Āli ʿImrān 3:26</span>
+                </div>
+                <p class="verse-en">Say, 'O Allah, Owner of Sovereignty, You give sovereignty to whom You will.'</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">سُبْحَـٰنَكَ <span class='hl'>ٱللَّهُمَّ</span> وَتَحِيَّتُهُمْ فِيهَا سَلَـٰمٌ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Yūnus 10:10</span>
+                </div>
+                <p class="verse-en">'Exalted are You, O Allah,' and their greeting therein will be, 'Peace.'</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

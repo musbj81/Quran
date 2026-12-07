@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ه د ي — H-D-Y</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page2.html" class="back-link">← Back to Mushaf Page 2 (Al-Baqarah 2:1–2:5)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ه د ي</span> — H-D-Y</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Guidance, leading aright, direction, gift/sacrificial offering</p>
+    <span class="stats-pill">316 Qur'anic Occurrences across 10 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (10)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (8)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (2)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    
+        <button class="chip" data-group="noun" onclick="jumpToForm('hdy-1')" dir="rtl" lang="ar">
+            <span>هُدًى</span>
+            <span class="chip-count" dir="ltr">(85)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hdy-2')" dir="rtl" lang="ar">
+            <span>هَدْىٌ</span>
+            <span class="chip-count" dir="ltr">(7)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hdy-3')" dir="rtl" lang="ar">
+            <span>هَدِيَّةٌ</span>
+            <span class="chip-count" dir="ltr">(2)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hdy-4')" dir="rtl" lang="ar">
+            <span>هَادٍ</span>
+            <span class="chip-count" dir="ltr">(9)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hdy-5')" dir="rtl" lang="ar">
+            <span>أَهْدَىٰ</span>
+            <span class="chip-count" dir="ltr">(7)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hdy-6')" dir="rtl" lang="ar">
+            <span>مُهْتَدٍ</span>
+            <span class="chip-count" dir="ltr">(3)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hdy-7')" dir="rtl" lang="ar">
+            <span>مُهْتَدُونَ</span>
+            <span class="chip-count" dir="ltr">(18)</span>
+        </button>
+        <button class="chip" data-group="noun" onclick="jumpToForm('hdy-8')" dir="rtl" lang="ar">
+            <span>مُهْتَدِينَ</span>
+            <span class="chip-count" dir="ltr">(3)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('hdy-9')" dir="rtl" lang="ar">
+            <span>هَدَىٰ</span>
+            <span class="chip-count" dir="ltr">(163)</span>
+        </button>
+        <button class="chip" data-group="verb" onclick="jumpToForm('hdy-10')" dir="rtl" lang="ar">
+            <span>ٱهْتَدَىٰ</span>
+            <span class="chip-count" dir="ltr">(19)</span>
+        </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('hdy-1')">
+            <td class="num-col">1</td>
+            <td class="ar-cell" dir="rtl" lang="ar">هُدًى</td>
+            <td class="translit-col">hudan</td>
+            <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+            <td>Guidance, right direction</td>
+            <td class="count-col">85</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('hdy-2')">
+            <td class="num-col">2</td>
+            <td class="ar-cell" dir="rtl" lang="ar">هَدْىٌ</td>
+            <td class="translit-col">hady</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Sacrificial animal offered at the Sacred House</td>
+            <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('hdy-3')">
+            <td class="num-col">3</td>
+            <td class="ar-cell" dir="rtl" lang="ar">هَدِيَّةٌ</td>
+            <td class="translit-col">hadiyyah</td>
+            <td><span class="cat-badge">Noun (Singular)</span></td>
+            <td>Gift, present</td>
+            <td class="count-col">2</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('hdy-4')">
+            <td class="num-col">4</td>
+            <td class="ar-cell" dir="rtl" lang="ar">هَادٍ</td>
+            <td class="translit-col">hādin</td>
+            <td><span class="cat-badge">Active Participle (Singular)</span></td>
+            <td>Guide</td>
+            <td class="count-col">9</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('hdy-5')">
+            <td class="num-col">5</td>
+            <td class="ar-cell" dir="rtl" lang="ar">أَهْدَىٰ</td>
+            <td class="translit-col">ahdā</td>
+            <td><span class="cat-badge">Elative / Comparative Adjective (Afʿal)</span></td>
+            <td>Better guided, more rightly guided</td>
+            <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('hdy-6')">
+            <td class="num-col">6</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُهْتَدٍ</td>
+            <td class="translit-col">muhtadin</td>
+            <td><span class="cat-badge">Active Participle Form VIII (Singular)</span></td>
+            <td>Rightly guided one</td>
+            <td class="count-col">3</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('hdy-7')">
+            <td class="num-col">7</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُهْتَدُونَ</td>
+            <td class="translit-col">muhtadūn</td>
+            <td><span class="cat-badge">Active Participle Form VIII (Plural)</span></td>
+            <td>Rightly guided ones</td>
+            <td class="count-col">18</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('hdy-8')">
+            <td class="num-col">8</td>
+            <td class="ar-cell" dir="rtl" lang="ar">مُهْتَدِينَ</td>
+            <td class="translit-col">muhtadīn</td>
+            <td><span class="cat-badge">Active Participle Form VIII (Oblique Plural)</span></td>
+            <td>Rightly guided ones</td>
+            <td class="count-col">3</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('hdy-9')">
+            <td class="num-col">9</td>
+            <td class="ar-cell" dir="rtl" lang="ar">هَدَىٰ</td>
+            <td class="translit-col">hadā</td>
+            <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+            <td>To guide, lead aright</td>
+            <td class="count-col">163</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('hdy-10')">
+            <td class="num-col">10</td>
+            <td class="ar-cell" dir="rtl" lang="ar">ٱهْتَدَىٰ</td>
+            <td class="translit-col">ihtadā</td>
+            <td><span class="cat-badge">Form VIII Verb (ٱفْتَعَلَ)</span></td>
+            <td>To be guided, accept guidance</td>
+            <td class="count-col">19</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">316</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    
+        <section id="hdy-1" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">هُدًى</span>
+                    <span class="form-translit">hudan</span>
+                    <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+                </div>
+                <div class="form-occ-badge">85 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Guidance, right direction</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ فِيهِ ۛ <span class='hl'>هُدًى</span> لِّلْمُتَّقِينَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:2</span>
+                </div>
+                <p class="verse-en">This is the Book about which there is no doubt, a guidance for those conscious of Allah.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">أُو۟لَـٰٓئِكَ عَلَىٰ <span class='hl'>هُدًى</span> مِّن رَّبِّهِمْ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:5</span>
+                </div>
+                <p class="verse-en">Those are upon [right] guidance from their Lord.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-2" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">هَدْىٌ</span>
+                    <span class="form-translit">hady</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">7 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Sacrificial animal offered at the Sacred House</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَلَا تَحْلِقُوا۟ رُءُوسَكُمْ حَتَّىٰ يَبْلُغَ <span class='hl'>ٱلْهَدْىُ</span> مَحِلَّهُۥ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:196</span>
+                </div>
+                <p class="verse-en">And do not shave your heads until the sacrificial animal has reached its place of slaughter.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-3" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">هَدِيَّةٌ</span>
+                    <span class="form-translit">hadiyyah</span>
+                    <span class="cat-badge">Noun (Singular)</span>
+                </div>
+                <div class="form-occ-badge">2 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Gift, present</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">وَإِنِّى مُرْسِلَةٌ إِلَيْهِم <span class='hl'>بِهَدِيَّةٍ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">An-Naml 27:35</span>
+                </div>
+                <p class="verse-en">And indeed, I will send to them a gift.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-4" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">هَادٍ</span>
+                    <span class="form-translit">hādin</span>
+                    <span class="cat-badge">Active Participle (Singular)</span>
+                </div>
+                <div class="form-occ-badge">9 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Guide</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّمَآ أَنتَ مُنذِرٌ ۖ وَلِكُلِّ قَوْمٍ <span class='hl'>هَادٍ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Ar-Raʿd 13:7</span>
+                </div>
+                <p class="verse-en">You are only a warner, and for every people is a guide.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-5" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">أَهْدَىٰ</span>
+                    <span class="form-translit">ahdā</span>
+                    <span class="cat-badge">Elative / Comparative Adjective (Afʿal)</span>
+                </div>
+                <div class="form-occ-badge">7 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Better guided, more rightly guided</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">أَلَمْ تَرَ إِلَى ٱلَّذِينَ ... يَقُولُونَ لِلَّذِينَ كَفَرُوا۟ هَـٰٓؤُلَآءِ <span class='hl'>أَهْدَىٰ</span> مِنَ ٱلَّذِينَ ءَامَنُوا۟ سَبِيلًا</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">An-Nisāʾ 4:51</span>
+                </div>
+                <p class="verse-en">They say to those who disbelieve, 'These are better guided than the believers as to the way.'</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-6" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُهْتَدٍ</span>
+                    <span class="form-translit">muhtadin</span>
+                    <span class="cat-badge">Active Participle Form VIII (Singular)</span>
+                </div>
+                <div class="form-occ-badge">3 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Rightly guided one</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">مَن يَهْدِ ٱللَّهُ فَهُوَ <span class='hl'>ٱلْمُهْتَدِ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Isrāʾ 17:97</span>
+                </div>
+                <p class="verse-en">Whoever Allah guides — he is the [rightly] guided.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-7" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُهْتَدُونَ</span>
+                    <span class="form-translit">muhtadūn</span>
+                    <span class="cat-badge">Active Participle Form VIII (Plural)</span>
+                </div>
+                <div class="form-occ-badge">18 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Rightly guided ones</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">قُلْ عَسَىٰٓ أَن يَهْدِيَنِ رَبِّى ... وَأُو۟لَـٰٓئِكَ هُمُ <span class='hl'>ٱلْمُهْتَدُونَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:157</span>
+                </div>
+                <p class="verse-en">And it is those who are the [rightly] guided.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-8" class="form-section" data-group="noun">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">مُهْتَدِينَ</span>
+                    <span class="form-translit">muhtadīn</span>
+                    <span class="cat-badge">Active Participle Form VIII (Oblique Plural)</span>
+                </div>
+                <div class="form-occ-badge">3 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> Rightly guided ones</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّآ أَلْفَيْنَآ ءَابَآءَنَا عَلَىٰٓ أُمَّةٍ وَإِنَّا عَلَىٰٓ ءَاثَـٰرِهِم <span class='hl'>مُّهْتَدُونَ</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Az-Zukhruf 43:22</span>
+                </div>
+                <p class="verse-en">Indeed, we found our fathers upon a religion, and we are in their footsteps [rightly] guided.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-9" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">هَدَىٰ</span>
+                    <span class="form-translit">hadā</span>
+                    <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">163 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To guide, lead aright</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar"><span class='hl'>ٱهْدِنَا</span> ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Fātiḥah 1:6</span>
+                </div>
+                <p class="verse-en">Guide us to the straight path.</p>
+            </div>
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">إِنَّكَ لَا <span class='hl'>تَهْدِى</span> مَنْ أَحْبَبْتَ وَلَـٰكِنَّ ٱللَّهَ <span class='hl'>يَهْدِى</span> مَن يَشَآءُ</p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Qaṣaṣ 28:56</span>
+                </div>
+                <p class="verse-en">Indeed, you do not guide whom you like, but Allah guides whom He wills.</p>
+            </div>
+            </div>
+        </section>
+        <section id="hdy-10" class="form-section" data-group="verb">
+            <div class="form-section-header">
+                <div class="form-title-wrap">
+                    <span class="form-ar" dir="rtl" lang="ar">ٱهْتَدَىٰ</span>
+                    <span class="form-translit">ihtadā</span>
+                    <span class="cat-badge">Form VIII Verb (ٱفْتَعَلَ)</span>
+                </div>
+                <div class="form-occ-badge">19 occurrences</div>
+            </div>
+            <p class="form-gloss-line"><strong>Meaning:</strong> To be guided, accept guidance</p>
+            <div class="verses-grid">
+                
+            <div class="verse-card">
+                <p class="verse-ar" dir="rtl" lang="ar">فَإِنْ ءَامَنُوا۟ بِمِثْلِ مَآ ءَامَنتُم بِهِۦ فَقَدِ <span class='hl'>ٱهْتَدَوا۟</span></p>
+                <div class="verse-meta">
+                    <span class="verse-ref">Al-Baqarah 2:137</span>
+                </div>
+                <p class="verse-en">So if they believe in the same as you believe in, then they have been [rightly] guided.</p>
+            </div>
+            </div>
+        </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ص ر ط — Ṣ-R-Ṭ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ص ر ط</span> — Ṣ-R-Ṭ</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Path, road, highway, straight way (clarifying the typed input `صرصط` to triliteral root `ص ر ط`)</p>
+    <span class="stats-pill">45 Qur'anic Occurrences across 1 Morphological Form</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (1)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (1)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (0)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('srt-1')" dir="rtl" lang="ar">
+      <span>صِرَٰطٌ</span>
+      <span class="chip-count" dir="ltr">(45)</span>
+    </button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('srt-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">صِرَٰطٌ</td>
+          <td class="translit-col">ṣirāṭ</td>
+          <td><span class="cat-badge">Noun (Singular)</span></td>
+          <td>Path, way, straight road</td>
+          <td class="count-col">45</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">45</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="srt-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">صِرَٰطٌ</span>
+          <span class="form-translit">ṣirāṭ</span>
+          <span class="cat-badge">Noun (Singular)</span>
+        </div>
+        <div class="form-occ-badge">45 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Path, way, straight road (often paired with <em>mustaqīm</em>, "straight")</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ٱهْدِنَا <span class="hl">ٱلصِّرَٰطَ</span> ٱلْمُسْتَقِيمَ</p>
+          <div class="verse-meta">
+            <span class="verse-ref">Al-Fātiḥah 1:6</span>
+          </div>
+          <p class="verse-en">Guide us to the straight path.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar"><span class="hl">صِرَٰطَ</span> ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ</p>
+          <div class="verse-meta">
+            <span class="verse-ref">Al-Fātiḥah 1:7</span>
+          </div>
+          <p class="verse-en">The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا <span class="hl">صِرَٰطٌ</span> مُّسْتَقِيمٌ</p>
+          <div class="verse-meta">
+            <span class="verse-ref">Āli ʿImrān 3:51</span>
+          </div>
+          <p class="verse-en">Indeed, Allah is my Lord and your Lord, so worship Him. That is a straight path.</p>
+        </div>
+      </div>
+    </section>
+
+    <div id="emptyVerbState" class="empty-state hidden">
+      No verb forms exist in the Qur'an for the root <strong>ص ر ط</strong> (all 45 occurrences are the singular noun <strong>صِرَٰطٌ</strong>).
+    </div>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

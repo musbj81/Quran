@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: ر ي ب — R-Y-B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">ر ي ب</span> — R-Y-B</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Doubt, suspicion, disquiet, uncertainty, misfortune/vicissitude</p>
+    <span class="stats-pill">36 Qur'anic Occurrences across 5 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (5)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (4)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (1)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('ryb-1')" dir="rtl" lang="ar"><span>رَيْبٌ</span><span class="chip-count" dir="ltr">(18)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('ryb-2')" dir="rtl" lang="ar"><span>رِيبَةٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('ryb-3')" dir="rtl" lang="ar"><span>مُرِيبٌ</span><span class="chip-count" dir="ltr">(7)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('ryb-4')" dir="rtl" lang="ar"><span>مُرْتَابٌ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('ryb-5')" dir="rtl" lang="ar"><span>ٱرْتَابَ</span><span class="chip-count" dir="ltr">(9)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('ryb-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">رَيْبٌ</td>
+          <td class="translit-col">rayb</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Singular)</span></td>
+          <td>Doubt, suspicion, uncertainty</td>
+          <td class="count-col">18</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('ryb-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">رِيبَةٌ</td>
+          <td class="translit-col">rībah</td>
+          <td><span class="cat-badge">Noun / Maṣdar (Feminine Singular)</span></td>
+          <td>Doubt, disquiet, cause of suspicion</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('ryb-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُرِيبٌ</td>
+          <td class="translit-col">murīb</td>
+          <td><span class="cat-badge">Active Participle Form IV (Singular)</span></td>
+          <td>Disquieting, causing doubt / suspicion</td>
+          <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('ryb-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُرْتَابٌ</td>
+          <td class="translit-col">murtāb</td>
+          <td><span class="cat-badge">Active Participle Form VIII (Singular)</span></td>
+          <td>Doubter, one who harbors doubt</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('ryb-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ٱرْتَابَ</td>
+          <td class="translit-col">irtāba</td>
+          <td><span class="cat-badge">Form VIII Verb (ٱفْتَعَلَ)</span></td>
+          <td>To doubt, feel uncertainty or suspicion</td>
+          <td class="count-col">9</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">36</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="ryb-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">رَيْبٌ</span>
+          <span class="form-translit">rayb</span>
+          <span class="cat-badge">Noun / Maṣdar (Singular)</span>
+        </div>
+        <div class="form-occ-badge">18 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Doubt, suspicion, uncertainty</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ذَٰلِكَ ٱلْكِتَـٰبُ لَا <span class="hl">رَيْبَ</span> ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:2</span></div>
+          <p class="verse-en">This is the Book about which there is no doubt, a guidance for those conscious of Allah.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَإِن كُنتُمْ فِى <span class="hl">رَيْبٍ</span> مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:23</span></div>
+          <p class="verse-en">And if you are in doubt about what We have sent down upon Our Servant, then produce a surah the like thereof.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ryb-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">رِيبَةٌ</span>
+          <span class="form-translit">rībah</span>
+          <span class="cat-badge">Noun / Maṣdar (Feminine Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Doubt, disquiet, cause of suspicion</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">لَا يَزَالُ بُنْيَانُهُمُ ٱلَّذِى بَنَوْا۟ <span class="hl">رِيبَةً</span> فِى قُلُوبِهِمْ</p>
+          <div class="verse-meta"><span class="verse-ref">At-Tawbah 9:110</span></div>
+          <p class="verse-en">The structure which they built will not cease to be a [cause of] doubt in their hearts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ryb-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُرِيبٌ</span>
+          <span class="form-translit">murīb</span>
+          <span class="cat-badge">Active Participle Form IV (Singular)</span>
+        </div>
+        <div class="form-occ-badge">7 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Disquieting, causing doubt / suspicion</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَإِنَّنَا لَفِى شَكٍّ مِّمَّا تَدْعُونَآ إِلَيْهِ <span class="hl">مُرِيبٍ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Hūd 11:62</span></div>
+          <p class="verse-en">And indeed, we are, concerning that to which you invite us, in disquieting doubt.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَإِنَّهُمْ لَفِى شَكٍّ مِّنْهُ <span class="hl">مُرِيبٍ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Fuṣṣilat 41:45</span></div>
+          <p class="verse-en">And indeed, they are in disquieting doubt concerning it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ryb-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُرْتَابٌ</span>
+          <span class="form-translit">murtāb</span>
+          <span class="cat-badge">Active Participle Form VIII (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Doubter, one who harbors doubt</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَنْ هُوَ مُسْرِفٌ <span class="hl">مُّرْتَابٌ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Ghāfir 40:34</span></div>
+          <p class="verse-en">Thus does Allah leave astray one who is a transgressor [and] a doubter.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ryb-5" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ٱرْتَابَ</span>
+          <span class="form-translit">irtāba</span>
+          <span class="cat-badge">Form VIII Verb (ٱفْتَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">9 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To doubt, feel uncertainty or suspicion</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّمَا يَسْتَـْٔذِنُكَ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ <span class="hl">وَٱرْتَابَتْ</span> قُلُوبُهُمْ</p>
+          <div class="verse-meta"><span class="verse-ref">At-Tawbah 9:45</span></div>
+          <p class="verse-en">Only those would ask permission of you who do not believe in Allah and the Last Day and whose hearts have doubted.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ ثُمَّ لَمْ <span class="hl">يَرْتَابُوا۟</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ḥujurāt 49:15</span></div>
+          <p class="verse-en">The believers are only the ones who have believed in Allah and His Messenger and then doubt not.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>

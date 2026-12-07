@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root: و ق ي — W-Q-Y</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/wbw-bg-blue.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-nav">
+    <a href="../pages/page1.html" class="back-link">← Back to Page 1 (Al-Fātiḥah)</a>
+    <a href="../pages/index.html" class="back-link">Main Index</a>
+  </div>
+
+  <header class="header-card">
+    <h1 class="header-title">Root: <span class="ar-inline" dir="rtl" lang="ar">و ق ي</span> — W-Q-Y</h1>
+    <p class="core-meaning"><strong>Core Meaning:</strong> Protecting, guarding, shielding, mindfulness/piety (*taqwā*), fearing/being conscious of Allah</p>
+    <span class="stats-pill">258 Qur'anic Occurrences across 8 Morphological Forms</span>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <button class="btn active" onclick="filterCategory('all', this)">All (8)</button>
+      <button class="btn" onclick="filterCategory('noun', this)">Nouns &amp; Participles (6)</button>
+      <button class="btn" onclick="filterCategory('verb', this)">Verbs (2)</button>
+    </div>
+    <div class="tool-group">
+      <label class="slider-label">
+        Arabic Size: <span id="sizeVal">32px</span>
+        <input type="range" min="22" max="48" value="32" oninput="updateSize(this.value)">
+      </label>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="chips-wrap" id="chipsContainer">
+    <button class="chip" data-group="noun" onclick="jumpToForm('wqy-1')" dir="rtl" lang="ar"><span>مُتَّقِينَ</span><span class="chip-count" dir="ltr">(37)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('wqy-2')" dir="rtl" lang="ar"><span>مُتَّقُونَ</span><span class="chip-count" dir="ltr">(7)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('wqy-3')" dir="rtl" lang="ar"><span>تَقْوَىٰ</span><span class="chip-count" dir="ltr">(17)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('wqy-4')" dir="rtl" lang="ar"><span>وَاقٍ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('wqy-5')" dir="rtl" lang="ar"><span>تُقَاةً</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="noun" onclick="jumpToForm('wqy-6')" dir="rtl" lang="ar"><span>أَتْقَىٰ</span><span class="chip-count" dir="ltr">(1)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('wqy-7')" dir="rtl" lang="ar"><span>ٱتَّقَىٰ</span><span class="chip-count" dir="ltr">(178)</span></button>
+    <button class="chip" data-group="verb" onclick="jumpToForm('wqy-8')" dir="rtl" lang="ar"><span>وَقَىٰ</span><span class="chip-count" dir="ltr">(16)</span></button>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th style="text-align:right">Arabic Form</th>
+          <th>Transliteration</th>
+          <th>Morphological Type</th>
+          <th>Meaning / Gloss</th>
+          <th class="count-th">Count</th>
+        </tr>
+      </thead>
+      <tbody id="formsTableBody">
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('wqy-1')">
+          <td class="num-col">1</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُتَّقِينَ</td>
+          <td class="translit-col">muttaqīn</td>
+          <td><span class="cat-badge">Active Participle Form VIII (Oblique Plural)</span></td>
+          <td>God-conscious, mindful, pious ones</td>
+          <td class="count-col">37</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('wqy-2')">
+          <td class="num-col">2</td>
+          <td class="ar-cell" dir="rtl" lang="ar">مُتَّقُونَ</td>
+          <td class="translit-col">muttaqūn</td>
+          <td><span class="cat-badge">Active Participle Form VIII (Nominative Plural)</span></td>
+          <td>God-conscious, pious ones</td>
+          <td class="count-col">7</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('wqy-3')">
+          <td class="num-col">3</td>
+          <td class="ar-cell" dir="rtl" lang="ar">تَقْوَىٰ</td>
+          <td class="translit-col">taqwā</td>
+          <td><span class="cat-badge">Noun / Maṣdar Form VIII (Singular)</span></td>
+          <td>Piety, righteousness, God-consciousness</td>
+          <td class="count-col">17</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('wqy-4')">
+          <td class="num-col">4</td>
+          <td class="ar-cell" dir="rtl" lang="ar">وَاقٍ</td>
+          <td class="translit-col">wāqin</td>
+          <td><span class="cat-badge">Active Participle Form I (Singular)</span></td>
+          <td>Protector, defender</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="noun" onclick="jumpToForm('wqy-5')">
+          <td class="num-col">5</td>
+          <td class="ar-cell" dir="rtl" lang="ar">تُقَاةً</td>
+          <td class="translit-col">tuqāh</td>
+          <td><span class="cat-badge">Noun / Maṣdar Form VIII (Singular)</span></td>
+          <td>Precaution, guarding against harm</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-b" data-group="noun" onclick="jumpToForm('wqy-6')">
+          <td class="num-col">6</td>
+          <td class="ar-cell" dir="rtl" lang="ar">أَتْقَىٰ</td>
+          <td class="translit-col">atqā</td>
+          <td><span class="cat-badge">Elative Adjective (Afʿal)</span></td>
+          <td>Most righteous, most God-conscious</td>
+          <td class="count-col">1</td>
+        </tr>
+        <tr class="row-tint-a" data-group="verb" onclick="jumpToForm('wqy-7')">
+          <td class="num-col">7</td>
+          <td class="ar-cell" dir="rtl" lang="ar">ٱتَّقَىٰ</td>
+          <td class="translit-col">ittaqā</td>
+          <td><span class="cat-badge">Form VIII Verb (ٱفْتَعَلَ)</span></td>
+          <td>To be mindful/conscious of Allah, guard against</td>
+          <td class="count-col">178</td>
+        </tr>
+        <tr class="row-tint-b" data-group="verb" onclick="jumpToForm('wqy-8')">
+          <td class="num-col">8</td>
+          <td class="ar-cell" dir="rtl" lang="ar">وَقَىٰ</td>
+          <td class="translit-col">waqā</td>
+          <td><span class="cat-badge">Form I Verb (فَعَلَ)</span></td>
+          <td>To protect, shield, save from</td>
+          <td class="count-col">16</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Qur'anic Occurrences</td>
+          <td class="count-col">258</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div id="sectionsContainer">
+    <section id="wqy-1" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُتَّقِينَ</span>
+          <span class="form-translit">muttaqīn</span>
+          <span class="cat-badge">Active Participle Form VIII (Oblique Plural)</span>
+        </div>
+        <div class="form-occ-badge">37 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> God-conscious, mindful, pious ones</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى <span class="hl">لِّلْمُتَّقِينَ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:2</span></div>
+          <p class="verse-en">This is the Book about which there is no doubt, a guidance for those conscious of Allah.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ <span class="hl">لِلْمُتَّقِينَ</span> عِندَ رَبِّهِمْ جَنَّـٰتِ ٱلنَّعِيمِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Qalam 68:34</span></div>
+          <p class="verse-en">Indeed, for the righteous with their Lord are the Gardens of Pleasure.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="wqy-2" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">مُتَّقُونَ</span>
+          <span class="form-translit">muttaqūn</span>
+          <span class="cat-badge">Active Participle Form VIII (Nominative Plural)</span>
+        </div>
+        <div class="form-occ-badge">7 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> God-conscious, pious ones</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ <span class="hl">ٱلْمُتَّقِينَ</span> فِى جَنَّـٰتٍ وَعُيُونٍ</p>
+          <div class="verse-meta"><span class="verse-ref">Adh-Dhāriyāt 51:15</span></div>
+          <p class="verse-en">Indeed, the righteous will be among gardens and springs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="wqy-3" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">تَقْوَىٰ</span>
+          <span class="form-translit">taqwā</span>
+          <span class="cat-badge">Noun / Maṣdar Form VIII (Singular)</span>
+        </div>
+        <div class="form-occ-badge">17 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Piety, righteousness, God-consciousness</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَتَزَوَّدُوا۟ فَإِنَّ خَيْرَ ٱلزَّادِ <span class="hl">ٱلتَّقْوَىٰ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:197</span></div>
+          <p class="verse-en">And take provisions, but indeed, the best provision is fear of Allah.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ <span class="hl">وَٱلتَّقْوَىٰ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Māʾidah 5:2</span></div>
+          <p class="verse-en">And cooperate in righteousness and piety.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="wqy-4" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">وَاقٍ</span>
+          <span class="form-translit">wāqin</span>
+          <span class="cat-badge">Active Participle Form I (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Protector, defender</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">مَا لَهُم مِّنَ ٱللَّهِ مِن <span class="hl">وَاقٍ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Ar-Raʿd 13:34</span></div>
+          <p class="verse-en">They will not have from Allah any protector.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="wqy-5" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">تُقَاةً</span>
+          <span class="form-translit">tuqāh</span>
+          <span class="cat-badge">Noun / Maṣdar Form VIII (Singular)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Precaution, guarding against harm</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِلَّآ أَن <span class="hl">تَتَّقُوا۟</span> مِنْهُمْ تُقَىٰةً</p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:28</span></div>
+          <p class="verse-en">Except that you take precaution against them in prudence.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="wqy-6" class="form-section" data-group="noun">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">أَتْقَىٰ</span>
+          <span class="form-translit">atqā</span>
+          <span class="cat-badge">Elative Adjective (Afʿal)</span>
+        </div>
+        <div class="form-occ-badge">1 occurrence</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> Most righteous, most God-conscious</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ <span class="hl">أَتْقَىٰكُمْ</span></p>
+          <div class="verse-meta"><span class="verse-ref">Al-Ḥujurāt 49:13</span></div>
+          <p class="verse-en">Indeed, the most noble of you in the sight of Allah is the most righteous of you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="wqy-7" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">ٱتَّقَىٰ</span>
+          <span class="form-translit">ittaqā</span>
+          <span class="cat-badge">Form VIII Verb (ٱفْتَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">178 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To be mindful / conscious of Allah, guard against</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ <span class="hl">ٱتَّقُوا۟</span> ٱللَّهَ حَقَّ تُقَاتِهِۦ</p>
+          <div class="verse-meta"><span class="verse-ref">Āli ʿImrān 3:102</span></div>
+          <p class="verse-en">O you who have believed, fear Allah as He should be feared.</p>
+        </div>
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">وَمَن <span class="hl">يَتَّقِ</span> ٱللَّهَ يَجْعَل لَّهُۥ مَخْرَجًا</p>
+          <div class="verse-meta"><span class="verse-ref">Aṭ-Ṭalāq 65:2</span></div>
+          <p class="verse-en">And whoever fears Allah — He will make for him a way out.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="wqy-8" class="form-section" data-group="verb">
+      <div class="form-section-header">
+        <div class="form-title-wrap">
+          <span class="form-ar" dir="rtl" lang="ar">وَقَىٰ</span>
+          <span class="form-translit">waqā</span>
+          <span class="cat-badge">Form I Verb (فَعَلَ)</span>
+        </div>
+        <div class="form-occ-badge">16 occurrences</div>
+      </div>
+      <p class="form-gloss-line"><strong>Meaning:</strong> To protect, shield, save from</p>
+      <div class="verses-grid">
+        <div class="verse-card">
+          <p class="verse-ar" dir="rtl" lang="ar">رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً <span class="hl">وَقِنَا</span> عَذَابَ ٱلنَّارِ</p>
+          <div class="verse-meta"><span class="verse-ref">Al-Baqarah 2:201</span></div>
+          <p class="verse-en">Our Lord, give us good in this world and good in the Hereafter and protect us from the punishment of the Fire.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="../assets/wbw.js"></script>
+</body>
+</html>
